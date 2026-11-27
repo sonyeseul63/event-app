@@ -38,6 +38,9 @@ import com.planner.domain.Evidence;
 import com.planner.domain.Place;
 import com.planner.domain.Run;
 import com.planner.domain.Session;
+import com.planner.dto.BookingCheck;
+import com.planner.service.BookingService;
+import com.planner.service.ConflictException;
 import com.planner.service.EventService;
 import com.planner.service.GeocodingService;
 import com.planner.service.ItineraryService;
@@ -50,7 +53,7 @@ import com.planner.tool.IntentTool;
  * Planner (F1206). 메시지 1건의 Tool 호출 흐름을 서버가 정한 순서로 실행한다.
  *
  * <pre>
- * ① 요청 해석 (LLM + recordUserIntent / getMemberProfile)
+ * ① 요청 해석 (LLM + recordUserIntent)
  * ② 조건 적용 (서버 규칙)        ③ 후보 연산 (선택·결정·실패)
  * ④ 영향받은 카테고리만 조사 (LLM + Tool 연쇄 호출)   ⑤ 증거 검증 (RecommendationTool 안에서)
  * ⑥ 일정 계산 (서버, 결정론적)   ⑦ 응답 작성 (LLM, 검증된 결과만)
@@ -77,6 +80,8 @@ public class ConversationPlanner {
 
 	private final GeocodingService geocoding;
 
+	private final BookingService booking;
+
 	private final SessionStore store;
 
 	private final EventService events;
@@ -93,7 +98,7 @@ public class ConversationPlanner {
 
 	public ConversationPlanner(IntentInterpreter interpreter, CategoryResearchPlanner researcher,
 			ReplyWriter replyWriter, SelectionService selection, ItineraryService itinerary, GeocodingService geocoding,
-			SessionStore store, EventService events, PlannerProperties properties, ObservationRegistry observations,
+			BookingService booking, SessionStore store, EventService events, PlannerProperties properties, ObservationRegistry observations,
 			ObjectProvider<Tracer> tracer, Clock clock) {
 		this.interpreter = interpreter;
 		this.researcher = researcher;
@@ -101,6 +106,7 @@ public class ConversationPlanner {
 		this.selection = selection;
 		this.itinerary = itinerary;
 		this.geocoding = geocoding;
+		this.booking = booking;
 		this.store = store;
 		this.events = events;
 		this.properties = properties;
@@ -154,7 +160,7 @@ public class ConversationPlanner {
 		ctx.progress(null, "요청을 이해하는 중");
 		ConstraintState before = s.locked(s::constraints);
 		List<Candidate> candidatesBefore = s.locked(s::candidates);
-		IntentTool.Args args = interpreter.interpret(text, before, candidatesBefore, s.memberId(), recentTurns(s));
+		IntentTool.Args args = interpreter.interpret(text, before, candidatesBefore, recentTurns(s));
 		if (ctx.cancelled()) {
 			return RunStatus.CANCELLED;
 		}
@@ -164,6 +170,7 @@ public class ConversationPlanner {
 		Set<Category> research = EnumSet.noneOf(Category.class);
 		Set<Category> constraintDriven = EnumSet.noneOf(Category.class);
 		boolean[] changed = new boolean[1];
+		List<SelectionService.BookingRequest> bookingChecks = new ArrayList<>();
 		s.locked(() -> {
 			ConstraintApplier.Applied a = ConstraintApplier.apply(s.constraints(), args.ops(), text, geocoding::geocode);
 			s.constraints(a.state());
@@ -178,6 +185,9 @@ public class ConversationPlanner {
 				}
 				if (r.research() != null) {
 					research.add(r.research());
+				}
+				if (r.bookingCheck() != null) {
+					bookingChecks.add(r.bookingCheck());
 				}
 			}
 			// 아직 후보가 없는 카테고리는 처음 조사한다. 결정한 카테고리는 다시 조사하지 않는다 (D11).
@@ -199,6 +209,12 @@ public class ConversationPlanner {
 			events.publish(s, "constraints.updated", now);
 		}
 		events.publish(s, "itinerary.updated", s.locked(() -> s.itinerary() == null ? (Object) Map.of() : s.itinerary()));
+
+		// 예약 시간 조회는 브라우저를 쓰므로 세션 lock 밖에서 실행한다 (선택 PATCH를 막지 않게)
+		for (SelectionService.BookingRequest b : bookingChecks) {
+			ctx.progress(b.candidate().category(), "예약 페이지 확인 중");
+			lines.add(describeBooking(s, b));
+		}
 
 		if (!research.isEmpty() && now.meetingPlace() == null) {
 			lines.add("어느 지역에서 만나시나요? 약속 장소를 알려 주시면 그 주변에서 찾아볼게요.");
@@ -297,6 +313,26 @@ public class ConversationPlanner {
 		}
 		store.persist(s);
 		return out;
+	}
+
+	private String describeBooking(Session s, SelectionService.BookingRequest b) {
+		Candidate c = b.candidate();
+		try {
+			BookingCheck r = booking.check(s, c.id(), b.date(), null, null);
+			String head = c.displayNo() + "번 " + c.place().name() + " · " + r.requestedDate() + " 예약 페이지 확인 결과";
+			if (!r.timeOptions().isEmpty()) {
+				return head + ": " + String.join(", ", r.timeOptions()) + " (지금 확인한 관측값이며 예약 확정이 아니에요)";
+			}
+			if (!r.products().isEmpty() && "PRODUCT_SELECTION_REQUIRED".equals(r.status())) {
+				return head + ": 예약 상품이 여러 개예요 ("
+						+ r.products().stream().limit(5).map(p -> p.name()).collect(Collectors.joining(", "))
+						+ "). 어떤 상품으로 볼지 알려 주세요.";
+			}
+			return head + ": " + r.message();
+		}
+		catch (ConflictException | com.planner.service.NotFoundException e) {
+			return e.getMessage();
+		}
 	}
 
 	static String summarize(Map<Category, List<Candidate>> found, List<String> lines, boolean partial) {

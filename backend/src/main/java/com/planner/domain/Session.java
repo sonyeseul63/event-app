@@ -22,8 +22,6 @@ public final class Session {
 
 	private final String id;
 
-	private final Long memberId;
-
 	private final Instant createdAt;
 
 	/** DB에 이미 저장된 메시지 수. persist 때 새 메시지만 insert한다. */
@@ -57,9 +55,8 @@ public final class Session {
 
 	private int lastDisplayNo;
 
-	public Session(String id, Long memberId, Instant createdAt) {
+	public Session(String id, Instant createdAt) {
 		this.id = id;
-		this.memberId = memberId;
 		this.createdAt = createdAt;
 	}
 
@@ -73,10 +70,6 @@ public final class Session {
 		this.persistedMessages = messages.size();
 		candidates.forEach(c -> this.candidates.put(c.id(), c));
 		this.openings.putAll(openings);
-	}
-
-	public Long memberId() {
-		return memberId;
 	}
 
 	public int lastDisplayNo() {

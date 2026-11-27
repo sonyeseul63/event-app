@@ -24,15 +24,12 @@ import com.planner.config.PromptConfig;
 import com.planner.domain.Candidate;
 import com.planner.domain.ConstraintState;
 import com.planner.domain.Enums.CandidateStatus;
-import com.planner.service.MemberService;
 import com.planner.tool.IntentTool;
-import com.planner.tool.MemberTool;
 
 import tools.jackson.databind.json.JsonMapper;
 
 /**
  * ① 요청 해석. LLM은 recordUserIntent로 연산 목록만 넘기고 적용은 서버가 한다.
- * "집에서 출발"처럼 회원 정보가 필요하면 getMemberProfile → recordUserIntent로 연쇄 호출한다 (F1204).
  */
 @Component
 public class IntentInterpreter {
@@ -45,29 +42,26 @@ public class IntentInterpreter {
 
 	private final PromptConfig prompts;
 
-	private final MemberService members;
-
 	private final JsonMapper json;
 
 	private final Clock clock;
 
 	public IntentInterpreter(ChatModel chatModel, ToolCallingManager toolCallingManager, PromptConfig prompts,
-			MemberService members, JsonMapper json, Clock clock) {
+			JsonMapper json, Clock clock) {
 		this.chatModel = chatModel;
 		this.toolCallingManager = toolCallingManager;
 		this.prompts = prompts;
-		this.members = members;
 		this.json = json;
 		this.clock = clock;
 	}
 
 	public IntentTool.Args interpret(String userMessage, ConstraintState constraints, List<Candidate> candidates,
-			Long memberId, List<Message> recentTurns) {
+			List<Message> recentTurns) {
 		String system = prompts.render("intent",
 				Map.of("today", LocalDate.now(clock.withZone(ClockConfig.SEOUL)).toString(), "constraints",
 						json.writeValueAsString(constraints), "candidates", describe(candidates)));
 		var options = ToolCallingChatOptions.builder()
-			.toolCallbacks(ToolCallbacks.from(new IntentTool(), new MemberTool(members, memberId)))
+			.toolCallbacks(ToolCallbacks.from(new IntentTool()))
 			.build();
 		List<Message> history = new ArrayList<>();
 		history.add(new SystemMessage(system));

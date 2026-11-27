@@ -3,8 +3,6 @@ package com.planner.controller;
 import java.util.LinkedHashMap;
 import java.util.Map;
 
-import org.springframework.http.HttpStatus;
-import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.PatchMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PostMapping;
@@ -14,7 +12,8 @@ import org.springframework.web.bind.annotation.RestController;
 import com.planner.domain.Candidate;
 import com.planner.domain.Enums.CandidateStatus;
 import com.planner.domain.Session;
-import com.planner.service.NotFoundException;
+import com.planner.dto.BookingCheck;
+import com.planner.service.BookingService;
 import com.planner.service.SelectionService;
 import com.planner.service.SessionService;
 
@@ -26,9 +25,12 @@ public class CandidateController {
 
 	private final SelectionService selection;
 
-	public CandidateController(SessionService sessions, SelectionService selection) {
+	private final BookingService booking;
+
+	public CandidateController(SessionService sessions, SelectionService selection, BookingService booking) {
 		this.sessions = sessions;
 		this.selection = selection;
+		this.booking = booking;
 	}
 
 	/**
@@ -51,20 +53,20 @@ public class CandidateController {
 		return out;
 	}
 
-	/** 예약 가능 시간 조회 (§8.4). Playwright 조회(V7)는 아직 구현 전이라 예약 링크만 안내한다. */
+	/** @param date yyyy-MM-dd (비우면 약속 날짜), partySize 비우면 2명, productName 상품이 여러 개일 때 */
+	public record BookingCheckRequest(String date, Integer partySize, String productName) {
+	}
+
+	/**
+	 * 예약 가능 시간 조회 (§8.4). 선택·결정한 후보만, 요청할 때만 Playwright로 예약 페이지를 읽는다.
+	 * 200 관측 결과 / 409 선택되지 않은 후보 / 422 날짜 없음 / 429 분당 한도 초과
+	 */
 	@PostMapping("/api/sessions/{sessionId}/candidates/{candidateId}/booking-check")
-	public ResponseEntity<Map<String, Object>> bookingCheck(@PathVariable String sessionId,
-			@PathVariable String candidateId) {
+	public BookingCheck bookingCheck(@PathVariable String sessionId, @PathVariable String candidateId,
+			@RequestBody(required = false) BookingCheckRequest body) {
 		Session s = sessions.get(sessionId);
-		Candidate c = s.locked(() -> s.candidate(candidateId));
-		if (c == null) {
-			throw new NotFoundException("CANDIDATE_NOT_FOUND", "후보를 찾을 수 없습니다.");
-		}
-		Map<String, Object> out = new LinkedHashMap<>();
-		out.put("code", "NOT_IMPLEMENTED");
-		out.put("message", "예약 가능 시간 자동 조회는 준비 중입니다. 예약 페이지에서 확인해 주세요.");
-		out.put("bookingLink", c.bookingLink());
-		return ResponseEntity.status(HttpStatus.NOT_IMPLEMENTED).body(out);
+		BookingCheckRequest b = body == null ? new BookingCheckRequest(null, null, null) : body;
+		return booking.check(s, candidateId, b.date(), b.partySize(), b.productName());
 	}
 
 }

@@ -10,20 +10,13 @@ public class SessionService {
 
 	private final SessionStore store;
 
-	private final MemberService members;
-
-	public SessionService(SessionStore store, MemberService members) {
+	public SessionService(SessionStore store) {
 		this.store = store;
-		this.members = members;
 	}
 
-	/** @param memberId 선택. 있으면 회원 정보 Tool이 출발지·취향 기본값으로 쓴다 */
-	public Session create(Long memberId) {
-		if (memberId != null) {
-			members.get(memberId);
-		}
-		// 세션 ID는 추측할 수 없는 UUID (인증은 MVP 범위 밖, §10)
-		return store.create(memberId);
+	/** 사용자 계정 없이 세션 단위로 계획한다. 세션 ID는 추측할 수 없는 UUID (인증은 MVP 범위 밖, §10) */
+	public Session create() {
+		return store.create();
 	}
 
 	public Session get(String sessionId) {

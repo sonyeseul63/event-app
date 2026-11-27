@@ -1,4 +1,4 @@
-import type { ApiError, Candidate, CandidateStatus, Itinerary, Snapshot } from './types'
+import type { ApiError, BookingCheckResult, Candidate, CandidateStatus, Itinerary, Snapshot } from './types'
 
 export class ApiRequestError extends Error {
   readonly status: number
@@ -30,8 +30,7 @@ async function request<T>(method: string, path: string, body?: unknown): Promise
 }
 
 export const api = {
-  createSession: (memberId?: number) =>
-    request<{ sessionId: string }>('POST', '/api/sessions', memberId ? { memberId } : {}),
+  createSession: () => request<{ sessionId: string }>('POST', '/api/sessions'),
   snapshot: (sessionId: string) => request<Snapshot>('GET', `/api/sessions/${sessionId}`),
   sendMessage: (sessionId: string, text: string, clientRequestId: string) =>
     request<{ messageId: string; runId: string }>('POST', `/api/sessions/${sessionId}/messages`, {
@@ -49,8 +48,12 @@ export const api = {
       `/api/sessions/${sessionId}/candidates/${encodeURIComponent(candidateId)}/selection`,
       body,
     ),
-  bookingCheck: (sessionId: string, candidateId: string) =>
-    request<unknown>('POST', `/api/sessions/${sessionId}/candidates/${encodeURIComponent(candidateId)}/booking-check`),
+  bookingCheck: (sessionId: string, candidateId: string, body: { date?: string; partySize?: number }) =>
+    request<BookingCheckResult>(
+      'POST',
+      `/api/sessions/${sessionId}/candidates/${encodeURIComponent(candidateId)}/booking-check`,
+      body,
+    ),
 }
 
 export const eventsUrl = (sessionId: string) => `/api/sessions/${sessionId}/events`

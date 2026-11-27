@@ -30,7 +30,10 @@ planner:
   agent:
     max-rounds-per-category: 5
     max-tool-calls-per-category: 10
-    run-timeout: 90s
+    run-timeout: 180s
+  booking:
+    # 예약 가능 시간 조회(§8.4)용 브라우저. chrome = 설치된 Chrome, 비우면 Playwright 내장 Chromium
+    browser-channel: ${PLAYWRIGHT_CHANNEL:chrome}
 
 management:
   tracing:

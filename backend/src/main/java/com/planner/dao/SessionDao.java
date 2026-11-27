@@ -11,7 +11,7 @@ import org.apache.ibatis.annotations.Param;
 @Mapper
 public interface SessionDao {
 
-	record SessionRow(String sessionId, Long memberId, String constraintsJson, String itineraryJson,
+	record SessionRow(String sessionId, String constraintsJson, String itineraryJson,
 			int lastDisplayNo, LocalDateTime createdAt, LocalDateTime updatedAt) {
 	}
 

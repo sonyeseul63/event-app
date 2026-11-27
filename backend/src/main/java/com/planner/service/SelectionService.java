@@ -37,8 +37,20 @@ public class SelectionService {
 		this.itinerary = itinerary;
 	}
 
-	/** 대화 연산 처리 결과. reply는 사용자에게 보여줄 한 줄, research는 다시 조사할 카테고리. */
-	public record OpResult(String reply, Category research) {
+	/**
+	 * 대화 연산 처리 결과. reply는 사용자에게 보여줄 한 줄, research는 다시 조사할 카테고리,
+	 * bookingCheck는 세션 lock 밖에서 실행할 예약 시간 조회(CHECK_BOOKING).
+	 */
+	public record OpResult(String reply, Category research, BookingRequest bookingCheck) {
+
+		public OpResult(String reply, Category research) {
+			this(reply, research, null);
+		}
+
+	}
+
+	/** @param date 사용자가 말한 날짜 (없으면 약속 날짜) */
+	public record BookingRequest(Candidate candidate, String date) {
 	}
 
 	/** PATCH /candidates/{id}/selection */
@@ -108,9 +120,9 @@ public class SelectionService {
 					exclude(s, c);
 					yield new OpResult(name + " 대신 다른 " + label(c.category()) + " 후보를 찾아볼게요.", c.category());
 				}
-				case "CHECK_BOOKING" -> new OpResult(c != null && c.bookingLink() != null
-						? "예약 가능 시간 자동 조회는 준비 중이에요. 예약 페이지에서 확인해 주세요: " + c.bookingLink()
-						: "예약 가능 시간 자동 조회는 준비 중이에요. 장소 링크에서 확인해 주세요.", null);
+				case "CHECK_BOOKING" -> c == null
+						? new OpResult("어느 후보의 예약 시간을 볼까요? 선택한 후보의 번호로 알려 주세요.", null)
+						: new OpResult(null, null, new BookingRequest(c, op.value()));
 				default -> new OpResult(null, null);
 			};
 		}

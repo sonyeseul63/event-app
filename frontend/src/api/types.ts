@@ -103,3 +103,16 @@ export interface ApiError {
   code: string
   message: string
 }
+
+/** 예약 가능 시간 조회 결과 (§8.4). 조회 시각 기준 관측이며 예약 확정이 아니다. */
+export interface BookingCheckResult {
+  status: 'OBSERVED_TIMES' | 'NO_TIMES' | 'PRODUCT_SELECTION_REQUIRED' | 'PROVIDER_UNSUPPORTED' | 'ACCESS_RESTRICTED' | 'PARSE_CHANGED' | 'TIMEOUT'
+  requestedDate: string | null
+  partySize: number | null
+  products: { name: string; price: string | null; link: string }[]
+  timeOptions: string[]
+  dateVerified: boolean
+  checkedAt: string
+  sourceUrl: string | null
+  message: string
+}

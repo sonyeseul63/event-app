@@ -1,25 +1,12 @@
 -- MySQL 8 / H2(MODE=MySQL) 공용 스키마. spring.sql.init.mode=always 로 기동 시 생성한다.
 
-CREATE TABLE IF NOT EXISTS member (
-    member_id     BIGINT       NOT NULL AUTO_INCREMENT PRIMARY KEY,
-    email         VARCHAR(100) NOT NULL UNIQUE,
-    name          VARCHAR(50)  NOT NULL,
-    home_address  VARCHAR(200),
-    home_lat      DOUBLE,
-    home_lng      DOUBLE,
-    preferences   VARCHAR(500),
-    created_at    TIMESTAMP    NOT NULL DEFAULT CURRENT_TIMESTAMP
-);
-
 CREATE TABLE IF NOT EXISTS planner_session (
     session_id        VARCHAR(36) NOT NULL PRIMARY KEY,
-    member_id         BIGINT,
     constraints_json  TEXT        NOT NULL,
     itinerary_json    TEXT,
     last_display_no   INT         NOT NULL DEFAULT 0,
     created_at        TIMESTAMP   NOT NULL,
-    updated_at        TIMESTAMP   NOT NULL,
-    CONSTRAINT fk_session_member FOREIGN KEY (member_id) REFERENCES member (member_id) ON DELETE SET NULL
+    updated_at        TIMESTAMP   NOT NULL
 );
 
 CREATE TABLE IF NOT EXISTS planner_message (

@@ -5,7 +5,6 @@
   <resultMap id="session" type="com.planner.dao.SessionDao$SessionRow">
     <constructor>
       <idArg column="session_id" javaType="java.lang.String"/>
-      <arg column="member_id" javaType="java.lang.Long"/>
       <arg column="constraints_json" javaType="java.lang.String"/>
       <arg column="itinerary_json" javaType="java.lang.String"/>
       <arg column="last_display_no" javaType="_int"/>
@@ -40,8 +39,8 @@
   </resultMap>
 
   <insert id="insertSession">
-    INSERT INTO planner_session (session_id, member_id, constraints_json, itinerary_json, last_display_no, created_at, updated_at)
-    VALUES (#{sessionId}, #{memberId}, #{constraintsJson}, #{itineraryJson}, #{lastDisplayNo}, #{createdAt}, #{updatedAt})
+    INSERT INTO planner_session (session_id, constraints_json, itinerary_json, last_display_no, created_at, updated_at)
+    VALUES (#{sessionId}, #{constraintsJson}, #{itineraryJson}, #{lastDisplayNo}, #{createdAt}, #{updatedAt})
   </insert>
 
   <update id="updateSession">
@@ -52,7 +51,7 @@
   </update>
 
   <select id="findSession" resultMap="session">
-    SELECT session_id, member_id, constraints_json, itinerary_json, last_display_no, created_at, updated_at
+    SELECT session_id, constraints_json, itinerary_json, last_display_no, created_at, updated_at
     FROM planner_session WHERE session_id = #{sessionId}
   </select>
 

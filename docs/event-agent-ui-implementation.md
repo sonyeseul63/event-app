@@ -3,7 +3,8 @@
 - 문서 유형: 백엔드 전환 및 MVP 구현 명세
 - 대상: Spring Boot 4.1 + Spring AI 2.1 백엔드, 기존 화면 교체 시 프런트엔드
 - 기준일: 2026-11-27
-- 이전 문서: `docs/archive/event-agent-ui-implementation-plan.md` (Spring/Vue 가정 초안, 대체됨)
+- 이전 문서: Spring/Vue 가정 초안 (대체됨, 이 저장소에 없음)
+- 참고: 이 문서의 `*.py` 파일과 `docs/archive/python-planner/…` 경로는 이전 Python 구현(celebration-planner) 저장소 기준이며 이 저장소에는 포함되지 않는다. 이식 근거를 남기기 위해 표기만 유지한다.
 - 상태: 설계 확정 + 일부 PoC 검증 완료. 검증 범위는 §13, 미검증 항목은 §14
 
 ## 1. 목적 및 범위
@@ -257,7 +258,7 @@ for (int round = 1; round <= MAX_ROUNDS; round++) {
 | 카테고리당 LLM 라운드 | 5 |
 | 카테고리당 Tool 호출 | 10 |
 | 카테고리당 SerpApi 호출 | 2 (§9.3) |
-| run 전체 타임아웃 | 90초 |
+| run 전체 타임아웃 | 180초 (카테고리 3개 순차 조사 기준, 2026-11-28 90초에서 변경) |
 | 결과 부족 시 검색 완화 | 1회 |
 
 한도에 도달하면 그때까지 검증을 통과한 후보만 저장하고 run을 `PARTIAL`로 끝낸다. 사용자에게는 "일부 정보만 확인했어요"라고 안내한다.
@@ -511,7 +512,7 @@ P0 실측에서 나온 패턴 (95곳). `hours`와 `open_state` 두 필드를 함
 | **V8** `hours` 패턴 | ✅ §11.1 표에 반영 |
 | 지연 | 꽃 카테고리 1개 run: LLM 3라운드 + 사진 판단 2회 = 약 35초. 3개 카테고리를 순차로 하면 1분 이상 예상 → 병렬 전환의 1순위 대상은 사진 판단 |
 
-PoC 코드는 임시 위치(scratchpad의 `spring-poc/`)에 있다. 프로젝트 골격(P1) 작성 시 레포로 옮긴다.
+PoC 코드는 P1 골격 작성 때 이 저장소의 `backend/`로 옮겨 정리했다.
 
 ## 14. 확인 필요 사항
 
@@ -522,7 +523,7 @@ PoC 코드는 임시 위치(scratchpad의 `spring-poc/`)에 있다. 프로젝트
 | ~~V1~V4, V8~~ | 완료 (§13) | — |
 | V5 | SerpApi 캐시 응답의 쿼터 차감 여부 | SerpApi 계정 사용량 |
 | V6 | Spring AI 2.1.0 Responses 모델의 스트리밍·오류 매핑 안정성 (출시 직후 버전) | 통합 테스트 |
-| V7 | Playwright for Java로 네이버 예약 페이지 상품·시간 조회가 기존 Python 수준으로 되는지 (`docs/archive/python-planner/booking-products-live-check.json` 대비) | 실호출 1~2회 |
+| V7 | Playwright for Java로 네이버 예약 페이지 상품·시간 조회가 기존 Python 수준으로 되는지 | 2026-11-28 부분 확인: 상품 목록·달력 열기 성공, headless에서 날짜 선택 반영 실패 (README §7) |
 | V9 | 식당 유형 `naver_maps` 응답: `popular_menu`, 브레이크타임 문구, 리뷰 snippet | 실호출 1회 |
 | V10 | `recordUserIntent` 연산 추출 정확도 (조건 추가·삭제·교체 의사, 후보 지칭 해석) | P3 fixture 대화 세트로 평가 |
 

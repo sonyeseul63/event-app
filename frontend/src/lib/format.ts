@@ -1,4 +1,4 @@
-import type { Basis, CandidateStatus, Category, ItineraryStep } from '../api/types'
+import type { Basis, BookingCheckResult, CandidateStatus, Category, ItineraryStep } from '../api/types'
 
 export const CATEGORY_LABEL: Record<Category, string> = { FLOWER: '꽃다발', CAKE: '케이크', RESTAURANT: '식당' }
 export const CATEGORY_ICON: Record<Category, string> = { FLOWER: '🌷', CAKE: '🎂', RESTAURANT: '🍽' }
@@ -55,4 +55,20 @@ export function stepLabel(s: ItineraryStep): string {
 
 export function stepSourceLabel(s: ItineraryStep): string {
   return s.timeSource === 'USER_CONFIRMED' ? '내가 정한 시각' : s.timeSource === 'APPOINTMENT' ? '약속 시각' : '권장'
+}
+
+/** "2026-12-05" → "12월 5일 (토)" */
+export function dateLabel(isoDate: string): string {
+  const d = new Date(`${isoDate}T12:00:00+09:00`)
+  return d.toLocaleDateString('ko-KR', { month: 'long', day: 'numeric', weekday: 'short', timeZone: 'Asia/Seoul' })
+}
+
+export const BOOKING_STATUS_LABEL: Record<BookingCheckResult['status'], string> = {
+  OBSERVED_TIMES: '시간 확인됨',
+  NO_TIMES: '선택 가능한 시간 없음',
+  PRODUCT_SELECTION_REQUIRED: '예약 상품 선택 필요',
+  PROVIDER_UNSUPPORTED: '자동 조회 미지원 예약처',
+  ACCESS_RESTRICTED: '예약 페이지 접근 제한',
+  PARSE_CHANGED: '예약 페이지 구조 변경',
+  TIMEOUT: '시간 초과',
 }

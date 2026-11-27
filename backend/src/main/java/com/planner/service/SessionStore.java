@@ -50,10 +50,10 @@ public class SessionStore {
 	}
 
 	@Transactional
-	public Session create(Long memberId) {
-		Session s = new Session(UUID.randomUUID().toString(), memberId, clock.instant());
+	public Session create() {
+		Session s = new Session(UUID.randomUUID().toString(), clock.instant());
 		LocalDateTime now = now();
-		dao.insertSession(new SessionRow(s.id(), memberId, json.writeValueAsString(s.constraints()), null, 0, now, now));
+		dao.insertSession(new SessionRow(s.id(), json.writeValueAsString(s.constraints()), null, 0, now, now));
 		cache.put(s.id(), s);
 		return s;
 	}
@@ -70,7 +70,7 @@ public class SessionStore {
 	@Transactional
 	public void persist(Session s) {
 		LocalDateTime now = now();
-		dao.updateSession(new SessionRow(s.id(), s.memberId(), json.writeValueAsString(s.constraints()),
+		dao.updateSession(new SessionRow(s.id(), json.writeValueAsString(s.constraints()),
 				s.itinerary() == null ? null : json.writeValueAsString(s.itinerary()), s.lastDisplayNo(), null, now));
 		for (ConversationMessage m : s.drainUnpersistedMessages()) {
 			dao.insertMessage(new MessageRow(m.id(), s.id(), m.role().name(), m.text(),
@@ -87,7 +87,7 @@ public class SessionStore {
 	}
 
 	private Session load(SessionRow row) {
-		Session s = new Session(row.sessionId(), row.memberId(), row.createdAt().atZone(ClockConfig.SEOUL).toInstant());
+		Session s = new Session(row.sessionId(), row.createdAt().atZone(ClockConfig.SEOUL).toInstant());
 		List<ConversationMessage> messages = dao.findMessages(row.sessionId())
 			.stream()
 			.map(m -> new ConversationMessage(m.messageId(), MessageRole.valueOf(m.role()), m.text(),
