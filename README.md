@@ -67,23 +67,48 @@
 ## 3. 프로젝트 구조
 
 ```text
-backend/src/main/java/com/planner/
-  controller/   REST API (Client): 세션 · 메시지 · 후보 선택 · SSE · 예약 시간 조회
-  planner/      ConversationPlanner(①~⑦) · IntentInterpreter · CategoryResearchPlanner
-                ConstraintApplier · EvidenceValidator · ReplyWriter · RunContext(Resource)
-  tool/         IntentTool · PlaceTool · PhotoTool · WebSearchTool · RouteTool · RecommendationTool
-  service/      세션·선택·일정·이벤트(SSE) 서비스
-                external/ SerpApi · 카카오 · 이미지 다운로드 · naver_maps 파서 · 영업시간 문구 해석
-                external/booking/ 예약 페이지 읽기 (Playwright, 요청 시에만)
-                itinerary/ 일정 계산기 (결정론적, LLM 미사용)
-  dao/          SessionDao (MyBatis) + resources/mapper/SessionDao.xml
-  config/       LlmConfig(ChatModel) · PromptConfig · AgentConfig(ToolCallingManager) · PlannerProperties
-  domain/, dto/ 모델
-backend/src/main/resources/
-  prompts/      intent · research · photo-assess · reply
-  schema.sql    planner_session · planner_message · planner_candidate
-frontend/src/   Vue 3: pages(Home, Workspace) · components(대화·후보·일정·지도) · stores(SSE 리듀서)
+planner-spring/
+├── backend/
+│   └── src/main/
+│       ├── java/com/planner/
+│       │   ├── controller/
+│       │   ├── planner/
+│       │   ├── tool/
+│       │   ├── service/
+│       │   │   ├── external/
+│       │   │   │   ├── naver/
+│       │   │   │   └── booking/
+│       │   │   └── itinerary/
+│       │   ├── dao/
+│       │   ├── config/
+│       │   ├── domain/
+│       │   └── dto/
+│       └── resources/
+│           ├── prompts/
+│           ├── mapper/
+│           ├── schema.sql
+│           └── application.yml
+├── frontend/src/
+│   ├── pages/
+│   ├── components/
+│   ├── stores/
+│   └── api/
+└── docs/
 ```
+
+| 패키지 | 역할 (명세의 역할 구분) | 주요 클래스 |
+|---|---|---|
+| `controller` | REST API 수신, 흐름 시작 (**Client**) | `SessionController` · `MessageController` · `CandidateController` · `EventController`(SSE) |
+| `planner` | 다중 Tool 호출 순서 관리 (**Planner**), 실행 결과 저장소 (**Resource**) | `ConversationPlanner`(①~⑦) · `IntentInterpreter` · `CategoryResearchPlanner` · `EvidenceValidator` · `ReplyWriter` · `RunContext` |
+| `tool` | LLM이 부르는 기능 단위 (**Tool**), 로직은 service에 위임 | `IntentTool` · `PlaceTool` · `PhotoTool` · `WebSearchTool` · `RouteTool` · `RecommendationTool` |
+| `service` | 비즈니스 로직 | 세션 · 선택 · 일정 · SSE 이벤트 |
+| `service/external` | 외부 API 연동 | SerpApi · 카카오 · 이미지 다운로드 · `naver/`(장소 파서, 영업시간 해석) · `booking/`(예약 페이지 읽기) |
+| `service/itinerary` | 일정 계산 (LLM 미사용) | `ItineraryCalculator` |
+| `dao` | MyBatis Mapper | `SessionDao` + `resources/mapper/SessionDao.xml` |
+| `config` | LLM Client · Prompt · Tool 실행기 설정 | `LlmConfig` · `PromptConfig` · `AgentConfig` · `PlannerProperties` |
+| `resources/prompts` | 프롬프트 원문 (**Prompt**) | `intent` · `research` · `photo-assess` · `reply` |
+| `schema.sql` | 테이블 | `planner_session` · `planner_message` · `planner_candidate` |
+| `frontend/src` | Vue 3 화면 | `pages`(Home, Workspace) · `components`(대화·후보·일정·지도) · `stores`(SSE 반영) |
 
 ### Agent 실행 흐름
 
@@ -91,13 +116,17 @@ frontend/src/   Vue 3: pages(Home, Workspace) · components(대화·후보·일�
 flowchart TD
   M[POST 메시지] --> I["① 요청 해석 (LLM)<br/>recordUserIntent 1회"]
   I --> A["② 조건 적용 · ③ 후보 연산 (서버 규칙)"]
-  A -->|장소 등 필수 정보 없음| Q[되묻기]
-  A -->|재조사 대상 없음| P
-  A --> R["④ 카테고리 조사 루프 (LLM이 Tool 선택)<br/>findPlaces → assessPhotos / travelTime / searchWeb → submitRecommendations"]
+  A --> C{"조사할 카테고리 계산<br/>(후보 없음 · 항목 추가 · 취향/조건/제외 변경 · 약속 장소 변경 · 결정 교체 요청)"}
+  C -->|장소 등 필수 정보 없음| Q[되묻기]
+  C -->|"없음 (시각만 변경 · 결정한 카테고리)"| P
+  C -->|해당 카테고리만| R["④ 카테고리 조사 루프 (LLM이 Tool 선택)<br/>findPlaces → assessPhotos / travelTime / searchWeb → submitRecommendations"]
   R --> V["⑤ 증거 검증 · 후보 저장"]
   V --> P["⑥ 일정 계산 (서버)"]
   P --> S["⑦ 응답 작성 (LLM, 검증된 결과만)"]
+  S -.->|"다음 메시지: 조건 추가·변경, '다른 데로 바꿔줘'"| M
 ```
+
+**재조사는 메시지 단위로 일어난다**: 사용자가 취향·조건·약속 장소를 바꾸거나 결정한 곳을 "다른 데로 바꿔줘"라고 하면, 그 메시지의 run에서 **영향받은 카테고리만** 다시 조사한다. "케이크 예약 못 했어"는 그 업체를 제외하고 다른 곳을 찾을지 되묻는다. 이미 선택한 후보가 새 조건과 맞지 않으면 자동으로 바꾸지 않고 "재확인 필요"로 표시한다. 한 run 안에서 결과가 부족할 때 스스로 다시 찾는 재계획은 아직 없다.
 
 **루프가 도는 조건 / 끝나는 조건** (④): LLM이 Tool을 부르는 동안 반복하고, `submitRecommendations` 호출 · Tool 호출 없음 · 라운드/Tool/SerpApi 한도 · run 시간 초과 · 사용자 중지 중 하나면 끝난다. 한도에 걸리면 그때까지 검증된 후보만 저장하고 `PARTIAL`로 끝낸다.
 
