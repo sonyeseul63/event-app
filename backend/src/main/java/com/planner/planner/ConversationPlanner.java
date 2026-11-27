@@ -316,7 +316,12 @@ public class ConversationPlanner {
 		LocalDate today = LocalDate.now(clock.withZone(ClockConfig.SEOUL));
 		List<Candidate> out = new ArrayList<>();
 		Set<String> keep = new java.util.HashSet<>();
-		for (ResearchState.Accepted a : state.accepted()) {
+		// 취향 일치 단계 순으로 번호를 매긴다 (확인됨 → 일부 → 미확인 → 사진 미확인)
+		List<ResearchState.Accepted> ordered = state.accepted()
+			.stream()
+			.sorted(java.util.Comparator.comparingInt(x -> com.planner.domain.Enums.PreferenceFit.rank(x.fit())))
+			.toList();
+		for (ResearchState.Accepted a : ordered) {
 			PlaceObservation p = a.place();
 			String id = Candidate.idOf(category, p.placeId());
 			keep.add(id);
@@ -334,10 +339,10 @@ public class ConversationPlanner {
 			}
 			Candidate existing = s.candidate(id);
 			Candidate c = existing != null && existing.status() != CandidateStatus.REJECTED
-					? existing.refreshed(a.reasons(), notes, hours, version)
+					? existing.refreshed(a.reasons(), notes, hours, version, a.fit())
 					: new Candidate(id, category, s.nextDisplayNo(),
 							new Place(p.name(), p.link(), p.address(), p.lat(), p.lng()), p.bookingLink(), a.reasons(), notes,
-							hours, CandidateStatus.SUGGESTED, null, version, 1);
+							hours, CandidateStatus.SUGGESTED, null, version, 1, a.fit());
 			s.putCandidate(c);
 			s.putOpening(id, p.opening(), today);
 			out.add(c);
@@ -385,7 +390,11 @@ public class ConversationPlanner {
 				b.append("- 조건에 맞는 후보를 찾지 못함\n");
 			}
 			for (Candidate c : fresh) {
-				b.append("- ").append(c.displayNo()).append("번 ").append(c.place().name()).append(": ");
+				b.append("- ").append(c.displayNo()).append("번 ").append(c.place().name());
+				if (c.preferenceFit() != null) {
+					b.append(" [취향 ").append(fitLabel(c.preferenceFit())).append("]");
+				}
+				b.append(": ");
 				b.append(c.reasons().stream().map(r -> r.claim() + "(" + r.basis() + ")").collect(Collectors.joining("; ")));
 				if (!c.notes().isEmpty()) {
 					b.append(" / 확인 필요: ").append(String.join(", ", c.notes()));
@@ -417,6 +426,15 @@ public class ConversationPlanner {
 		}
 		out.add("마음에 드는 후보를 골라 주세요.");
 		return String.join(" ", out);
+	}
+
+	static String fitLabel(com.planner.domain.Enums.PreferenceFit f) {
+		return switch (f) {
+			case MATCH -> "사진으로 확인됨";
+			case PARTIAL -> "일부 확인됨";
+			case UNKNOWN -> "사진으로 확인 못 함";
+			case NOT_CHECKED -> "사진 미확인";
+		};
 	}
 
 	private static String categoryLabel(Category c) {

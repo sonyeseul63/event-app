@@ -47,7 +47,7 @@ class BookingServiceTest {
 		s.constraints(new ConstraintState(1, null, OffsetDateTime.parse("2026-12-05T18:00:00+09:00"), null, null, null,
 				List.of(Category.CAKE), Map.of(), Map.of(), Map.of()));
 		s.putCandidate(new Candidate("CAKE-1", Category.CAKE, 1, new Place("케이크집", null, null, null, null), link,
-				List.of(), List.of(), null, status, null, 1, 1));
+				List.of(), List.of(), null, status, null, 1, 1, null));
 		return s;
 	}
 

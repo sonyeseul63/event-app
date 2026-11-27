@@ -5,6 +5,7 @@ import java.util.List;
 
 import com.planner.domain.Enums.Basis;
 import com.planner.domain.Enums.CandidateStatus;
+import com.planner.domain.Enums.PreferenceFit;
 import com.planner.domain.Enums.Category;
 import com.planner.domain.Enums.TimeSource;
 
@@ -14,7 +15,7 @@ import com.planner.domain.Enums.TimeSource;
  */
 public record Candidate(String id, Category category, int displayNo, Place place, String bookingLink,
 		List<Reason> reasons, List<String> notes, OpeningHours openingHours, CandidateStatus status,
-		ScheduledTime scheduledTime, long evaluatedConstraintVersion, long version) {
+		ScheduledTime scheduledTime, long evaluatedConstraintVersion, long version, PreferenceFit preferenceFit) {
 
 	public Candidate {
 		reasons = List.copyOf(reasons);
@@ -40,14 +41,14 @@ public record Candidate(String id, Category category, int displayNo, Place place
 
 	public Candidate withStatus(CandidateStatus newStatus, ScheduledTime newTime) {
 		return new Candidate(id, category, displayNo, place, bookingLink, reasons, notes, openingHours, newStatus,
-				newTime, evaluatedConstraintVersion, version + 1);
+				newTime, evaluatedConstraintVersion, version + 1, preferenceFit);
 	}
 
 	public Candidate refreshed(List<Reason> newReasons, List<String> newNotes, OpeningHours hours,
-			long constraintVersion) {
+			long constraintVersion, PreferenceFit fit) {
 		CandidateStatus next = status == CandidateStatus.NEEDS_REVIEW ? CandidateStatus.SELECTED : status;
 		return new Candidate(id, category, displayNo, place, bookingLink, newReasons, newNotes, hours, next,
-				scheduledTime, constraintVersion, version + 1);
+				scheduledTime, constraintVersion, version + 1, fit);
 	}
 
 }

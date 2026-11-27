@@ -87,6 +87,11 @@ public class RunContext {
 		return ref == null ? null : observations.get(ref);
 	}
 
+	/** 한 장소의 특정 종류 관측 (예: 사진 판단 결과로 취향 일치 단계를 정할 때) */
+	public java.util.List<Observation> observations(String placeId, Kind kind) {
+		return observations.values().stream().filter(o -> kind == o.kind() && placeId.equals(o.placeId())).toList();
+	}
+
 	public int serpCalls() {
 		return serpCalls.get();
 	}

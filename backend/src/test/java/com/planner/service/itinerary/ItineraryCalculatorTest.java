@@ -48,7 +48,7 @@ class ItineraryCalculatorTest {
 	static Candidate cand(String id, Category cat, double lat, LocalTime userTime) {
 		return new Candidate(id, cat, 1, new Place(id, "https://map.naver.com/" + id, null, lat, lat), null, List.of(),
 				List.of(), null, CandidateStatus.SELECTED,
-				userTime == null ? null : new Candidate.ScheduledTime(userTime, TimeSource.USER_CONFIRMED), 1, 1);
+				userTime == null ? null : new Candidate.ScheduledTime(userTime, TimeSource.USER_CONFIRMED), 1, 1, null);
 	}
 
 	static ConstraintState constraints(Place origin) {

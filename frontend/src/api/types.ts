@@ -3,6 +3,8 @@
 export type Category = 'FLOWER' | 'CAKE' | 'RESTAURANT'
 export type CandidateStatus = 'SUGGESTED' | 'SELECTED' | 'CONFIRMED' | 'NEEDS_REVIEW' | 'REJECTED'
 export type Basis = 'CONFIRMED' | 'INFERRED' | 'ESTIMATED'
+/** 사진 판단으로 본 취향 일치 단계 (취향이 없으면 null) */
+export type PreferenceFit = 'MATCH' | 'PARTIAL' | 'UNKNOWN' | 'NOT_CHECKED'
 export type RunStatus = 'RUNNING' | 'SUCCEEDED' | 'PARTIAL' | 'FAILED' | 'CANCELLED'
 
 export interface Place {
@@ -39,6 +41,7 @@ export interface Candidate {
   scheduledTime: { value: string; source: 'SUGGESTED' | 'USER_CONFIRMED' } | null
   evaluatedConstraintVersion: number
   version: number
+  preferenceFit: PreferenceFit | null
 }
 
 export interface ConstraintState {

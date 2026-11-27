@@ -1,4 +1,4 @@
-import type { Basis, BookingCheckResult, CandidateStatus, Category, ItineraryStep } from '../api/types'
+import type { Basis, BookingCheckResult, CandidateStatus, Category, ItineraryStep, PreferenceFit } from '../api/types'
 
 export const CATEGORY_LABEL: Record<Category, string> = { FLOWER: '꽃다발', CAKE: '케이크', RESTAURANT: '식당' }
 export const CATEGORY_ICON: Record<Category, string> = { FLOWER: '🌷', CAKE: '🎂', RESTAURANT: '🍽' }
@@ -71,4 +71,16 @@ export const BOOKING_STATUS_LABEL: Record<BookingCheckResult['status'], string> 
   ACCESS_RESTRICTED: '예약 페이지 접근 제한',
   PARSE_CHANGED: '예약 페이지 구조 변경',
   TIMEOUT: '시간 초과',
+}
+
+export const FIT_LABEL: Record<PreferenceFit, string> = {
+  MATCH: '취향 확인됨',
+  PARTIAL: '취향 일부 확인',
+  UNKNOWN: '취향 미확인',
+  NOT_CHECKED: '사진 미확인',
+}
+
+/** 정렬 순서 (작을수록 앞). 취향이 없으면 확인됨과 같은 순서 */
+export function fitRank(f: PreferenceFit | null | undefined): number {
+  return f == null ? 0 : ['MATCH', 'PARTIAL', 'UNKNOWN', 'NOT_CHECKED'].indexOf(f)
 }

@@ -2,7 +2,7 @@
 import { computed, watch } from 'vue'
 
 import type { Candidate, Category } from '../api/types'
-import { CATEGORY_ICON, CATEGORY_LABEL } from '../lib/format'
+import { CATEGORY_ICON, CATEGORY_LABEL, fitRank } from '../lib/format'
 import { useWorkspace } from '../stores/workspace'
 import CandidateCard from './CandidateCard.vue'
 
@@ -23,12 +23,18 @@ watch(
   { immediate: true },
 )
 
-/** 결정 → 선택 → 재확인 → 추천 순, 같은 상태면 최신 번호가 위 */
+/** 결정 → 선택 → 재확인 → 추천 순, 같은 상태면 최신 조사 → 취향 일치 단계 → 번호 순 */
 const RANK: Record<string, number> = { CONFIRMED: 0, SELECTED: 1, NEEDS_REVIEW: 2, SUGGESTED: 3 }
 const list = computed<Candidate[]>(() =>
   ws.candidates
     .filter((c) => c.category === ws.activeCategory && c.status !== 'REJECTED')
-    .sort((a, b) => RANK[a.status] - RANK[b.status] || b.displayNo - a.displayNo),
+    .sort(
+      (a, b) =>
+        RANK[a.status] - RANK[b.status] ||
+        b.evaluatedConstraintVersion - a.evaluatedConstraintVersion ||
+        fitRank(a.preferenceFit) - fitRank(b.preferenceFit) ||
+        a.displayNo - b.displayNo,
+    ),
 )
 
 const countOf = (cat: Category) =>

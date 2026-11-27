@@ -36,6 +36,7 @@ const cake = (version: number, status: Candidate['status'] = 'SUGGESTED'): Candi
   status,
   scheduledTime: null,
   evaluatedConstraintVersion: 1,
+  preferenceFit: null,
   version,
 })
 

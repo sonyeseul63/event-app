@@ -15,7 +15,9 @@ import com.planner.service.external.naver.PlaceObservation;
  */
 public class ResearchState {
 
-	public record Accepted(PlaceObservation place, List<Reason> reasons, List<String> notes) {
+	/** @param fit 취향 일치 단계 (취향이 없으면 null) */
+	public record Accepted(PlaceObservation place, List<Reason> reasons, List<String> notes,
+			com.planner.domain.Enums.PreferenceFit fit) {
 	}
 
 	private final Category category;

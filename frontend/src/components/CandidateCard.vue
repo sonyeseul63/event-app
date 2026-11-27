@@ -2,7 +2,7 @@
 import { computed } from 'vue'
 
 import type { Basis, Candidate } from '../api/types'
-import { BASIS_LABEL, CATEGORY_ICON, checkedAtLabel, STATUS_LABEL } from '../lib/format'
+import { BASIS_LABEL, CATEGORY_ICON, checkedAtLabel, FIT_LABEL, STATUS_LABEL } from '../lib/format'
 import { useWorkspace } from '../stores/workspace'
 
 const props = defineProps<{ candidate: Candidate; stale: boolean }>()
@@ -31,6 +31,12 @@ const statusClass = computed(() =>
         <span v-if="candidate.status !== 'SUGGESTED'" :class="['badge', statusClass]">
           {{ candidate.status === 'NEEDS_REVIEW' ? '새 조건으로 재확인 필요' : STATUS_LABEL[candidate.status] }}
         </span>
+        <span
+          v-if="candidate.preferenceFit"
+          :class="['badge', candidate.preferenceFit === 'MATCH' ? 'ok' : candidate.preferenceFit === 'PARTIAL' ? 'brand' : 'plain']"
+          :title="candidate.preferenceFit === 'MATCH' ? '사진으로 취향을 확인했어요' : '사진으로 취향을 확인하지 못해 순서를 낮췄어요. 확인 필요 메모를 봐 주세요'"
+          >{{ FIT_LABEL[candidate.preferenceFit] }}</span
+        >
         <span v-if="stale" class="badge plain">이전 조건 기준 추천</span>
       </div>
       <h3>{{ candidate.place.name }}</h3>

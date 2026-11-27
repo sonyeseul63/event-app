@@ -87,7 +87,7 @@ public class CategoryResearchPlanner {
 						serpLimit),
 					new PhotoTool(photos, ctx, state), new WebSearchTool(web, ctx, state, serpLimit),
 					new RouteTool(routes, ctx, state, c.meetingPlace(), c.travelMode()),
-					new RecommendationTool(ctx, state)))
+					new RecommendationTool(ctx, state, hasPreferences(c, category))))
 			.build();
 		Map<String, Object> vars = new java.util.HashMap<>(variables(c, category, excluded));
 		vars.put("attempt", attempt.instruction());
@@ -120,6 +120,12 @@ public class CategoryResearchPlanner {
 			}
 			prompt = new Prompt(r.conversationHistory(), options);
 		}
+	}
+
+	/** 이 카테고리(또는 공통)에 사용자가 말한 취향이 있으면 사진 판단으로 일치 단계를 매긴다 */
+	static boolean hasPreferences(ConstraintState c, Category category) {
+		return !c.preferences().getOrDefault(category.name(), List.of()).isEmpty()
+				|| !c.preferences().getOrDefault(ConstraintState.COMMON, List.of()).isEmpty();
 	}
 
 	static Map<String, Object> variables(ConstraintState c, Category category, Set<String> excluded) {
