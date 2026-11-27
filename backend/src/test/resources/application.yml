@@ -1,4 +1,16 @@
-# 테스트는 외부 키·.env 없이 실행한다 (main의 application.yml을 대체)
+# 테스트는 외부 키·.env·MySQL 없이 실행한다 (main의 application.yml을 대체)
+spring:
+  datasource:
+    url: jdbc:h2:mem:planner;MODE=MySQL;DATABASE_TO_LOWER=TRUE;DB_CLOSE_DELAY=-1
+    username: sa
+    password: ""
+  sql:
+    init:
+      mode: always
+
+mybatis:
+  mapper-locations: classpath:mapper/*.xml
+
 planner:
   llm:
     base-url: ""

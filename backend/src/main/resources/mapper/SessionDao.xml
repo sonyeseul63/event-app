@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.planner.dao.SessionDao">
+
+  <resultMap id="session" type="com.planner.dao.SessionDao$SessionRow">
+    <constructor>
+      <idArg column="session_id" javaType="java.lang.String"/>
+      <arg column="member_id" javaType="java.lang.Long"/>
+      <arg column="constraints_json" javaType="java.lang.String"/>
+      <arg column="itinerary_json" javaType="java.lang.String"/>
+      <arg column="last_display_no" javaType="_int"/>
+      <arg column="created_at" javaType="java.time.LocalDateTime"/>
+      <arg column="updated_at" javaType="java.time.LocalDateTime"/>
+    </constructor>
+  </resultMap>
+
+  <resultMap id="message" type="com.planner.dao.SessionDao$MessageRow">
+    <constructor>
+      <idArg column="message_id" javaType="java.lang.String"/>
+      <arg column="session_id" javaType="java.lang.String"/>
+      <arg column="role" javaType="java.lang.String"/>
+      <arg column="text" javaType="java.lang.String"/>
+      <arg column="candidate_ids_json" javaType="java.lang.String"/>
+      <arg column="created_at" javaType="java.time.LocalDateTime"/>
+    </constructor>
+  </resultMap>
+
+  <resultMap id="candidate" type="com.planner.dao.SessionDao$CandidateRow">
+    <constructor>
+      <arg column="session_id" javaType="java.lang.String"/>
+      <arg column="candidate_id" javaType="java.lang.String"/>
+      <arg column="category" javaType="java.lang.String"/>
+      <arg column="status" javaType="java.lang.String"/>
+      <arg column="display_no" javaType="_int"/>
+      <arg column="data_json" javaType="java.lang.String"/>
+      <arg column="opening_json" javaType="java.lang.String"/>
+      <arg column="version" javaType="_long"/>
+      <arg column="updated_at" javaType="java.time.LocalDateTime"/>
+    </constructor>
+  </resultMap>
+
+  <insert id="insertSession">
+    INSERT INTO planner_session (session_id, member_id, constraints_json, itinerary_json, last_display_no, created_at, updated_at)
+    VALUES (#{sessionId}, #{memberId}, #{constraintsJson}, #{itineraryJson}, #{lastDisplayNo}, #{createdAt}, #{updatedAt})
+  </insert>
+
+  <update id="updateSession">
+    UPDATE planner_session
+    SET constraints_json = #{constraintsJson}, itinerary_json = #{itineraryJson},
+        last_display_no = #{lastDisplayNo}, updated_at = #{updatedAt}
+    WHERE session_id = #{sessionId}
+  </update>
+
+  <select id="findSession" resultMap="session">
+    SELECT session_id, member_id, constraints_json, itinerary_json, last_display_no, created_at, updated_at
+    FROM planner_session WHERE session_id = #{sessionId}
+  </select>
+
+  <insert id="insertMessage">
+    INSERT INTO planner_message (message_id, session_id, role, text, candidate_ids_json, created_at)
+    VALUES (#{messageId}, #{sessionId}, #{role}, #{text}, #{candidateIdsJson}, #{createdAt})
+  </insert>
+
+  <select id="findMessages" resultMap="message">
+    SELECT message_id, session_id, role, text, candidate_ids_json, created_at
+    FROM planner_message WHERE session_id = #{sessionId} ORDER BY created_at, message_id
+  </select>
+
+  <select id="countMessages" resultType="int">
+    SELECT COUNT(*) FROM planner_message WHERE session_id = #{sessionId}
+  </select>
+
+  <update id="updateCandidate">
+    UPDATE planner_candidate
+    SET category = #{category}, status = #{status}, display_no = #{displayNo}, data_json = #{dataJson},
+        opening_json = #{openingJson}, version = #{version}, updated_at = #{updatedAt}
+    WHERE session_id = #{sessionId} AND candidate_id = #{candidateId}
+  </update>
+
+  <insert id="insertCandidate">
+    INSERT INTO planner_candidate (session_id, candidate_id, category, status, display_no, data_json, opening_json, version, updated_at)
+    VALUES (#{sessionId}, #{candidateId}, #{category}, #{status}, #{displayNo}, #{dataJson}, #{openingJson}, #{version}, #{updatedAt})
+  </insert>
+
+  <select id="findCandidates" resultMap="candidate">
+    SELECT session_id, candidate_id, category, status, display_no, data_json, opening_json, version, updated_at
+    FROM planner_candidate WHERE session_id = #{sessionId} ORDER BY display_no
+  </select>
+
+</mapper>

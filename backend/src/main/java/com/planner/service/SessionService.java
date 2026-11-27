@@ -1,33 +1,33 @@
 package com.planner.service;
 
-import java.time.Clock;
-import java.util.UUID;
-
 import org.springframework.stereotype.Service;
 
-import com.planner.api.dto.SessionSnapshot;
 import com.planner.domain.Session;
-import com.planner.repository.SessionRepository;
+import com.planner.dto.SessionSnapshot;
 
 @Service
 public class SessionService {
 
-	private final SessionRepository repository;
+	private final SessionStore store;
 
-	private final Clock clock;
+	private final MemberService members;
 
-	public SessionService(SessionRepository repository, Clock clock) {
-		this.repository = repository;
-		this.clock = clock;
+	public SessionService(SessionStore store, MemberService members) {
+		this.store = store;
+		this.members = members;
 	}
 
-	public Session create() {
+	/** @param memberId 선택. 있으면 회원 정보 Tool이 출발지·취향 기본값으로 쓴다 */
+	public Session create(Long memberId) {
+		if (memberId != null) {
+			members.get(memberId);
+		}
 		// 세션 ID는 추측할 수 없는 UUID (인증은 MVP 범위 밖, §10)
-		return repository.save(new Session(UUID.randomUUID().toString(), clock.instant()));
+		return store.create(memberId);
 	}
 
 	public Session get(String sessionId) {
-		return repository.findById(sessionId).orElseThrow(() -> new SessionNotFoundException(sessionId));
+		return store.find(sessionId).orElseThrow(() -> new NotFoundException("SESSION_NOT_FOUND", "세션을 찾을 수 없습니다."));
 	}
 
 	public SessionSnapshot snapshot(String sessionId) {

@@ -19,6 +19,7 @@ public record Itinerary(Instant computedAt, long constraintVersion, List<Step> s
 			StepTimeSource timeSource, List<String> basis, List<String> warnings) {
 
 		public Step {
+			time = time == null ? null : time.atZoneSameInstant(ConstraintState.ZONE).toOffsetDateTime();
 			basis = List.copyOf(basis);
 			warnings = List.copyOf(warnings);
 		}

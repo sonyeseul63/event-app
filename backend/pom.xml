@@ -19,10 +19,23 @@
   <properties>
     <java.version>21</java.version>
     <spring-ai.version>2.1.0</spring-ai.version>
+    <mybatis-spring-boot.version>4.1.0</mybatis-spring-boot.version>
   </properties>
 
   <dependencyManagement>
     <dependencies>
+      <!-- OpenTelemetry exporter(okhttp 5)와 openai-java(okhttp 4)가 함께 올라온다.
+           okio가 3.6으로 내려가면 okhttp 5가 NoSuchMethodError로 실패하므로 하위 호환되는 3.16으로 고정한다. -->
+      <dependency>
+        <groupId>com.squareup.okio</groupId>
+        <artifactId>okio</artifactId>
+        <version>3.16.4</version>
+      </dependency>
+      <dependency>
+        <groupId>com.squareup.okio</groupId>
+        <artifactId>okio-jvm</artifactId>
+        <version>3.16.4</version>
+      </dependency>
       <dependency>
         <groupId>org.springframework.ai</groupId>
         <artifactId>spring-ai-bom</artifactId>
@@ -53,9 +66,27 @@
       <artifactId>spring-ai-openai</artifactId>
     </dependency>
 
+    <!-- DAO 계층: MyBatis + MySQL (명세서 필수 라이브러리) -->
+    <dependency>
+      <groupId>org.mybatis.spring.boot</groupId>
+      <artifactId>mybatis-spring-boot-starter</artifactId>
+      <version>${mybatis-spring-boot.version}</version>
+    </dependency>
+    <dependency>
+      <groupId>com.mysql</groupId>
+      <artifactId>mysql-connector-j</artifactId>
+      <scope>runtime</scope>
+    </dependency>
+
     <dependency>
       <groupId>org.springframework.boot</groupId>
       <artifactId>spring-boot-starter-test</artifactId>
+      <scope>test</scope>
+    </dependency>
+    <!-- 테스트는 H2(MySQL 모드)로 DB 계정 없이 실행 -->
+    <dependency>
+      <groupId>com.h2database</groupId>
+      <artifactId>h2</artifactId>
       <scope>test</scope>
     </dependency>
     <dependency>

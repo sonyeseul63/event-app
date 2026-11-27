@@ -17,7 +17,11 @@ public record ConstraintState(long version, String purpose, OffsetDateTime appoi
 
 	public static final String COMMON = "COMMON";
 
+	/** 약속 시각은 항상 Asia/Seoul 오프셋으로 둔다. JSON 복원 시 UTC로 바뀌어도 시각 계산이 틀어지지 않게 한다. */
+	public static final java.time.ZoneId ZONE = java.time.ZoneId.of("Asia/Seoul");
+
 	public ConstraintState {
+		appointmentAt = appointmentAt == null ? null : appointmentAt.atZoneSameInstant(ZONE).toOffsetDateTime();
 		categories = List.copyOf(categories);
 		preferences = Map.copyOf(preferences);
 		hardConstraints = Map.copyOf(hardConstraints);
