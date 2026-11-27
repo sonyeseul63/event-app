@@ -1,6 +1,10 @@
 package com.planner.planner;
 
+import java.util.Arrays;
 import java.util.List;
+import java.util.Map;
+import java.util.Set;
+import java.util.stream.Collectors;
 import java.util.Optional;
 
 import com.planner.domain.ConstraintState;
@@ -26,6 +30,12 @@ public record ResearchAttempt(Strategy strategy, Place center, String instructio
 		WIDER_AREA
 	}
 
+	/** 카테고리별 검색 키워드. 첫 번째가 첫 조사의 기본 키워드이고, 재조사 때는 아직 안 쓴 키워드를 권한다. */
+	static final Map<Category, List<String>> KEYWORDS = Map.of(
+			Category.FLOWER, List.of("꽃집", "꽃다발", "플라워샵", "꽃"),
+			Category.CAKE, List.of("케이크", "레터링케이크", "주문제작케이크", "베이커리", "디저트카페"),
+			Category.RESTAURANT, List.of("맛집", "레스토랑", "식당", "다이닝"));
+
 	/** 출발지가 약속 장소에서 이 거리보다 가까우면 같은 동네로 보고 출발지 전략을 쓰지 않는다. */
 	static final double SAME_AREA_METERS = 1_500;
 
@@ -44,6 +54,7 @@ public record ResearchAttempt(Strategy strategy, Place center, String instructio
 			return Optional.empty();
 		}
 		String used = previousQueries.isEmpty() ? "(없음)" : String.join(", ", previousQueries);
+		String keywords = String.join(", ", unusedKeywords(category, previousQueries));
 		Place origin = c.origin();
 		boolean pickup = category == Category.CAKE || category == Category.FLOWER;
 		if (pickup && origin != null && origin.hasLocation() && farApart(origin, meeting)) {
@@ -51,15 +62,28 @@ public record ResearchAttempt(Strategy strategy, Place center, String instructio
 					재조사: 약속 장소(%s) 주변에서는 근거를 갖춘 후보를 찾지 못했다. 이번에는 출발지(%s) 주변에서 오는 길에 픽업할 곳을 찾는다.
 					- 검색어는 '%s + 기본 키워드'로 시작하고, 취향 단어는 가장 중요한 1개만 쓰거나 뺀다.
 					- 이전 검색어와 다른 검색어를 쓴다. 이전 검색어: %s
-					- 증거 규칙은 그대로 지킨다.""".formatted(meeting.name(), origin.name(), origin.name(), used),
+					- 업종 키워드를 아직 안 쓴 것으로 바꿔 본다: %s
+					- 증거 규칙은 그대로 지킨다.""".formatted(meeting.name(), origin.name(), origin.name(), used, keywords),
 					"약속 장소 주변에서 찾지 못해 출발지(" + origin.name() + ") 주변에서 찾은 후보"));
 		}
 		return Optional.of(new ResearchAttempt(Strategy.WIDER_AREA, meeting, """
 				재조사: 약속 장소(%s) 바로 주변에서는 근거를 갖춘 후보를 찾지 못했다. 이번에는 범위를 넓혀 찾는다.
 				- 약속 장소가 속한 구·동 이름이나 인근 역 이름으로 검색한다 (예: 강남역 → 강남구, 역삼역, 신논현역).
 				- 취향 단어는 가장 중요한 1개만 쓰거나 빼고, 이전 검색어와 다른 검색어를 쓴다. 이전 검색어: %s
-				- 증거 규칙은 그대로 지킨다.""".formatted(meeting.name(), used),
+				- 업종 키워드를 아직 안 쓴 것으로 바꿔 본다: %s
+				- 증거 규칙은 그대로 지킨다.""".formatted(meeting.name(), used, keywords),
 				"약속 장소 바로 주변에서 찾지 못해 범위를 넓혀 찾은 후보 — 이동시간을 확인해 주세요"));
+	}
+
+	/** 이전 검색어에 단어로 들어가지 않은 키워드 (예: "강남역 꽃집"을 썼으면 꽃다발·플라워샵·꽃). 모두 썼으면 전체 */
+	static List<String> unusedKeywords(Category category, List<String> previousQueries) {
+		Set<String> words = previousQueries.stream()
+			.flatMap(q -> Arrays.stream(q.split("\\s+")))
+			.map(String::strip)
+			.collect(Collectors.toSet());
+		List<String> all = KEYWORDS.get(category);
+		List<String> unused = all.stream().filter(k -> !words.contains(k)).toList();
+		return unused.isEmpty() ? all : unused;
 	}
 
 	public boolean isRetry() {

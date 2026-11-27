@@ -142,12 +142,9 @@ public class CategoryResearchPlanner {
 		};
 	}
 
+	/** 첫 조사의 기본 키워드 (재조사 대체 키워드 목록의 첫 번째와 같다) */
 	static String keyword(Category c) {
-		return switch (c) {
-			case FLOWER -> "꽃집";
-			case CAKE -> "케이크";
-			case RESTAURANT -> "맛집";
-		};
+		return ResearchAttempt.KEYWORDS.get(c).get(0);
 	}
 
 }
