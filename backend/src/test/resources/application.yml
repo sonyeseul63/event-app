@@ -1,0 +1,28 @@
+# 테스트는 외부 키·.env 없이 실행한다 (main의 application.yml을 대체)
+planner:
+  llm:
+    base-url: ""
+    api-key: ""
+    model: test-model
+    reasoning-effort: low
+  serpapi:
+    api-key: ""
+    max-calls-per-run: 8
+  agent:
+    max-rounds-per-category: 5
+    max-tool-calls-per-category: 10
+    run-timeout: 90s
+
+management:
+  tracing:
+    export:
+      otlp:
+        enabled: false
+  otlp:
+    metrics:
+      export:
+        enabled: false
+  logging:
+    export:
+      otlp:
+        enabled: false

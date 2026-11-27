@@ -1,0 +1,3774 @@
+{
+ "search_information": {
+  "total_results": 385,
+  "list_type": "rest"
+ },
+ "local_results": [
+  {
+   "title": "필로시코스 포레앙쥬",
+   "place_id": "2077195995",
+   "link": "https://map.naver.com/p/entry/place/2077195995",
+   "type": "꽃집,꽃배달",
+   "rating": 4.97,
+   "reviews": 445,
+   "address": "서울 성동구 성수동1가",
+   "road_address": "상원길 52 1층",
+   "lot_address": "성수동1가 13-135",
+   "distance": "6.5km",
+   "open_state": "영업 중",
+   "hours": "20:00에 영업 종료",
+   "naver_pay": true,
+   "thumbnail": "https://ldb-phinf.pstatic.net/20261016_141/1792154015113nI1TR_JPEG/IMG_9288.jpg",
+   "image_count": 20,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20261016_141/1792154015113nI1TR_JPEG/IMG_9288.jpg",
+    "https://ldb-phinf.pstatic.net/20261016_241/1792154015932jyCVp_JPEG/IMG_9289.jpg",
+    "https://ldb-phinf.pstatic.net/20261016_202/1792154015402rI2ur_JPEG/IMG_9290.jpg",
+    "https://ldb-phinf.pstatic.net/20261016_223/1792154015351UiqJx_JPEG/IMG_9291.jpg",
+    "https://ldb-phinf.pstatic.net/20260818_184/1787026865294Fcsld_JPEG/IMG_5927.jpg",
+    "https://ldb-phinf.pstatic.net/20260818_97/17870268647265R1KU_JPEG/IMG_7261.jpg",
+    "https://ldb-phinf.pstatic.net/20260818_60/1787026865622jBMbi_JPEG/IMG_5944.jpg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA4MTdfNDMg/MDAxNzg2OTQwMjUyNjk5.Qa_sLCETRsG-5uSliaXybcecXwIszCCNtwZBwMa0gFog.AbjcsbhNOXUvViYPVadLfg0eR6-jCJFGhqKwPMgsjqgg.JPEG/75C3CB37-0193-43B5-93BA-A83719BC152E.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjEwMjdfODkg/MDAxNzkzMDkzNTMyODQy.QBuPZHXKqbADP1Bvho9m4D_FneCdJdfcLu9Dovpv0S4g.Kr1nEBCfGN-p-JeX6F-oDBxIqyOzgWfuHRWsjgE5G_Ug.JPEG/20261027_183031.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjExMjBfOTcg/MDAxNzk1MTM3NDc2MjQ3.L64GiCGjkBOo3HjBgEK8IrIPQnaao75R6BQr0cYHImgg.d98Nr0Hd68kSp_g4ZNDzKAc-_DFxuEjB0GjTuDbl_nkg.JPEG/20261120_101610.jpg.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA4MjBfMTk0/MDAxNzg3MjAzMjYxMDk4.pBSOfsqMsLLsIlXdXf9NDfALfW8Lyey6sfN3UHBbhc0g.T_4vH_o4TNNuLTgdW7NCO0UoEmzUPfH07hvDSlakEO4g.JPEG/9EF9AC86-084F-47B2-A2CE-8DEF946416B8.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA5MTdfMjM3/MDAxNzg5NjE2MzIwNzgz.fa40-ClVJb95Bdm8E7hp47GePgI3bCRUuKNqsdmpp9Qg.E3A-jXJquh9o0rCScsrlDTk7Qp2SyNjnAWioiksNUCYg.JPEG/CD428F80-ACBD-4285-BE4A-54B6F0AE4496.jpeg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "다들 이런 꽃 처음 봤다고 이쁘다고 신기해했어요ㅎㅎ"
+    },
+    {
+     "snippet": "요즘 유행하는 비즈 꽃다발!!"
+    },
+    {
+     "snippet": "꽃 생각보다 너무 예쁘게 만들어주셔서 감사합니다!"
+    }
+   ],
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/12/bizes/1717128",
+   "gps_coordinates": {
+    "latitude": 37.5486448,
+    "longitude": 127.0483251
+   }
+  },
+  {
+   "title": "꽃향기플라워",
+   "place_id": "32839901",
+   "link": "https://map.naver.com/p/entry/place/32839901",
+   "type": "꽃집,꽃배달",
+   "rating": 4.7,
+   "reviews": 1741,
+   "coupon": "3% 할인 쿠폰",
+   "address": "서울 성동구 성수동2가",
+   "road_address": "성수일로8길 42 삼원빌딩 1층 5호",
+   "lot_address": "성수동2가 300-6",
+   "distance": "7.2km",
+   "open_state": "영업 중",
+   "hours": "23:00에 영업 종료",
+   "naver_pay": true,
+   "thumbnail": "https://ldb-phinf.pstatic.net/20260819_14/1787094917969257YL_JPEG/1000100447.jpg",
+   "image_count": 112,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20260819_14/1787094917969257YL_JPEG/1000100447.jpg",
+    "https://ldb-phinf.pstatic.net/20260819_60/1787094917972zIDNg_JPEG/1000100423.jpg.jpg",
+    "https://ldb-phinf.pstatic.net/20260819_77/1787094918008J2SxV_JPEG/1000100419.jpg",
+    "https://ldb-phinf.pstatic.net/20250113_10/1736732956423CqNuQ_JPEG/1000039094.jpg",
+    "https://ldb-phinf.pstatic.net/20250313_36/1741832261883EyszB_JPEG/1000045624.jpg",
+    "https://ldb-phinf.pstatic.net/20250313_217/1741832262413R7QG7_JPEG/1000045576.jpg",
+    "https://ldb-phinf.pstatic.net/20250313_275/1741832262293cWKz3_JPEG/1000045134.jpg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTA3MDJfMjcy/MDAxNzUxNDQzNTEyMzc4.J-AjUK_PId3RTl2qeck4I7oTB1KLxLkEOrFLXEbkQSwg.vn4nvu7EXJQBfSL1INtTJYxXnHgWWSsD4jr19UMBHCkg.JPEG/1000033836.jpg.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTA0MDFfMjg2/MDAxNzQzNDg3NDQ3NDU1.Tla5IaPXtbFZQGaGUKwF8uroe18n34id1kWZfItG470g.NnJmKxOJgiK6Uh7uG6F5s2KPdz9YBM-XYaU5V7MOQOUg.JPEG/DB40F4DF-FE64-4E1A-97F6-435C86ED7966.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjExMTBfMTUg/MDAxNzk0MzAyMTIxMzY1.8EtdMfnemwTfmc1feTkk1MoKKGFzxi2Nya1NJ8W9h8sg.O8xHkBGY14_-MfvC1Ibq0ifi_iIQm5tpYFZ03uUS83Mg.JPEG/69085.jpg.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA2MjhfMTY1/MDAxNzgyNjIxODQwNzkx.zC8PDuAeABpVCl8sOhHYzmQsg80Hz8V7R__OJFl66LAg.lwyvtqXVb2OiV6LKbP6d6v6AL7Oylv5LmOgVjXrsAncg.JPEG/7C534620-14C6-427F-A57D-A7000ACF1DB1.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNDEyMjFfNTMg/MDAxNzM0NzYwNDIwNDEw.rqw4n2M9zt20kakdBVEMnIXBd1A_2xJYTsuRAygXfbUg.EwyvzfdLM8aT5YRfBdMtmy9VA__zvg-Sl0aplZfAhusg.JPEG/1000087685.jpg.jpg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "여기도 진쨔 쓸 수 밖에 없는 리얼 내돈내산 찐꽃맛집 또간집, 원래 제가 꽃문외한에 별 안좋아인간이였는데 꽃 살 일들이 쬐까 있어서 손품서칭하다가 찾은곳인데 아주 사장님 안목이 대왕짱이시고 가격도 대왕짱, 첫번째 사진 저 꽃 3만원인데 와 파스텔톤구성 넘예,, 3만원이면 대박 우왕 2만원과 만원구성도 예쁘게 해두셔서 그냥 가도 맘에 드는거 무조건 있슴다 저도 그냥 예약안하고 갔는데도 대박스였어"
+    },
+    {
+     "snippet": "☘️🌸🩷 최근에 갔던 꽃집 중에 제일 양많고 색감이 예뻤어요!!",
+     "snippet_highlighted_words": [
+      "꽃집"
+     ]
+    },
+    {
+     "snippet": "진짜 맞춤제작 맛집💖💖💖💖💖 혹시나해서 원하는 분위기의 꽃느낌을 말씀드렸는데 완전 원하던 분위기로 만들어주셨어요!!!"
+    }
+   ],
+   "talktalk_link": "http://talk.naver.com/wc5gwm?frm=pnmb",
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/6/bizes/540813",
+   "gps_coordinates": {
+    "latitude": 37.5453832,
+    "longitude": 127.0550105
+   }
+  },
+  {
+   "title": "계절상점",
+   "place_id": "1905363791",
+   "link": "https://map.naver.com/p/entry/place/1905363791",
+   "type": "꽃집,꽃배달",
+   "reviews": 141,
+   "address": "서울 성동구 성수동1가",
+   "road_address": "서울숲4길 17 3층",
+   "lot_address": "성수동1가 668-27",
+   "distance": "6.1km",
+   "phone": "0507-1465-8177",
+   "open_state": "영업 중",
+   "hours": "22:00에 영업 종료",
+   "naver_pay": true,
+   "thumbnail": "https://ldb-phinf.pstatic.net/20240620_32/17188684273572h08a_JPEG/IMG_9656.jpeg",
+   "image_count": 23,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20240620_32/17188684273572h08a_JPEG/IMG_9656.jpeg",
+    "https://ldb-phinf.pstatic.net/20231223_204/1703313747852zPgGq_JPEG/87F278AE-E9B0-4556-ADD4-1F1132069000.jpeg",
+    "https://ldb-phinf.pstatic.net/20241022_97/1729592448719zxBw9_PNG/IMG_2157.png",
+    "https://naverbooking-phinf.pstatic.net/20241212_100/1733976976444U62AI_JPEG/image.jpg",
+    "https://naverbooking-phinf.pstatic.net/20241212_23/1733976909785pYpQ5_JPEG/image.jpg",
+    "https://ldb-phinf.pstatic.net/20230506_103/1683308858271i1gFm_JPEG/F06CE91A-C2D4-4046-84D8-32057BB7B0CC.jpeg",
+    "https://ldb-phinf.pstatic.net/20220923_117/1663914444703RMx0a_JPEG/FEE78DEC-BED6-4CE8-B0A4-8C0A34C170FB.jpeg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjAxMTBfNzQg/MDAxNzY4MDA4NzMwNDQ2.ZVbZUvXgWclBfZvjpCG2zdEVqY-n48VQ28sjADtBQjgg.ooxLlhfNYDtXNT_ngWdmg8MlvEQjVC_HyeTeT230PBEg.JPEG/CB34697B-F83F-4A47-A859-BFD04AD2CA3E.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjExMDlfMjk0/MDAxNzk0MjE3MDQxMzYw.Bt1gfCphHMd0hTcMkYow9xycM03EJRJ9IfIleqjt-uYg.TS6SCH9-s7aepypl7OXic4rWdC6rL0fQVyuXtEPIKQEg.JPEG/6BC1D686-486A-4953-81B9-31D5EC0C6972.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA5MjNfMTI1/MDAxNzkwMTMyOTgwNDc4.tuXP8RGaxhn1JzR8D1Welxv5yXfzypKpScAQUgGSHMYg.cyu-8YgML-xJdPC9nPyMTZoHNO_KaeNH7S7yeJqMlxcg.JPEG/5521BB74-FC51-4B25-8D20-25CAC322F661.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA4MTdfMjQ0/MDAxNzg2OTM5NjkzMDc4.sUYGbRKAc6vtjQp3goSBm4hmVwrPen81370cBfVb5B4g.kTbKYrylQz0ebeEx-wRRjaUKmpidEXxJ3_ZFhHfD_G4g.JPEG/0B528769-60C0-4D22-AC08-29C6273EE33F.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjAxMDJfMjUz/MDAxNzY3Mjk1MTU4ODY5.3O-U1MV_yTy2ahiJDHlKinUjQB_l-CAjGF9N-qZfXbwg.WU7b9pvRsUA7hRpPKLEOI3ex6POMmnzjCuuLP_50V5gg.JPEG/D868988B-B654-4F86-B263-715CCD852CB6.jpeg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "장식된 꽃들도 생화여서 기분도 좋아지네요 ㅎㅎ"
+    },
+    {
+     "snippet": "꽃과 함께 차 한잔 생각냘때 방문하면 좋아요"
+    },
+    {
+     "snippet": "살짝 멀지만 항상 꽃선물할때는 오는 곳! 원하는 느낌으로 잘 만들어주시구 친절하십니다!!"
+    }
+   ],
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/13/bizes/832647",
+   "gps_coordinates": {
+    "latitude": 37.5473883,
+    "longitude": 127.0429496
+   }
+  },
+  {
+   "title": "샌프란시스코플라워",
+   "place_id": "1222147427",
+   "link": "https://map.naver.com/p/entry/place/1222147427",
+   "type": "꽃집,꽃배달",
+   "rating": 4.76,
+   "reviews": 239,
+   "address": "서울 성동구 성수동1가",
+   "road_address": "왕십리로4길 13 1층",
+   "lot_address": "성수동1가 656-1229",
+   "distance": "6.4km",
+   "phone": "0507-1361-2025",
+   "open_state": "영업 중",
+   "hours": "20:00에 영업 종료",
+   "naver_pay": true,
+   "thumbnail": "https://ldb-phinf.pstatic.net/20260414_10/1776161896151B6mUH_JPEG/IMG_1731.jpeg",
+   "image_count": 113,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20260414_10/1776161896151B6mUH_JPEG/IMG_1731.jpeg",
+    "https://ldb-phinf.pstatic.net/20261029_200/17932600212327aYQS_JPEG/IMG_6536.jpg",
+    "https://ldb-phinf.pstatic.net/20261029_124/17932600201755fiiC_JPEG/IMG_6454.jpg",
+    "https://ldb-phinf.pstatic.net/20261029_93/17932600159892zb6v_JPEG/IMG_6187.jpg",
+    "https://ldb-phinf.pstatic.net/20261029_264/1793260018147FFJMj_JPEG/IMG_6499.jpg",
+    "https://ldb-phinf.pstatic.net/20261029_39/1793260021827HXEqx_JPEG/IMG_6490.jpg",
+    "https://ldb-phinf.pstatic.net/20261029_161/1793260019495dX6cs_JPEG/IMG_6143.jpg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTAyMTRfMTgz/MDAxNzM5NTQwMjQzODU0.GwTq1_uFoaMcB8X_7CMmaK8dOgz9oyiy3U-hc81SYnAg.HB8M9CKiEYTkuiFKeScsB1GuIHLuNRK9M2wNbGBw0QIg.JPEG/96C533AC-C17F-4BD0-A412-F87724DA9134.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjExMTVfMTQw/MDAxNzk0NzE1OTg1NTY5.4G4iR1NqroYcHNMZfxZrGG4PaSqNfo3gE2iS6oHGqOMg.QrX4h3fIvxWyPVJur2RGdbLHX0mgPoM8D5mOAP83-X0g.JPEG/0219FF52-A135-435A-A293-0A61C3425D8D.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTEwMjFfMjk4/MDAxNzYxMDAyNzI0MDM3.5eOz3bNqSJ9ywMpDUEyntTLb6n36i-iQBFW-eL1PFikg.Xx4QkX-vaAIisFQ7urUqQ9zmlOx1SNTQj4xbj9XYPq0g.JPEG/F469AB03-A380-4717-9F88-95E84BE49A0D.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjExMTFfNjIg/MDAxNzk0Mzc1Nzg2NzA3.ZIvpQ6RL8j-rnRmUb9w1CCTWJjixPacMjfjhgigNIl4g.jgo-b3k8R-D3o1tYDWTgE4SG7UaYcUPeIPnMLHK1ZzEg.JPEG/IMG_0960.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjEwMTlfMjYx/MDAxNzkyMzc4MDkzMTU2.jCe_7_-C9rPN_F0s46bwLUr3p-vPdhcnY1aiQTdusYQg.6TCpZvDBNV468gXrk3dsd4fMMEzz78g88qTdAJdEPRIg.JPEG/E49F50F4-7055-46B6-8E56-D3603BC51C84.jpeg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "발렌타인데이어서 꽃 구매했어요~"
+    },
+    {
+     "snippet": "한달 늦은 후기지만 조합도 너무 잘해주시고 예약없이 늦은 시간에 급하게 갔는데도 꽃도 너무 싱싱해서 너무너무 만족했어요 ㅎㅎㅎ"
+    },
+    {
+     "snippet": "💚 꽃은 물론 너무 이뿌구요"
+    }
+   ],
+   "talktalk_link": "http://talk.naver.com/wb8gjvd?frm=pnmb",
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/6/bizes/1606621",
+   "gps_coordinates": {
+    "latitude": 37.5459893,
+    "longitude": 127.0459146
+   }
+  },
+  {
+   "title": "플무드",
+   "place_id": "1353868363",
+   "link": "https://map.naver.com/p/entry/place/1353868363",
+   "type": "꽃집,꽃배달",
+   "rating": 4.97,
+   "reviews": 569,
+   "coupon": "알림받기 하면 3,000원 할인 쿠폰",
+   "address": "서울 성동구 성수동2가",
+   "road_address": "광나루로4가길 29 1층 플무드",
+   "lot_address": "성수동2가 299-16",
+   "distance": "7.1km",
+   "phone": "0507-1478-2126",
+   "open_state": "영업 중",
+   "hours": "19:00에 영업 종료",
+   "thumbnail": "https://ldb-phinf.pstatic.net/20251221_253/1766313037547otdxB_JPEG/28BE5E39-22C4-49DF-AB80-5E723B9EBD63.jpeg",
+   "image_count": 113,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20251221_253/1766313037547otdxB_JPEG/28BE5E39-22C4-49DF-AB80-5E723B9EBD63.jpeg",
+    "https://ldb-phinf.pstatic.net/20260408_46/1775631329047J3GP2_JPEG/IMG_0339.jpeg",
+    "https://ldb-phinf.pstatic.net/20251221_14/1766312726731ErENa_JPEG/IMG_1029.jpeg",
+    "https://ldb-phinf.pstatic.net/20260516_3/1778901316527herE9_JPEG/IMG_0797.jpg",
+    "https://ldb-phinf.pstatic.net/20260309_145/1773045960429fan4B_JPEG/IMG_8838.jpeg",
+    "https://ldb-phinf.pstatic.net/20241114_207/1731576316023jyd35_JPEG/IMG_7570.jpeg",
+    "https://ldb-phinf.pstatic.net/20250524_201/1748054826957uprhT_JPEG/IMG_8554.jpeg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTAzMDNfOTcg/MDAxNzQxMDExODI2NjYx.nZo9-b53HgIIEy4tf5ie1tgtXeIs6_lzu5n-7UhNTnEg.niWh7pxX1HLI0YPWKrl9YpGhpiGGMkDYHLuf1vLKfwgg.JPEG/72F1B96D-BAE0-4735-902D-862E6948231D.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTAxMTJfMjM1/MDAxNzM2NjIxMzE4OTU3.eAdBjjw_E6yKhEu_0nNMGk0zurJ356aFWacPKOPI8kMg.-S3m8y9v2Ku6_WAH9GCwm0rt96JrnGBKJqeIPbtZ-Isg.JPEG/AA801FFE-0CB9-49FF-8AE8-0E9C02D17142.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTExMThfOTYg/MDAxNzYzNDM5ODIwNjU2.hWtwmapHNMTfy08Gwckzparoz6r85EKaIBsooGZltoEg.JaAaslVIplZ86nO5atJH1_EChgzDCTmrUMfOt_WTllIg.JPEG/C2FB56D0-E646-46DE-9FC4-8CA143EC4FA2.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTA4MDJfMjM3/MDAxNzU0MTAzNzMzMDU2.KxG_jzxi67AxxXUc9GMN3-qZlAOvbPi5K_t1vkXZw3Yg.xYvNAzjHY9vH0Tp1-REUOXVlNZHUN2TNuwjt1l8Czckg.JPEG/20250802_120058.jpg.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjExMjRfMTUg/MDAxNzk1NTAzNjY0Mzc1.VH9i7rgL-FjUJexD-aNbpBFCwRgFpq3LbGpLB5Pds50g.-X8qZtR0maO9oxxKp0C_RrVsOgh7a6aYGUyTrsokPqkg.JPEG/1000105308.jpg.jpg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "꽃, 식물 필요한 날 또 찾을게욥!"
+    },
+    {
+     "snippet": "졸업식 꽃다발을 선물하기 위해 플무드에 들렀어요‎* ॑ᵕ ॑* 맑고 깨끗한 분위기의 꽃다발이 졸업 후 싱그러운 시작을 응원하는 마음을 잘 전달해준 것 같아요"
+    },
+    {
+     "snippet": "방문할 때마다 원하는 분위기를 말씀드리면 예쁜 꽃다발을 만들어주시는 사장님..♥ 비슷한듯 조금씩만 다른 설명으로 말씀드려도, 디테일을 섬세하게 잡아주시고 작은 것 하나하나 물어봐주시며 만들어주세요."
+    }
+   ],
+   "talktalk_link": "http://talk.naver.com/w40chw?frm=pnmb",
+   "gps_coordinates": {
+    "latitude": 37.5488309,
+    "longitude": 127.0552752
+   }
+  },
+  {
+   "title": "클로버 성수",
+   "place_id": "1802802467",
+   "link": "https://map.naver.com/p/entry/place/1802802467",
+   "type": "꽃집,꽃배달",
+   "rating": 4.92,
+   "reviews": 300,
+   "coupon": "풍성함 추가 쿠폰",
+   "address": "서울 성동구 성수동1가",
+   "road_address": "성덕정3길 5-1 1층",
+   "lot_address": "성수동1가 99-1",
+   "distance": "6.8km",
+   "phone": "0507-1351-2862",
+   "open_state": "영업 중",
+   "hours": "03:00에 영업 종료",
+   "naver_pay": true,
+   "thumbnail": "https://ldb-phinf.pstatic.net/20250521_289/1747813565482mYhk9_JPEG/IMG_5518.jpeg",
+   "image_count": 38,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20250521_289/1747813565482mYhk9_JPEG/IMG_5518.jpeg",
+    "https://ldb-phinf.pstatic.net/20260727_104/1785108678580hJIIa_JPEG/IMG_6501.jpg",
+    "https://ldb-phinf.pstatic.net/20251006_236/17597466751775xMzf_JPEG/IMG_0757.jpeg",
+    "https://ldb-phinf.pstatic.net/20251006_205/1759746577753DgA0C_JPEG/IMG_0756.jpeg",
+    "https://ldb-phinf.pstatic.net/20251006_275/1759746650347CxIeG_JPEG/IMG_0759.jpeg",
+    "https://ldb-phinf.pstatic.net/20250518_54/1747556902084bnSlC_JPEG/KakaoTalk_20250518_144031070.jpg",
+    "https://naverbooking-phinf.pstatic.net/20250804_251/1754293211603lWUBj_JPEG/image.jpg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjExMTZfMjMg/MDAxNzk0ODM4NjgzMjEy.9TdpOBaQvteJ2FK6l24qlw4eEJm3z0o4wMFDprpFcYUg.P-AtYcsen4_VUH0wRWSUc-yCIRNaN0LAjCyZTPlSKKEg.JPEG/3192F9AB-1951-48A0-88F0-6731A2E01C6A.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjEwMjlfNDIg/MDAxNzkzMjUwNjc0OTk3.p7J0jfUcGbELWAyERUeVDW4faM-616tYsKM7ig5ev7og.30c7mKur0nIC3XR-DfhwSRdLFXVaOKNN2Ad_EDKzDQQg.JPEG/EEA946E9-A55D-4640-A725-D45820723FBB.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjEwMDNfOTQg/MDAxNzkwOTk3NDE1NjE0.zGF7HCzwgYCouLG0yYRJFtQ5ssYuJqHnCxGKJpBaSHkg.ZMlCsFgELt8y8B4CvTA9N_CaMzARDEht4g4FfKTjOeEg.JPEG/28CB720E-7BA9-4D74-89A9-C9774E3C1735.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA1MTVfMTk5/MDAxNzc4ODE4MTgwMDYx.1RIRmOsBb61dlKB2JEYKheNXR0Op2O17w-Gh-CqdYJAg.c-ZDGDn3BI3TYwzmclxWOVI19ZAz6XJLMqMkcRa9HsEg.JPEG/IMG_3172.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA5MjhfMTEy/MDAxNzkwNTkxMDYyMjEx.pzuV-yFubbicWAApbXkCQG6dLTBsvaiq-KaWYAGaMWog.u36nuHlpjbwms3wXqLHvtyzhYSspwrRCZmchzLBFD7Qg.JPEG/20260927_122138.jpg.jpg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "꽃 산지 며칠 지났는데도 싱싱하고 오래가서 너무좋아요"
+    },
+    {
+     "snippet": "제가 원하는 꽃들을 조합해서 전반적인 꽃다발 모양이나 색감까지 주문을 했는데 제가 생각했던 것처럼 이쁘게 만들어주셔서 만족했습니다!"
+    },
+    {
+     "snippet": "사장님 너무 친절하시고 꽃 진짜 예뻐요"
+    }
+   ],
+   "talktalk_link": "http://talk.naver.com/wo0xtbs?frm=pnmb",
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/6/bizes/1698084",
+   "gps_coordinates": {
+    "latitude": 37.5395364,
+    "longitude": 127.047386
+   }
+  },
+  {
+   "title": "일로브",
+   "place_id": "1206942777",
+   "link": "https://map.naver.com/p/entry/place/1206942777",
+   "type": "꽃집,꽃배달",
+   "reviews": 513,
+   "address": "서울 성동구 성수동1가",
+   "road_address": "상원6길 7 1층 103호",
+   "lot_address": "성수동1가 13-129",
+   "distance": "6.6km",
+   "phone": "0507-1390-6479",
+   "open_state": "영업 중",
+   "hours": "20:00에 영업 종료",
+   "naver_pay": true,
+   "thumbnail": "https://ldb-phinf.pstatic.net/20251120_281/1763621433788Igtuf_JPEG/IMG_0731.JPG",
+   "image_count": 89,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20251120_281/1763621433788Igtuf_JPEG/IMG_0731.JPG",
+    "https://ldb-phinf.pstatic.net/20260627_242/17825482538715qx9L_JPEG/IMG_2484.jpg",
+    "https://ldb-phinf.pstatic.net/20260627_57/1782541255776h1vof_JPEG/IMG_5662.jpg",
+    "https://ldb-phinf.pstatic.net/20260627_101/1782548254257AtTG1_JPEG/IMG_7748.jpg",
+    "https://ldb-phinf.pstatic.net/20260627_256/1782541255609H9aHh_JPEG/IMG_5421.jpg",
+    "https://ldb-phinf.pstatic.net/20260627_118/1782548254307QfLya_JPEG/IMG_7878.jpg",
+    "https://ldb-phinf.pstatic.net/20260627_209/1782541255737ckynm_JPEG/IMG_7811.jpg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTA5MDhfMjc0/MDAxNzU3MzE0OTE5Njkw.a8od7IcRSRIPJZ-mqD6FU0GjJmOYYHgMR0qku1hlwkYg.Ii70wAftS8HbQqJOcLOCYTGHjR1saV_dblYXb0y9LGEg.JPEG/3298D930-859A-48DF-A689-E4EFE6A72FEA.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjEwMjZfMTc4/MDAxNzkzMDA1ODgwNjEx.Qj9G2VBDFh8_hssj0TW8SF1-S3-QxsTKHLuGvxLZEz4g.L0-GJ2_dzv0rk6TsjKrXcXzHN0au7FMZdw2ZBIdXRJog.JPEG/IMG_3318.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjEwMTdfMjQ2/MDAxNzkyMjM5ODkyODgw.7HGG0-XbSFd2sSTnjrQ3HfIhQgRBmwco-d6REMtsj0Eg.Sn20QhUF_kZ65sW0kSaCJcj-nx4GevDhpKEIsMVewZYg.JPEG/94E5F86F-CE98-48A0-B333-EF1B0EE12CFB.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA5MjlfMjkx/MDAxNzkwNjczNjU0NjE5.8h_dpOiH9hGXX-NTfJYD0imhqDcRgAlZBOftgsbrZTQg.dlwe74zTzYC43WYllF0UalLlryFV5XCyKgcNe0NSvTUg.JPEG/7AAFBEFC-057C-49D3-B22B-6AF852558A90.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA5MTlfODMg/MDAxNzg5NzgzMTExODQ4.1-XX5YNfRsm23ELgtdXYFOl5STE_CdTa6WX9XgBJS4Ig.gvmnyuUKqKcd-1FqJ2PxznA359GXcHtR1PeklrqfBRsg.JPEG/F8B5A377-3566-4B64-8B37-3CB02762F2F0.jpeg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "요청한대로 꽃 색도 잘 맞춰주시고 은은한 하늘색 꽃이랑 흰꽃 조합이 너무 이뻤어요!"
+    },
+    {
+     "snippet": "🥹🤍 성수 근처에서 꽃집 찾고 계신 분들께 내돈내산으로 일로브 완전 강추입니당💗",
+     "snippet_highlighted_words": [
+      "꽃집"
+     ]
+    },
+    {
+     "snippet": "사장님이 정말 친절하시고, 꽃을 받으실 분을 생각하면서 꽃 하나하나 예쁘게 조합해 주시는 게 너무 좋았어요!"
+    }
+   ],
+   "talktalk_link": "http://talk.naver.com/w4kz5x?frm=pnmb",
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/13/bizes/1000309",
+   "gps_coordinates": {
+    "latitude": 37.5487569,
+    "longitude": 127.0490528
+   }
+  },
+  {
+   "title": "클래스아홈",
+   "place_id": "1808298610",
+   "link": "https://map.naver.com/p/entry/place/1808298610",
+   "type": "꽃집,꽃배달",
+   "reviews": 504,
+   "address": "서울 성동구 성수동1가",
+   "road_address": "뚝섬로3길 9 1층 클래스아홈",
+   "lot_address": "성수동1가 72-15",
+   "distance": "6.9km",
+   "phone": "02-792-2862",
+   "open_state": "영업 중",
+   "hours": "19:00에 영업 종료",
+   "thumbnail": "https://ldb-phinf.pstatic.net/20250604_179/1749028737859zMQGX_JPEG/KakaoTalk_20250604_180425917_03.jpg",
+   "image_count": 50,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20250604_179/1749028737859zMQGX_JPEG/KakaoTalk_20250604_180425917_03.jpg",
+    "https://ldb-phinf.pstatic.net/20240507_274/1715070389741NLlNL_JPEG/KakaoTalk_20240507_172507274.jpg",
+    "https://ldb-phinf.pstatic.net/20240507_58/17150703877215ldth_JPEG/KakaoTalk_20240507_172105540_%281%29.jpg",
+    "https://ldb-phinf.pstatic.net/20250604_32/1749028737754G3jHp_JPEG/KakaoTalk_20250604_180425917_01.jpg",
+    "https://ldb-phinf.pstatic.net/20250604_6/1749028738209SpB4r_JPEG/KakaoTalk_20250604_180425917_04.jpg",
+    "https://ldb-phinf.pstatic.net/20240108_264/1704709405559QBSVM_JPEG/%B8%DE%C0%CE.jpg",
+    "https://ldb-phinf.pstatic.net/20240507_85/1715072143607rpbs9_JPEG/%B2%C91004.jpg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjAyMTlfMTgy/MDAxNzcxNDc4Mzc0Mjc1.XCozsbbdurZfCtsA6pxgep6B_GB0tDI02ABYjNCoieog.FyT1lPpaduZ3fylD86H6sK4lbcpbzqE8rNqJYaHuP88g.JPEG/6FA130C9-FBA7-4BAD-B873-DAE339432218.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA5MTBfOTcg/MDAxNzg5MDI0NDE4Nzc0.RDTIUxcp3oPocFj6YE6nyVUGmAzsheG22rc4Cq5au5Mg.AX1YneIRuITjUYeogpb1x4B8cx0Kmyuh-6rGd7I0tuIg.JPEG/C789F803-2CA2-4D20-8CC9-5AA5BEC2439F.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA1MDVfMjU0/MDAxNzc3OTU5OTIwMjY1.d78VPU8NVvFXMtFCeQUky4z-uqHJ5p9LCoKyDrAtL8Ag.dSeScwTzV_DEV84aWz-UrGLv5c3iETj_ZtEuk0lgkBsg.JPEG/1777959026340.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA5MDNfMjA1/MDAxNzg4NDAxOTIxNTA5.37Bdcxibr1wMDyMvbm1cQkVm4UgrBX9e9kvTHrYm4a0g.kKpZsuwO3hisFrrjE-5H2Ez-XWwHuYELedIOJWbgVpYg.JPEG/KakaoTalk_20260901_175152902.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjExMDRfMjMz/MDAxNzkzNzY2MTYwOTc2.0S3Fj9sRnHn8ixTH-RjRALcig6cus-L_aT1mKvizN0kg.wDEmYBvsuR4cJ6MNC8cHWNWCcTtJ0HFMsY2-oiqa5jAg.JPEG/1793766149519.jpg.jpg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "성수근처 꽃집 찾아보다",
+     "snippet_highlighted_words": [
+      "꽃집"
+     ]
+    },
+    {
+     "snippet": "여자친구 깜짝 선물용으로 꽃다발 사려고 방문했는데 사장님 감각이 너무나 좋았던 그래서 아주 만족하며 받아온 꽃다발이네요"
+    },
+    {
+     "snippet": "이런 꽃집은 처음이라 어버이날 부모님께 선물 드릴 꽃바구니도 믿고 예약했습니다",
+     "snippet_highlighted_words": [
+      "꽃집"
+     ]
+    }
+   ],
+   "talktalk_link": "http://talk.naver.com/w5wp7a?frm=pnmb",
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/13/bizes/931737",
+   "gps_coordinates": {
+    "latitude": 37.5411019,
+    "longitude": 127.0493403
+   }
+  },
+  {
+   "title": "피어레스플라워",
+   "place_id": "1684911587",
+   "link": "https://map.naver.com/p/entry/place/1684911587",
+   "type": "꽃집,꽃배달",
+   "reviews": 394,
+   "address": "서울 성동구 성수동1가",
+   "road_address": "상원길 69 1층",
+   "lot_address": "성수동1가 656-353",
+   "distance": "6.4km",
+   "phone": "0507-1315-6819",
+   "open_state": "영업 중",
+   "hours": "19:30에 영업 종료",
+   "naver_pay": true,
+   "thumbnail": "https://ldb-phinf.pstatic.net/20261126_131/1795699890755meD2f_JPEG/IMG_4746.jpg",
+   "image_count": 21,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20261126_131/1795699890755meD2f_JPEG/IMG_4746.jpg",
+    "https://ldb-phinf.pstatic.net/20261126_147/1795699890015nv6W3_JPEG/IMG_9755.jpg",
+    "https://ldb-phinf.pstatic.net/20260513_292/1778637412048dNHF2_JPEG/AB52F60A-AA48-4A91-B737-C2725AA0459C.jpg",
+    "https://ldb-phinf.pstatic.net/20261007_111/1791383576002Hg0XD_JPEG/IMG_5586.jpg",
+    "https://ldb-phinf.pstatic.net/20261007_132/1791383576081e5nF4_JPEG/IMG_4595.jpg",
+    "https://ldb-phinf.pstatic.net/20261007_22/1791383576602NHsFi_JPEG/IMG_4746.jpg",
+    "https://ldb-phinf.pstatic.net/20261007_6/1791383576720Dg8P1_JPEG/IMG_5970.jpg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA4MTFfMTcx/MDAxNzg2NDMzNjIxMzM0.dP9GDZy08o62mo3Su6AfE04BhJKumXYXwZ8XIevG9iIg.XRNyKfGE9QyMhOCFIgT4tV_cs0ZUXgSeJomcFSPO3rsg.JPEG/49C0C631-539D-4368-987E-E1F850627A52.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjExMDRfMjc2/MDAxNzkzNzg3MjA3MDY0.WjEF-oJvx0yQSIQJ0YH6M-P4LR8fZdC6U5_RaXFLHLEg.sIWfgVJRJLs5FXo3YtrERo-nfel3KyVYOuaWiD9OZk0g.JPEG/20261103_200603.jpg.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNDEyMDhfMTU1/MDAxNzMzNjQ0OTA4ODg3.yNg_g9GNt_7NAABBoUpyBah0nyTW7h9yLA-32GDkdnAg.OacC_4KYMFGc1E_lpS5u4vepfWnRqi9oGWMRAIdfVZQg.JPEG/84004818-8AE0-4A2E-A93A-5BF829D1DE32.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTA0MDRfMTI5/MDAxNzQzNzMwOTczMDE0.drP5MahnItin6YgkvOBElTpLlTVMOX-d0U1PkK75W-4g.BVqsCBa-3S31g7D_Jj8cItafVJnxiU_ywZ18RI4cqeUg.JPEG/KakaoTalk_20250404_083850919_01.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTA2MTRfMTkx/MDAxNzQ5ODc0NjM1NTg1.yVrJMM6XH4QdmNMgs5TLIMOkUklfKldxxeXm4f5rvSwg._-Lvp209iR9_vdZ8S7RMNnFGuiQmZAQ67ciSH7SJXocg.JPEG/C4762C58-8B66-489F-9FBD-7274208634DD.jpeg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "가끔 당일에 급하게 말씀드릴 때도 있는데 항상 친절하게 응대해주시고, 매번 꽃도 너무 예쁘게 준비해주셔서 감사해요 :)"
+    },
+    {
+     "snippet": "노란 색감으로 꽃다발 요청드렸는데 너무 맘에 들어요"
+    },
+    {
+     "snippet": "기대만큼 너무 예쁘고 다른 꽃에 비해 독보적인 존재감이 뿜뿜해서 받은 사람도, 주는 사람도 만족한 꽃다발이었어요"
+    }
+   ],
+   "talktalk_link": "http://talk.naver.com/w4fknq?frm=pnmb",
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/6/bizes/979265",
+   "gps_coordinates": {
+    "latitude": 37.5501618,
+    "longitude": 127.0476773
+   }
+  },
+  {
+   "title": "에오르",
+   "place_id": "1430016959",
+   "link": "https://map.naver.com/p/entry/place/1430016959",
+   "type": "꽃집,꽃배달",
+   "reviews": 170,
+   "address": "서울 성동구 성수동1가",
+   "road_address": "성덕정9가길 2 1층",
+   "lot_address": "성수동1가 274-2",
+   "distance": "7.0km",
+   "open_state": "영업 중",
+   "hours": "19:00에 영업 종료",
+   "thumbnail": "https://ldb-phinf.pstatic.net/20260322_162/1774141260945zwF9t_JPEG/IMG_0262.jpeg",
+   "image_count": 97,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20260322_162/1774141260945zwF9t_JPEG/IMG_0262.jpeg",
+    "https://ldb-phinf.pstatic.net/20260316_21/1773660008160WHCH4_JPEG/IMG_3864.jpeg",
+    "https://ldb-phinf.pstatic.net/20260316_78/1773660008747jVYMS_JPEG/IMG_4882.jpeg",
+    "https://ldb-phinf.pstatic.net/20260316_171/1773660008224U4BPb_JPEG/IMG_5051.jpeg",
+    "https://ldb-phinf.pstatic.net/20260316_255/1773659837306xtJnt_JPEG/IMG_9738.jpeg",
+    "https://ldb-phinf.pstatic.net/20260316_206/1773660008402UXo0A_JPEG/IMG_7652.jpeg",
+    "https://ldb-phinf.pstatic.net/20260316_120/1773659838049hf9Rd_JPEG/IMG_1527.jpeg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTA1MTdfMjI0/MDAxNzQ3NDU2NjYzOTQ5.ksiI5Ct0Evh62JYyRANWlvCR6uDyrjKhpZt2Oo9jEnIg.fTrEYpsvW7LjmfzgCd5rIb0h0TnSedDfEF9TwopDb18g.JPEG/B28D32B9-7147-4F39-9510-D3D2DECADC5C.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTA2MTBfMTQw/MDAxNzQ5NTIzMTE4ODMw.bwvYv8W4OXsXEci7eEvlX_cNQqRGsgl6gYBavNyWaRIg.iWiAg4TolV2fsns2ZrpqBJM01MstLi0WJ_vyUmP7wCcg.JPEG/82304675-9EEA-4B3E-8401-08E0A53DA669.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTA1MjdfOCAg/MDAxNzQ4MzUwMzA0NDM0.ucaR2nN4cHHCz36sMAVmdSyZ3UUUjaorMZ5Su6ObdPcg.PMp2PlIyf1LfTSvmCRm7i9A2VIQztroeHvn3JMOCO_0g.JPEG/5EB74E74-94FD-4DA5-957A-3C9D3FF1ADDD.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNDEyMTBfNTMg/MDAxNzMzODAyNTYyMTEx.z1XU1PQBc_axRWDvwUX7fQ-6cMPaE4PSxwS4K6vQz10g.DZVbGNJH6EGwn_fRnCyOr2Kt2VVDzjpFsQZkPTZvSzwg.JPEG/500FB766-1668-4DAF-AE4C-821780EF4121.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTExMjNfMTcz/MDAxNzYzODY0OTY1MDcw.cxW8_ZHNs6OBTeBV9Mwtj3PW2s5CG2bHopy1YTkBHoIg.nl-0qoh8uhVKxpo3lga99LoZQSyfrVSwkAjNPhoHryIg.JPEG/E7ADEA6A-061A-4CFB-8F7D-030724CCC7D0.jpeg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "근처 제일 힙하고 센스 있는 꽃집으로 찾아서 갔는데 급하게 갔는데도 친절하게 반겨주시고!",
+     "snippet_highlighted_words": [
+      "꽃집"
+     ]
+    },
+    {
+     "snippet": "친구 졸업패션쇼 꽃으로 독특하고 감각적인 꽃집 찾다가 에오르 방문하게되었습니다!",
+     "snippet_highlighted_words": [
+      "꽃집"
+     ]
+    },
+    {
+     "snippet": "성수동 꽃집은 에오르입니다 무조건 재방문할거에욥!!!",
+     "snippet_highlighted_words": [
+      "꽃집"
+     ]
+    }
+   ],
+   "gps_coordinates": {
+    "latitude": 37.539483,
+    "longitude": 127.0501321
+   }
+  },
+  {
+   "title": "원오이",
+   "place_id": "1889544594",
+   "link": "https://map.naver.com/p/entry/place/1889544594",
+   "type": "꽃집,꽃배달",
+   "reviews": 32,
+   "address": "서울 성동구 성수동1가",
+   "road_address": "상원2길 1 4층",
+   "lot_address": "성수동1가 14-46",
+   "distance": "6.7km",
+   "phone": "0507-1322-0468",
+   "open_state": "영업 중",
+   "hours": "19:00에 영업 종료",
+   "naver_pay": true,
+   "thumbnail": "https://ldb-phinf.pstatic.net/20260203_186/1770077912722JSqvq_PNG/6C239331-4DBD-4CF4-9523-B46A3206F493.png",
+   "image_count": 39,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20260203_186/1770077912722JSqvq_PNG/6C239331-4DBD-4CF4-9523-B46A3206F493.png",
+    "https://ldb-phinf.pstatic.net/20260203_64/1770077910550w35XS_JPEG/IMG_0476.jpeg",
+    "https://ldb-phinf.pstatic.net/20260203_229/17700779137952IoyL_JPEG/IMG_9613.jpeg",
+    "https://ldb-phinf.pstatic.net/20260203_285/1770077914982R2Yj1_JPEG/IMG_7784.jpeg",
+    "https://ldb-phinf.pstatic.net/20250322_278/1742631481273dcXQS_JPEG/IMG_1772.jpeg",
+    "https://ldb-phinf.pstatic.net/20250502_230/17461887058677e28n_JPEG/IMG_2737.jpeg",
+    "https://ldb-phinf.pstatic.net/20250430_201/1746017745398Hh7o3_JPEG/IMG_2225.jpeg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjExMDNfNDIg/MDAxNzkzNjkwMTIxNDA0.-kp5Vvc8DUvFw2WZZTKtzlf7cuGSMK7sRqEpYqR7SvAg.UC_Q17SBX0N4_dArJp1F6HptYoLiFG2G9pY34gJl6I8g.JPEG/0F03A41B-CAF5-4EAA-AC9A-498F89B9834E.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA4MjBfMjcw/MDAxNzg3MTk0NTAyNzI4.712_dDZRyka4QqT54hF0BmP0xGk7JoGKZaciDMS2R5Mg.z-hBOOyvS5CDJUmWjY6xLCtzoVRM6J6u3tIdWgLZnk0g.JPEG/IMG_6572.jpeg.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjEwMTVfMTAy/MDAxNzkyMDExNjI0NDI4._CKUbSVUnxC74wDhQJ83P8PZGGgcP0sOiq1WlYloo6Ig.mfiP1juNZqBFIM904zrqi0oE2CIYk7eQbn0KlJ_zjnwg.JPEG/IMG_0119.jpg.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA3MjVfMTA0/MDAxNzg0OTU4MDI1NzEz.FYcksFaCok_dRH3PBRbxjGaYjfR_YvzE1DGh_azji3Qg.I6p799zh2Xi-I9TthzkiQrRAF-BSao87ky4xlhhw-08g.JPEG/ED12FC5C-6B01-4B03-A0F6-816149C801C5.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA3MThfODkg/MDAxNzg0MzQxNTM4NDMx.e2UjoXXVcJSjlyIXiqs-LZGMbrwGrrp7LslBtK2l47Ag.K-Ff79hldng40wz0ZyApeG2bFTsYaHzUOWe3W4WT0tkg.JPEG/9EEAF1E9-D445-440C-BA2A-A101A08F9F7B.jpeg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "지인의 졸업 전시 축하 꽃으로 부탁드렸는데 너무 감각적으로 준비해주셨어요."
+    },
+    {
+     "snippet": "꽃디자인도 다른곳에서 보기힘든 세련되고 너무좋았어요"
+    },
+    {
+     "snippet": "장소와 받는분에게 가장 잘 어울리는 꽃으로 만들어 주시는 디자이너 분의 감각이 탁월합니다"
+    }
+   ],
+   "talktalk_link": "http://talk.naver.com/w5vazn?frm=pnmb",
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/13/bizes/1192696",
+   "gps_coordinates": {
+    "latitude": 37.546053,
+    "longitude": 127.0492523
+   }
+  },
+  {
+   "title": "코롤스 성수동꽃집",
+   "place_id": "1896051614",
+   "link": "https://map.naver.com/p/entry/place/1896051614",
+   "type": "꽃집,꽃배달",
+   "rating": 4.65,
+   "reviews": 397,
+   "coupon": "알림받기 하면 3,000원 할인 쿠폰",
+   "address": "서울 성동구 성수동2가",
+   "road_address": "아차산로 92 S tower 1층 104호",
+   "lot_address": "성수동2가 314-5",
+   "distance": "7.1km",
+   "phone": "0507-1335-3274",
+   "open_state": "영업 중",
+   "hours": "22:00에 영업 종료",
+   "naver_pay": true,
+   "thumbnail": "https://ldb-phinf.pstatic.net/20221019_75/1666189123917g29Im_JPEG/EEB7DD16-1650-44EC-ABEB-8D22E1AFA24E.jpeg",
+   "image_count": 106,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20221019_75/1666189123917g29Im_JPEG/EEB7DD16-1650-44EC-ABEB-8D22E1AFA24E.jpeg",
+    "https://ldb-phinf.pstatic.net/20260916_259/1789535799403FWwpT_JPEG/IMG_5454.jpg",
+    "https://ldb-phinf.pstatic.net/20260916_143/1789535799436NbvNR_JPEG/IMG_5450.jpg",
+    "https://ldb-phinf.pstatic.net/20260916_18/1789535799456IeRvP_JPEG/IMG_5451.jpg",
+    "https://ldb-phinf.pstatic.net/20260916_118/1789535799491P1ojR_JPEG/IMG_5449.jpg",
+    "https://ldb-phinf.pstatic.net/20250506_178/174651051281560kKc_JPEG/IMG_4358.jpeg",
+    "https://ldb-phinf.pstatic.net/20250321_252/1742555520827czy2G_JPEG/IMG_3458.jpeg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTA0MjRfMjk2/MDAxNzQ1NDg2NDc3OTU1.BwfuI0-GIA0_tODLKLB6HJhR5HdURuG3aUGWb-ZJQUsg.Y7_nE_RlipfmGHAA0N86pkDlU92bb5ffP82qd_mWiX0g.JPEG/1000029907.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA1MDhfNDkg/MDAxNzc4MjEyODIyMTYy.reCCwJDQEpNZnKGGn60_KV1LQ5QUdZKB0qUwKzgYBjAg.OA3jRw-HovMZACw6ejZ_WlhERWCKbi3WE4FtCGdf7EAg.JPEG/C07F0FAE-49D4-4B24-948C-A5A4758E62FC.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA4MjRfMTIy/MDAxNzg3NTU4MTQ5NTY1.0UoyIMlw0BMZqBBOxlixfhtCAXxjoSAGcECMxmVUtHAg.ercqy3qqJl2_V5KE6Rpt86O9J-xCyWgiaFB5VNA64RUg.JPEG/3D03DACC-229B-4A7B-9D1C-4F2ED988731D.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTA1MTJfMTU5/MDAxNzQ3MDM3OTk1MjEz.0cGeNn2Pv_eIfxrDiSG1gyyODSP0VGy62GERpCyS19Ag.PBfnEvbElXBXDElvZqhHkt4Li_w3NlS2EzPvLlDF8mYg.JPEG/895D672D-E9C0-402D-886C-5D4738A1F140.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTA1MThfMjE2/MDAxNzQ3NTYwNjgzNzIx.HJl-okJ9V0W5fP60MIadJElEKlOBwNh3yUNUAv4vm90g.1GjNI1BtkoY5ujcEY5H3ehQOEgaBbiQhcWMlQI7k5ugg.JPEG/IMG_4437.jpeg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "한다발은 동료생일~, 한다발은 전시회~ 날이 오늘 더워서 시원한 색으로 부탁드려 이렇게 예쁜 꽃다발 받았습니다"
+    },
+    {
+     "snippet": "어버이날 꽃 사러 방문했는데 사장님들 너무 친절하시고 꽃도 너무 예쁘게 잘 포장해주세요"
+    },
+    {
+     "snippet": "급하게 찾은 꽃집이였는데 친절히 설명해주시고 예쁘게 포장도 해주셨습니다",
+     "snippet_highlighted_words": [
+      "꽃집"
+     ]
+    }
+   ],
+   "talktalk_link": "http://talk.naver.com/w42n9f?frm=pnmb",
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/6/bizes/753904",
+   "gps_coordinates": {
+    "latitude": 37.5446081,
+    "longitude": 127.0542476
+   }
+  },
+  {
+   "title": "소호앤노호 성수점",
+   "place_id": "1186791309",
+   "link": "https://map.naver.com/p/entry/place/1186791309",
+   "type": "꽃집,꽃배달",
+   "rating": 4.66,
+   "reviews": 943,
+   "coupon": "네이버 예약시 네이버예약시10%사이즈업 쿠폰",
+   "address": "서울 성동구 성수동2가",
+   "road_address": "연무장5가길 7 현대테라스타워 1층 116호",
+   "lot_address": "성수동2가 314-13",
+   "distance": "7.1km",
+   "phone": "0507-1390-2251",
+   "open_state": "영업 중",
+   "hours": "20:00에 영업 종료",
+   "wheelchair_accessible": true,
+   "naver_pay": true,
+   "thumbnail": "https://ldb-phinf.pstatic.net/20210918_163/1631931581855f9p4g_JPEG/i0mbeqP7DUxDDyQbN1U1kTkA.jpg",
+   "image_count": 115,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20210918_163/1631931581855f9p4g_JPEG/i0mbeqP7DUxDDyQbN1U1kTkA.jpg",
+    "https://ldb-phinf.pstatic.net/20231119_70/1700405666692XbwuW_JPEG/temp_file.jpg",
+    "https://ldb-phinf.pstatic.net/20260802_232/1785599550182TaTLh_JPEG/1000166241.jpg",
+    "https://ldb-phinf.pstatic.net/20260802_173/1785599844443wtEKT_JPEG/1000164117.jpg",
+    "https://ldb-phinf.pstatic.net/20260802_239/1785597252598dVDyd_JPEG/1000168589.jpg",
+    "https://ldb-phinf.pstatic.net/20260802_278/1785599122225SGmrn_JPEG/1000166250.jpg",
+    "https://ldb-phinf.pstatic.net/20260802_119/1785598856075Mo45C_JPEG/1000165356.jpg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjEwMTNfMTc4/MDAxNzkxODc3MTY3MzYz.vQtdFNnUzta0r7evD93X0OAz1WUmtlji4_bQ3CTWrFMg.mdaM8W1eqBO3Q6Xo2b2Xb-gnt68uWnB4clMAHgob7PQg.JPEG/84955.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNDEyMjJfMjg1/MDAxNzM0ODc1OTAyNjEz.-r4c9HTfAAnHSZeISWt074CqcYV_HsgvRX61k66cyYAg.rVzpB2baqaEe_eoeorhHSby0FWP5Wtmd528kh0SxIUwg.JPEG/94E888B1-718E-4D02-8AB1-49D1854A2AD4.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTA4MzBfMzcg/MDAxNzU2NTM4OTI5OTAz.jiuoSgXb_PO85sWDBR2X4tXZHmRfnFzUeTyoimJg1-sg.lZPePLyh0u3j8lEB7mbhP7-EaPYP3qKYmUUmDHzNQWog.JPEG/BC3B14BF-2101-46A1-AE05-FB12675FF45A.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTA4MDhfMjc4/MDAxNzU0NjU3NTU5OTUx.ekhvJkHC0Y61ENxOuf2lyd5N4zcP8ksq7RiioP9ZJ0Ug.kk0EKjDC2dal6lUaog7dfLvGhfLspKJAbel1lLasCUog.JPEG/F351BF38-F72D-41C9-A42D-B6189941C448.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTA4MjBfMjgx/MDAxNzU1NjIyMzM3NDgy.bX94xnRrQDGf8BKSVpFl0fcTmhud_504ogpzj2VPgPQg.C6ELWnf0gw4zUMbcu_9HkFsnNKm1SwOtE_YYtzKK1t4g.JPEG/9C4021A9-F302-410A-99E1-58DE8ADC365A.jpeg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "꽃들이 싱싱하고 다양합니다"
+    },
+    {
+     "snippet": "꽃가격이 비싸다고 하셨는데도 엄청 이쁜 꽃다발로 만들어주셨어요!"
+    },
+    {
+     "snippet": "지인도 맘에들고 꽃이 풍성하고 너무너무 좋습니다"
+    }
+   ],
+   "talktalk_link": "http://talk.naver.com/w47x1f?frm=pnmb",
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/6/bizes/602922",
+   "gps_coordinates": {
+    "latitude": 37.5438691,
+    "longitude": 127.053928
+   }
+  },
+  {
+   "title": "목로정원",
+   "place_id": "1542074542",
+   "link": "https://map.naver.com/p/entry/place/1542074542",
+   "type": "꽃집,꽃배달",
+   "rating": 4.95,
+   "reviews": 126,
+   "address": "서울 성동구 성수동1가",
+   "road_address": "서울숲2길 47 3층",
+   "lot_address": "성수동1가 668-39",
+   "distance": "6.2km",
+   "phone": "0507-1355-3187",
+   "open_state": "영업 중",
+   "hours": "19:00에 영업 종료",
+   "naver_pay": true,
+   "thumbnail": "https://ldb-phinf.pstatic.net/20261021_23/1792587286465382QK_JPEG/IMG_7924.jpg",
+   "image_count": 119,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20261021_23/1792587286465382QK_JPEG/IMG_7924.jpg",
+    "https://ldb-phinf.pstatic.net/20261002_182/1790933147826it2dY_JPEG/IMG_7262.jpg",
+    "https://ldb-phinf.pstatic.net/20261006_269/1791277417852HVSRz_JPEG/EB7C0E36-1836-46C3-9432-59F2B2F4A818.jpg",
+    "https://ldb-phinf.pstatic.net/20261002_69/1790933147796a7eSb_JPEG/IMG_7384.jpg",
+    "https://ldb-phinf.pstatic.net/20261002_282/1790933147835gMJ5p_JPEG/6BCA2670-BDC2-4943-A21C-B96194019146.jpg",
+    "https://ldb-phinf.pstatic.net/20261006_104/1791277418096jb3OT_JPEG/IMG_7523.jpg",
+    "https://ldb-phinf.pstatic.net/20261006_87/1791277418063qXMcn_JPEG/IMG_7541.jpg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjExMjFfNDcg/MDAxNzk1MjUzNDM0NzAz.xDf6xEKieio_rJMTiQZIuIVjc0rrQs5-GMgGknpUNeUg.PxExTremr5pCLlCWESl2Ddm29Z3oJ0IV7_bIIiwb0Ekg.JPEG/20261121_182726.jpg.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjExMTJfOTUg/MDAxNzk0NDUxOTUyNjA4.aLMjAY4ezQ23Gs_mCdljYm6svD_jkkRwiuuzGmQu0EMg.TFquD9apJgJARVGNfxm1rswH-M6Su5FMKMNLbZnygc8g.JPEG/923821AA-2E3E-4ED8-A678-3021BBA4745F.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjExMDdfMTg1/MDAxNzk0MDMwOTY5NTEw.8GRpKaqeumkQnd-Rw6tC_97S10jRSw3ZHTJv_ABj3hUg.GXcq_4lcyGgKAk2zby7hktyrnuGMb_osRdxW9xVkD44g.JPEG/FCA068BE-FABB-4A3D-BDD3-E1EA20EFE8E1.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjExMTJfMTk0/MDAxNzk0NDg5MTk3MTIy.Nap_UHm19L9ZvEjjA-xVw7W5rhnH-oorI4ohty_aKtsg.Ndb3CGFmt3i-5EcqIAE-0kJMrTfJZ9ldpZ8xQVQRTE4g.JPEG/1794471066355.jpg.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTA4MjFfMjE4/MDAxNzU1Nzg3NzAzODMy.DY90gKHclLYTU0RIUCoNO3eiQIsvbum1p2WM0d5qGVYg.FcIpyWRERPgoa-iMPBxNNlOjb5j3Vty1qWDmRoRh7b0g.JPEG/33C3825D-8E30-4A7A-8910-4FA31E21E408.jpeg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "차때문에 픽업을 제가 못 했는데 꽃이 너무 이뻐서 오늘도 와이프한테 엄청 칭찬받았어요"
+    },
+    {
+     "snippet": "가게 분위기도 좋고 무엇보다 꽃다발 이쁘게 만들어주셔서 만족한 선물이었습니다."
+    },
+    {
+     "snippet": "지금까지 제가 구매한 꽃중에 가장 예쁜 꽃다발이였어요!"
+    }
+   ],
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/6/bizes/573269",
+   "gps_coordinates": {
+    "latitude": 37.5463098,
+    "longitude": 127.0439916
+   }
+  },
+  {
+   "title": "아쥬로앤코",
+   "place_id": "1688440815",
+   "link": "https://map.naver.com/p/entry/place/1688440815",
+   "type": "꽃집,꽃배달",
+   "reviews": 509,
+   "address": "서울 성동구 성수동1가",
+   "road_address": "왕십리로 83-21 디타워서울포레스트 B1층 27호",
+   "lot_address": "성수동1가 685-700",
+   "distance": "6.3km",
+   "phone": "070-7750-3820",
+   "open_state": "영업 중",
+   "hours": "20:00에 영업 종료",
+   "thumbnail": "https://ldb-phinf.pstatic.net/20261122_19/1795312205719wurXy_JPEG/KakaoTalk_20261122_104745048.jpg",
+   "image_count": 32,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20261122_19/1795312205719wurXy_JPEG/KakaoTalk_20261122_104745048.jpg",
+    "https://ldb-phinf.pstatic.net/20261122_105/1795312613141qqTMd_JPEG/KakaoTalk_20261122_105435905.jpg",
+    "https://ldb-phinf.pstatic.net/20261122_211/1795312205088jz7cV_JPEG/KakaoTalk_20261122_104717854.jpg",
+    "https://ldb-phinf.pstatic.net/20261122_218/1795312612857WPHyh_JPEG/KakaoTalk_20261122_105506534.jpg",
+    "https://ldb-phinf.pstatic.net/20261122_10/1795312612826RY6Au_JPEG/KakaoTalk_20261122_105401479.jpg",
+    "https://ldb-phinf.pstatic.net/20261122_19/1795312206373Esmyq_JPEG/KakaoTalk_20261122_104409670.jpg",
+    "https://ldb-phinf.pstatic.net/20230804_73/1691138613862gXNVS_JPEG/1-1.jpg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjAzMjhfMTM3/MDAxNzc0Njk3MTgxNTg2.dKxN2n0Du1GW1i3swkNyGEsXzX5or0QG6zo8FP7UqtAg.-sjyIK_ZFzFYP7gIY4gM87zWpWkwLoEhPWdbmUKooywg.JPEG/15589.jpg.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjExMjVfMjkw/MDAxNzk1NTk2ODU4Mzc0.IYUTXY4C5JX2ICQJzAB2_tcs6FvcU94WXUvA2wp9utEg.xl5Spl6lTXNEjBeCe0SxMOf-EvRMJHbY1kRFFBGNCKog.JPEG/D4D646BD-9B0B-4BA0-8159-A2335D8C3007.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjAxMjlfMjUz/MDAxNzY5NjY5ODkzODc1.1-J3oWblG7QAv0if87PyTw0YMa4VjrGszsk0bEFIjrYg.zk0J3vA6ZLjrZnXfhjgvnx0aszHopXXgFg62plE_qiwg.JPEG/IMG_3116.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTA2MjVfMTgg/MDAxNzUwODQwMjA1MjI0.e2EAG4-PN64GTRUfNkCaAV1qdSJ5DthRCgNDvjVFOR0g.lKSQopo4OenS-LD5ZMh_4m8bDkChH57dWWHBCXy9g7Mg.JPEG/1750839021012.jpg.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTA2MjVfOTkg/MDAxNzUwODM5Njg1NzQ0.YAC-NF4rOXM0xaqzbYSRmLEl6-zG_DxizS9X64rM1vYg.uTm8PV5ZaFuBagKo6MIUv-K0yd6UPwIhYMROcAPCmnYg.JPEG/2D3012C4-B942-453C-A447-16A0D26E7AC9.jpeg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "꽃들이 독특하고 예뻐요"
+    },
+    {
+     "snippet": "친절한 사장님과 어울리는 예쁜 꽃들이 많습니다."
+    },
+    {
+     "snippet": "언제나 풍성하고 색감 조화도 고급스럽고 꽃 종류도 다양해서 선물하는 저부터 기분이 좋아져서 만족도 최상임! 꽃이 진짜 싱싱한지 향이 집안에 가득하고 금방 시들지도 않아서 오래도록 집을 밝혀주니 돈아까울 새가 없음."
+    }
+   ],
+   "talktalk_link": "http://talk.naver.com/w0dw5xu?frm=pnmb",
+   "gps_coordinates": {
+    "latitude": 37.5442419,
+    "longitude": 127.0440889
+   }
+  },
+  {
+   "title": "비틀즈뱅크",
+   "place_id": "1460270971",
+   "link": "https://map.naver.com/p/entry/place/1460270971",
+   "type": "꽃집,꽃배달",
+   "reviews": 132,
+   "address": "서울 성동구 성수동2가",
+   "road_address": "광나루로 302 1층",
+   "lot_address": "성수동2가 281",
+   "distance": "7.8km",
+   "phone": "0507-1312-7197",
+   "open_state": "오늘 휴무",
+   "hours": "11/27 휴무",
+   "thumbnail": "https://ldb-phinf.pstatic.net/20230212_67/1676180483916cqA7H_JPEG/92A609A6-A03B-4DAC-8843-933A90630F56.jpeg",
+   "image_count": 108,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20230212_67/1676180483916cqA7H_JPEG/92A609A6-A03B-4DAC-8843-933A90630F56.jpeg",
+    "https://ldb-phinf.pstatic.net/20240110_111/1704828320458VsIWY_JPEG/0C9AE6BB-EA66-406E-A5AC-D783194AC1FB.jpeg",
+    "https://ldb-phinf.pstatic.net/20240110_265/1704828346907N5GjC_JPEG/IMG_4571.jpeg",
+    "https://ldb-phinf.pstatic.net/20240110_1/1704828338505Oz2jL_JPEG/EC097F74-A29C-4C06-B9D7-2478F01BF339.jpeg",
+    "https://ldb-phinf.pstatic.net/20240110_78/1704828352238M7QeI_JPEG/IMG_9459.jpeg",
+    "https://ldb-phinf.pstatic.net/20240110_183/1704828344040arnBe_JPEG/IMG_4473.jpeg",
+    "https://ldb-phinf.pstatic.net/20240110_72/1704828352633iNzfl_JPEG/IMG_8664.jpeg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjAyMjFfMjUy/MDAxNzcxNjc4OTAxNDE0.pu3uoa1sMwVuPsidvfdDG0ePn0kyTQfl96apaPapAhsg.oz8Crne5zPc34WafkCTUfJK48yMPIQETAeEy1rO6oLgg.JPEG/24187CA6-8E58-44EE-9FD9-F136C3C53E7A.jpeg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "꽃조합부터 포장까지 독보적이에요🌿"
+    },
+    {
+     "snippet": "빵을 좋아하는 친구에게 졸업식 축하 선물로 조금 특별한 꽃을 주고 싶다는 생각에 빵 꽃다발을 주문하게 되었는데 연휴기간임에도 불구하고 친절하게 상담해주시고 세심하게 응대해주셔서 너무 감사했습니다"
+    }
+   ],
+   "gps_coordinates": {
+    "latitude": 37.5479441,
+    "longitude": 127.0634353
+   }
+  },
+  {
+   "title": "릴리블랑 플라워",
+   "place_id": "1777398243",
+   "link": "https://map.naver.com/p/entry/place/1777398243",
+   "type": "꽃집,꽃배달",
+   "rating": 4.97,
+   "reviews": 297,
+   "address": "서울 성동구 성수동1가",
+   "road_address": "뚝섬로 311 104동 103B호 (상가 1층)",
+   "lot_address": "성수동1가 656-234",
+   "distance": "6.6km",
+   "phone": "0507-1396-3296",
+   "open_state": "영업 중",
+   "hours": "19:00에 영업 종료",
+   "naver_pay": true,
+   "thumbnail": "https://ldb-phinf.pstatic.net/20260916_77/1789527325434kCcVa_JPEG/IMG_1456.jpg",
+   "image_count": 119,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20260916_77/1789527325434kCcVa_JPEG/IMG_1456.jpg",
+    "https://ldb-phinf.pstatic.net/20261109_41/1794198013263A2F4U_JPEG/IMG_5776.jpg",
+    "https://ldb-phinf.pstatic.net/20260916_161/1789527325230mD9Sg_JPEG/IMG_1787.jpg",
+    "https://ldb-phinf.pstatic.net/20260916_149/17895273258628i2jp_JPEG/IMG_1826.jpg",
+    "https://ldb-phinf.pstatic.net/20260916_92/17895273241294tExe_JPEG/IMG_9719.jpg",
+    "https://ldb-phinf.pstatic.net/20260916_37/1789527324860E76vJ_JPEG/IMG_9430.jpg",
+    "https://ldb-phinf.pstatic.net/20260916_122/1789527323263mAhM6_JPEG/IMG_2029.jpg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjEwMjhfMjk5/MDAxNzkzMTUyNTY1ODMx.GLYiegV8u_oXc92dV1rD3dE_FgFZZN_E_dRCJnzL7tYg.S94PAwK-fmYKT7InaCj9vdyyDXtAFvw1woQ-Cep-gkMg.JPEG/AC6050A4-EBFE-4A61-B38A-2D2A9432B813.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA4MTFfMjIw/MDAxNzg2NDM5NDgxMTE1.nUNQQZf-lWDztJDsOs83bwshFjp2Kkkt7xamXQcs1hIg.kSl5eh-7W49VALEvcF4aGcjBXfBfn5-VGX-anzV7u44g.JPEG/20260807_182612.jpg.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjAyMjdfODYg/MDAxNzcyMTkxNzA1NTc4.UUiPmPhg0KAZ0b9VsNC01qZ61YRsccL6gGdPwdhkGwwg.cc4Q2NYYI_hZUr3Vxt9l_y-imUAa08cXv16vcnHz_W0g.JPEG/AC429695-9CE7-4A8E-8BF9-86CDBEA4E8D2.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA5MjBfOTIg/MDAxNzg5ODcyMjU1OTY1.yRXvD7rS5QVgu1pYA0g_FpeHU9Qz6fU03f9Jkg44x4Ug.SK7WdtAaQMEwPTjKu9pAlVbjw328x7RW8QUbKzk6XVMg.JPEG/32F9D3A7-AFF3-4D90-BA8F-F25457E2237A.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTEyMjFfNjUg/MDAxNzY2MzAxMjM2OTI4.ASSelMMUHf1fvgefMtHnDwRdirBRQdj0APdPBd2lFEsg.hUVGQfUx7AqNUKjmQ7JhuCzpXvNsfITQJfNle1ITdr0g.JPEG/8343EA4C-87A5-4471-B843-E1EDC819E281.jpeg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "서울에서 꽃으로 축하할 일 있으면 무조건 여기 강추합니다!!"
+    },
+    {
+     "snippet": "꽃 선물하려고 찾은 곳인데 덕분에 더 기쁘고 이쁘게 꽃 선물할 수 있었어요!"
+    },
+    {
+     "snippet": "🥹 꽃 구성도 정말 알차고 감각적이어서 다음에도 꽃 선물할 일 있으면 무조건 여기서 하려구요!!!"
+    }
+   ],
+   "talktalk_link": "http://talk.naver.com/w4ekak?frm=pnmb",
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/6/bizes/960036",
+   "gps_coordinates": {
+    "latitude": 37.541558,
+    "longitude": 127.0457178
+   }
+  },
+  {
+   "title": "플로리쉬",
+   "place_id": "1478639811",
+   "link": "https://map.naver.com/p/entry/place/1478639811",
+   "type": "꽃집,꽃배달",
+   "reviews": 90,
+   "address": "서울 성동구 성수동1가",
+   "road_address": "왕십리로11길 9",
+   "lot_address": "성수동1가 685-1",
+   "distance": "6.1km",
+   "phone": "0507-1327-4465",
+   "open_state": "영업 중",
+   "hours": "21:00에 영업 종료",
+   "thumbnail": "https://ldb-phinf.pstatic.net/20191025_206/1572001512068K9atB_JPEG/JbwS5ay84tpBQ61aToUsBXr0.jpg",
+   "image_count": 1,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20191025_206/1572001512068K9atB_JPEG/JbwS5ay84tpBQ61aToUsBXr0.jpg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA0MDVfMTYg/MDAxNzc1MzY0OTY0Mzc3.3wbmSYbp10nRZPP2RKvhThjpyuzCdSyAgce6SFud0TEg.CpiQf2B1tzIOHeF1eSwcWDVsIoWLf76iYweZ43mS7mIg.JPEG/A36E61F9-A5FD-42B7-949B-491662C1E743.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjEwMTJfMjk5/MDAxNzkxNzMxNjE1NzI2.ze-9IrocDVUpJ2hyDNogWJRtTFMaGlvar8j3rPW4Ll4g.cB3U560tthc-x-EhoHZz2vDSj-eZ8btHefvIFX27dmkg.JPEG/IMG_7280.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTEyMjZfMjE2/MDAxNzY2NzM4NjEwNzI4.yOxPiG-PqccNCb0CKq3NwI4w7JGWMoaXV7tZ2mLVkcYg.qY18ujlKrasT9wJbSSRy4aieHogpoTa3x5DexKgpo4sg.JPEG/20251226_174049.jpg.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTA1MTBfMTQg/MDAxNzQ2ODY4MDA5ODc0.t539RTsTZg8vorfj31zkqRo7L1_d9AblS7LjmAD8GYQg.WqK01i2i6wuxM80gGvpjILfQGqXDz5c88OJdg0n_CKog.JPEG/71063BCF-F118-44A5-9BE2-F845FC1FCAC3.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTA1MTZfMTA3/MDAxNzQ3Mzg2ODIzMjUw.Jv31lfcfi27UE3vHbWG7p0wUC0c3DrFY-W1X23wr-oYg.b-EXKPmckfpXAn1nSvKwa6ocIye5haf4ROm_7tI3oy0g.JPEG/7FCD19A0-71AF-43D8-84BD-D06FDA4481B7.jpeg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "당일에 급하게 필요해서 전화로 꽃다발 예약드렸고 금액대와 원하는 색상 계열(흰색, 보라)말씀드렸더니 저렇게 예쁜 꽃다발 만들어주셨어요."
+    },
+    {
+     "snippet": "촬영용으로 꽃을 사야해서 예약없이 들러서 금액대 말씀드리니까 예쁘게 봉투까지 다 해주셨습니다"
+    },
+    {
+     "snippet": "꽃이 너무 예뻐요!!"
+    }
+   ],
+   "gps_coordinates": {
+    "latitude": 37.5486008,
+    "longitude": 127.0432219
+   }
+  },
+  {
+   "title": "호랭이꽃집 성수역점",
+   "place_id": "1721311913",
+   "link": "https://map.naver.com/p/entry/place/1721311913",
+   "type": "꽃집,꽃배달",
+   "rating": 4.89,
+   "reviews": 592,
+   "address": "서울 성동구 성수동2가",
+   "road_address": "아차산로 100 호랭이꽃집",
+   "lot_address": "성수동2가 300-1",
+   "distance": "7.4km",
+   "phone": "0507-1433-3356",
+   "open_state": "영업 중",
+   "hours": "21:00에 영업 종료",
+   "thumbnail": "https://ldb-phinf.pstatic.net/20230716_76/1689517804929XLKmz_JPEG/1-1.jpg",
+   "image_count": 26,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20230716_76/1689517804929XLKmz_JPEG/1-1.jpg",
+    "https://ldb-phinf.pstatic.net/20230716_81/16895177943371Jww4_JPEG/KakaoTalk_20230613_190741185.jpg",
+    "https://ldb-phinf.pstatic.net/20230716_204/1689517794271pSlsQ_JPEG/KakaoTalk_20230613_190741185_01.jpg",
+    "https://ldb-phinf.pstatic.net/20230716_221/1689517794299U9y1J_JPEG/KakaoTalk_20230613_190741185_02.jpg",
+    "https://ldb-phinf.pstatic.net/20230716_98/1689517794316JLvcp_JPEG/KakaoTalk_20230613_190741185_03.jpg",
+    "https://ldb-phinf.pstatic.net/20230716_35/1689517794327NbhGO_JPEG/KakaoTalk_20230613_190816632.jpg",
+    "https://ldb-phinf.pstatic.net/20230716_188/1689517794364tWox7_JPEG/KakaoTalk_20230613_190816632_01.jpg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA3MjFfMTMw/MDAxNzg0NjE1ODUyNTY2.ipP17AkY1-92UHhwFfDSQ6CVe9D1CHtsC2eETv6QyHIg.H5FwqjxSTI-FDad7X7dKKJ2kLwUAJ87ywFIPoz8ukBwg.JPEG/20260721_153458.jpg.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTA0MDVfMjQz/MDAxNzQzODI0MjcwMjQy.Go_RoLYyjbyXKVRJQTs8AagHmswQpuEBsgvEIJTji9og.hlagpjrEH1cy3M0AZLhBI81byJa9TF5hVt5x5eJlyNAg.JPEG/C9157879-216C-4929-840B-7499D392F290.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjAxMTFfMjc2/MDAxNzY4MTIwMzg3NjM3.CHQoY-20h4SNhWK5NYKQYZbnLySdIkAybhoAgoCXxsMg.FWjL199hdlzf4jtXOoA26WJqtfclm76QkjFT_2rstKEg.JPEG/1000135660.jpg.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTA3MDVfMTUg/MDAxNzUxNzEyNzE1MTYy.5cbIpRzSoDCjZf0oMiuYmF6oztb9usXTIqhNvIGdngsg.kqWDVZTTAVm82HGecY5ECO56PTSqSwAQYLbQXfXIWx8g.JPEG/31BCCF6C-F9B5-4C9C-BF8C-077CF46C8FBF.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjAzMDdfMTI0/MDAxNzcyODU2NzU3ODEw.XoGPcw7O2SR4P0Go7X9itVYLiocGcvk6rJTzU2z3Xvcg.dsMh1oDAstq2d90Gz8wrY51YvfLq-WB_1XZDtbo-MDIg.JPEG/747723B5-E7B3-4368-907E-847D7C572AC8.jpeg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "성수역 안에 있는 꽃집입니다~",
+     "snippet_highlighted_words": [
+      "꽃집"
+     ]
+    },
+    {
+     "snippet": "꽃 종류도 많고 조합을 예쁘게 해주셔요!"
+    },
+    {
+     "snippet": "꽃 종류가 다양하고 가격도 합리적이었어요~~"
+    }
+   ],
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/6/bizes/975184",
+   "gps_coordinates": {
+    "latitude": 37.5442812,
+    "longitude": 127.0568415
+   }
+  },
+  {
+   "title": "꾸까 성수역점",
+   "place_id": "2075354703",
+   "link": "https://map.naver.com/p/entry/place/2075354703",
+   "type": "꽃집,꽃배달",
+   "reviews": 45,
+   "address": "서울 성동구 성수동2가",
+   "road_address": "아차산로 100 211-004호",
+   "lot_address": "성수동2가 300-1",
+   "distance": "7.3km",
+   "phone": "0507-1302-4789",
+   "open_state": "영업 중",
+   "hours": "20:30에 영업 종료",
+   "naver_pay": true,
+   "thumbnail": "https://ldb-phinf.pstatic.net/20260312_286/1773285106903NxldJ_JPEG/KakaoTalk_20260312_120924801_20.jpg",
+   "image_count": 47,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20260312_286/1773285106903NxldJ_JPEG/KakaoTalk_20260312_120924801_20.jpg",
+    "https://ldb-phinf.pstatic.net/20260312_237/1773285106807DEtGw_JPEG/KakaoTalk_20260312_120924801_25.jpg",
+    "https://ldb-phinf.pstatic.net/20260312_121/1773285086207uxGwB_JPEG/KakaoTalk_20260312_120924801_16.jpg",
+    "https://naverbooking-phinf.pstatic.net/20260605_88/1780644969519CqnDd_JPEG/image.jpg",
+    "https://ldb-phinf.pstatic.net/20260312_47/1773285124601bFX9k_JPEG/KakaoTalk_20240214_182932832_02.jpg",
+    "https://naverbooking-phinf.pstatic.net/20260605_217/1780644969879d1gWW_JPEG/image.jpg",
+    "https://ldb-phinf.pstatic.net/20260312_175/1773285124463S9piJ_JPEG/2XL_149900-3.jpg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA5MTRfMyAg/MDAxNzg5MzY4NjE2ODg2.u_m7fjssedcmtSSGwUTr6dYDS-6OjhIIq4WxBXQ8mYog.XvCZk7B0kPc2uZTHQbO0_RSU1Rn8Bol_c5Y4MolCq6Qg.JPEG/CFB0B717-906F-4C4B-8ED3-405C92ED3CC0.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA3MjFfMjA2/MDAxNzg0NjA3MjU1MDY4.h2792zENVWI1iSwr0HhtrNM51diz7DXovyzZ6uxZg68g.Wh-_PBj3yQ6AyfRTA1YG8SZTODLvI6R3PJ3Q3hkUG4Mg.JPEG/48AF205F-1D5E-4F70-9EAE-F114B5A40F9E.jpeg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "꽃사봤어요"
+    },
+    {
+     "snippet": "두번째 방문인데 컬러나 꽃 종류 원하는 조합으로 예쁘게 잘 만들어주셨어요"
+    },
+    {
+     "snippet": "가격이 저렴해서 그런지 리본, 봉투, 꽃 물은 다 천원, 오백원씩 추가금이 붙어요~. 그래도 저렴한 다양한 꽃 쉽게 구할수 있어서 만족하는 곳 입니다!"
+    }
+   ],
+   "talktalk_link": "http://talk.naver.com/w7xmszg?frm=pnmb",
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/6/bizes/1608687",
+   "gps_coordinates": {
+    "latitude": 37.5445024,
+    "longitude": 127.0560905
+   }
+  },
+  {
+   "title": "셉템버선셋",
+   "place_id": "1279374904",
+   "link": "https://map.naver.com/p/entry/place/1279374904",
+   "type": "꽃집,꽃배달",
+   "reviews": 96,
+   "coupon": "메세지카드 쿠폰",
+   "address": "서울 성동구 성수동2가",
+   "road_address": "뚝섬로9길 16 2층 202호",
+   "lot_address": "성수동2가 328-13",
+   "distance": "7.5km",
+   "phone": "0507-1369-4940",
+   "open_state": "오늘 휴무",
+   "hours": "11/27 휴무",
+   "naver_pay": true,
+   "thumbnail": "https://ldb-phinf.pstatic.net/20260407_150/17755494062273R9Ba_JPEG/IMG_1689.jpeg",
+   "image_count": 120,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20260407_150/17755494062273R9Ba_JPEG/IMG_1689.jpeg",
+    "https://ldb-phinf.pstatic.net/20260407_178/1775549606705FT7BG_JPEG/IMG_4417.jpeg",
+    "https://ldb-phinf.pstatic.net/20261109_247/1794186786616qMGbI_JPEG/IMG_8844.jpg",
+    "https://ldb-phinf.pstatic.net/20260115_211/1768442434106uY40A_JPEG/IMG_3572.jpeg",
+    "https://ldb-phinf.pstatic.net/20260305_80/1772675275336IbzIK_JPEG/IMG_7570.jpeg",
+    "https://ldb-phinf.pstatic.net/20260407_288/17755494050751KNu6_JPEG/IMG_2007.jpeg",
+    "https://ldb-phinf.pstatic.net/20260407_282/1775549404840UlkMa_JPEG/IMG_2653.jpeg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNDEyMjRfNTUg/MDAxNzM1MDA3MzEyNzMy.c4JW_acXExG7t0_O_vH0IaG4C6ypRsRxJcfDcGKQbicg.5jBTIQlxFvigB0SV7s0t3JYM3gjncRYmdH49QwcIEsQg.JPEG/1000016086.jpg.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTA0MDlfMTQ4/MDAxNzQ0MTY2NTAxMjA2.5IRTLh2cm0NTwlHJyWi8uMoZ5j-MV6T6qOWb17kwB1kg.tKH6Ade8HtOA2R86WDLULth9mwhRFjXf_6sMebEEMckg.JPEG/C677A765-283C-42D0-AF69-F4A84781CAC4.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjEwMjdfMzAg/MDAxNzkzMDQwOTU0Njgz.kEAlZ4plShLsYti7Ynw9Kuvea8ljzSBqVTYY1Runh9og.-QpjR-NrWR0WvBMPZORBnS-eSHeB4-swoqWWxuRtow4g.JPEG/AD24E11F-C656-4DF1-890A-E05D06371BDC.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjAxMDJfNzcg/MDAxNzY3MzE5MDE5MDc5.RPPJFQ2H7NMP2KHD6ZgABbq-aQIi7cvk-vCGggbjw7wg.g-_N7YO1Z6vAH3AGIMO4n7OzGGVQT_IGwzdNh12I2J0g.JPEG/C093FEB6-2466-47B8-90BC-58E5346E4F70.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTA2MTRfOSAg/MDAxNzQ5ODc5Mzc2OTEz.PoXRGnAGLPDPxrDeQjTNBc9tkMpRZiroVribYXn8LBQg.52VHKpxfh-F2AI9Q-18yMR13OnGKZvHf7QMV9hTDllgg.JPEG/721AED44-A808-43EA-A548-A11E570E0753.jpeg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "💝 이제부터 제 꽃집 원픽은 여기입니다..!!!",
+     "snippet_highlighted_words": [
+      "꽃집"
+     ]
+    },
+    {
+     "snippet": "중요한 사진 촬영으로 여러 꽃집을 서치한 가운데 제일 유니크하고 감각적인 꽃조합에 제일 마음에 들어 문의드렸습니다.",
+     "snippet_highlighted_words": [
+      "꽃집"
+     ]
+    },
+    {
+     "snippet": "너무 예뻤고 덕분에 꽃이랑 사진도 많이 건졌어요"
+    }
+   ],
+   "talktalk_link": "http://talk.naver.com/w5tzkk?frm=pnmb",
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/6/bizes/1014716",
+   "gps_coordinates": {
+    "latitude": 37.5396659,
+    "longitude": 127.0563913
+   }
+  },
+  {
+   "title": "까치화방 플라워마켓 성수낙낙점",
+   "place_id": "1149470634",
+   "link": "https://map.naver.com/p/entry/place/1149470634",
+   "type": "꽃집,꽃배달",
+   "reviews": 489,
+   "address": "서울 성동구 성수동2가",
+   "road_address": "아차산로17길 48 1층",
+   "lot_address": "성수동2가 280",
+   "distance": "8.1km",
+   "phone": "0507-1413-1337",
+   "open_state": "영업 중",
+   "hours": "20:00에 영업 종료",
+   "naver_pay": true,
+   "thumbnail": "https://ldb-phinf.pstatic.net/20250604_105/1749009840006iwIvU_JPEG/KakaoTalk_20250604_123928138_16.jpg",
+   "image_count": 15,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20250604_105/1749009840006iwIvU_JPEG/KakaoTalk_20250604_123928138_16.jpg",
+    "https://ldb-phinf.pstatic.net/20250401_28/1743499378387jEkfU_JPEG/%B8%C1%B0%ED100%2C000%2B%C4%CA.jpg",
+    "https://naverbooking-phinf.pstatic.net/20230323_197/16795645921780gLs5_JPEG/0517_%BC%BA%BC%F6%B1%EE%C4%A1%C8%AD%B9%E6035_%C0%FA%C7%D8%BB%F3.jpg",
+    "https://naverbooking-phinf.pstatic.net/20230323_135/1679564594228Oh9lS_JPEG/0517_%BC%BA%BC%F6%B1%EE%C4%A1%C8%AD%B9%E6056_%C0%FA%C7%D8%BB%F3.jpg",
+    "https://ldb-phinf.pstatic.net/20241012_197/1728696643695xhM7A_JPEG/C06DB3BF-99D1-47FE-B47E-2F785C45AC0C.jpeg",
+    "https://ldb-phinf.pstatic.net/20241012_93/17286966425119zixq_JPEG/E63DB2B1-6F2B-47B2-BE2D-96BCF0DC6EB5.jpeg",
+    "https://ldb-phinf.pstatic.net/20241012_55/1728696643428QJqwr_PNG/D5A99ED2-FB88-4D77-9CA4-3A1D54F41284.png"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjAzMjhfNTYg/MDAxNzc0NjgwNDIzMTk1.H2caZ5zYv-gCnVFd4QRf9Y0dJ_j-MiXqOdOtoKeAUDcg.uDLoAZ4FZKprrtq0u9OLKMIiWs1IfrcHHPEwhMI6a7sg.JPEG/IMG_20260324_165230259.jpg.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjExMDVfMjA4/MDAxNzkzODcxOTkyOTAy.hIIAQK-JCPOfKKqoOzu8Qf8WVYzuSXZfkP_qSnbSqEYg.FDf5XGxiDSGA8g1LnaYCPx5NigWYjT4RVsCuW4ikgngg.JPEG/67F6FD7D-74FE-4788-AA6C-84EED09AD113.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjEwMjFfMTgx/MDAxNzkyNTU5Mjg0MzQ1.Jo_hMMpL73IPFaVsTfxOS5WxEWlwxrBfyp4tEi2DS2Ig.XXVG-PbiICDZIUXmGVyMj9b6VUUCXvRsixBRc_kt5OIg.JPEG/C8378C7F-C608-435A-87DE-E4A06CDFA38E.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTEwMjRfMTYz/MDAxNzYxMjU5MDk0MDA4.F3BEpIXADw3pXa9rGLR55q90fzkf6CuxpPRObLjzuiwg.OI7T0Watc_KGT1SAWwmuYq45Sje5FMvMOUirPANwJfsg.JPEG/3E8F5565-7A0F-4FFF-B796-F463AF7133BB.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjExMTlfNDAg/MDAxNzk1MDgwMTQzNjk5.xRn5pDRRnA1kmsaC_UWBZT1mCCq4zg9BupFcRIA00Dcg.pytGpRE-9q12t3sreCxa5OWA6sJWBdl4QQMt8cr2HDMg.JPEG/CC47E277-C087-49C6-9A0E-9209887CC702.jpeg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "꽃다발도 판매해서 기념일 선물할 예쁜 성수동 꽃집 찾으실 때도 강추 하는 곳이에요",
+     "snippet_highlighted_words": [
+      "꽃집"
+     ]
+    },
+    {
+     "snippet": "오늘도 예쁜 꽃 감사합니다."
+    },
+    {
+     "snippet": "친절하고 꽃도 예뻐요"
+    }
+   ],
+   "talktalk_link": "http://talk.naver.com/w5zb7z?frm=pnmb",
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/13/bizes/600463",
+   "gps_coordinates": {
+    "latitude": 37.5463624,
+    "longitude": 127.0660382
+   }
+  },
+  {
+   "title": "마르치크플라워앤케이크",
+   "place_id": "1181100101",
+   "link": "https://map.naver.com/p/entry/place/1181100101",
+   "type": "꽃집,꽃배달",
+   "reviews": 241,
+   "coupon": "알림받기 하면 네이버 예약시 2,000원 할인 쿠폰",
+   "address": "서울 성동구 성수동2가",
+   "road_address": "성수이로 147 아이에스비즈타워 102-2호",
+   "lot_address": "성수동2가 289-319",
+   "distance": "7.3km",
+   "phone": "0507-1322-3073",
+   "open_state": "영업 중",
+   "hours": "18:30에 영업 종료",
+   "naver_pay": true,
+   "thumbnail": "https://ldb-phinf.pstatic.net/20261122_119/1795329481065qUULT_JPEG/IMG_5556.jpg",
+   "image_count": 119,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20261122_119/1795329481065qUULT_JPEG/IMG_5556.jpg",
+    "https://ldb-phinf.pstatic.net/20261123_215/17954453457574noAB_JPEG/IMG_4385.jpg",
+    "https://ldb-phinf.pstatic.net/20261123_264/1795445295870GlLhQ_JPEG/output_437862628.jpg",
+    "https://ldb-phinf.pstatic.net/20261123_229/1795439741725z18Js_JPEG/IMG_4329.jpg",
+    "https://ldb-phinf.pstatic.net/20261122_256/1795329415528CN6vE_JPEG/IMG_4689.jpg",
+    "https://ldb-phinf.pstatic.net/20261122_62/1795329378093Hk6Ld_JPEG/IMG_6715.jpg",
+    "https://ldb-phinf.pstatic.net/20261122_202/1795329378063L1xWX_JPEG/IMG_6760.jpg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTEyMTFfMTk1/MDAxNzY1NDYwNDQ3NjU0.Y0sbrtNc8yh84U0o6Y9VdL3tjmukubTnOZv8MHRkM0Mg.4nFy78gYvmMCjTZxjaOzHZjfAny5zFXwfwr6anfopHYg.JPEG/P20251210_103052103_7BC6207D-88EB-4405-9DCF-D2BF1D5BC374.JPG"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTA3MjVfMjI1/MDAxNzUzNDEzNzg3OTc0.sxffXcfEaTZzKGoU4CGNgfTFdgLbDM8H2WiwNSFzrwog.qpyfdPfkQNNlnqF63OKLc_rQHqQGUauDBcS--T6P_i8g.JPEG/99029A0B-5524-4347-8A0A-D99F0A81F711.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjEwMTJfMTE5/MDAxNzkxNzg2NzM1NDY2.zBccba9ZFgGArujnQyRvhzXfAYxyo_yA2HnnoxZu9Lgg.eDIqzSxF6FFRTsxuIGb9_JtC6Za9KaEU4P0R97usRFcg.JPEG/F2EDFD43-1B31-4A4A-96A7-662AACDAB5DE.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjEwMThfODEg/MDAxNzkyMzEzMzU1ODEw.REDOS6CP2KFzxva8cy6YPTTnr8JbC4LsqUlCqLbgGRsg.ge7oVzF_k28lJSzRuJSOMQd7JUp_4K8T-EyIV1oX-38g.JPEG/CCF60978-321C-43BC-8996-DF94F970E38D.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTEyMTFfMTgx/MDAxNzY1NDU3OTIzMzk5.o5WG6_lXiL-PQkDy2xjqXnpenGh2IvSWvqEdm6DJ0HQg.cya2UdvNllpAB4zUmsOSBKFj4N-Pv2pn-FGYRmNovIog.JPEG/IMG_1345.jpeg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "흑흑 게다가 집에 오자마자 바로 달았는데 크리스마스 리스 하나로 집 분위기가 싹 바뀌는 기적>_< 꽃도 좋지만 이런 소재(?)도 너무 예쁘네용"
+    },
+    {
+     "snippet": "공간 자체가 너무 예쁘고 힐링돼요 앞으로 회사 근처에서 꽃 살 일 있으면 여기로 올 것 같아요"
+    },
+    {
+     "snippet": "☺️ 급하게 예약했는데도 친절하게 응대해주시고 원하는 느낌만 말씀드렸는데도 예쁘게 꽃 조합해주시고 포장도 너무 예뻐서 감동 .. 🥹 너무 마음에 들어요"
+    }
+   ],
+   "talktalk_link": "http://talk.naver.com/wno8dju?frm=pnmb",
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/6/bizes/1366310",
+   "gps_coordinates": {
+    "latitude": 37.5479744,
+    "longitude": 127.0575816
+   }
+  },
+  {
+   "title": "구자미플라워",
+   "place_id": "37910297",
+   "link": "https://map.naver.com/p/entry/place/37910297",
+   "type": "꽃집,꽃배달",
+   "reviews": 135,
+   "address": "서울 성동구 성수동2가",
+   "road_address": "뚝섬로 409 1층",
+   "lot_address": "성수동2가 331-8",
+   "distance": "7.5km",
+   "open_state": "영업 중",
+   "hours": "19:00에 영업 종료",
+   "thumbnail": "https://ldb-phinf.pstatic.net/20250619_239/1750311814296qALlN_JPEG/IMG_6090.jpeg",
+   "image_count": 112,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20250619_239/1750311814296qALlN_JPEG/IMG_6090.jpeg",
+    "https://ldb-phinf.pstatic.net/20250619_85/1750312515758uo5Gz_JPEG/IMG_4778.jpeg",
+    "https://ldb-phinf.pstatic.net/20250619_294/1750311987234R9v1V_JPEG/IMG_6096.jpeg",
+    "https://ldb-phinf.pstatic.net/20250619_180/17503118140878QmRs_JPEG/IMG_6068.jpeg",
+    "https://ldb-phinf.pstatic.net/20250619_4/1750312515760rpyjp_JPEG/IMG_4462.jpeg",
+    "https://ldb-phinf.pstatic.net/20250619_13/1750311933461IUwKY_JPEG/IMG_6095.jpeg",
+    "https://ldb-phinf.pstatic.net/20250619_37/1750312449302CTGsp_JPEG/IMG_4851.jpeg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTEwMzFfMjc3/MDAxNzYxOTExMDQ0ODky.FkBtU7BUE6q3TCWrUXce3qNRbKlyZwy_u-abJeIA4DIg.WnOW6GWnilqd9VEefy_adgrtwSAUyA3Uh63g5opEhAog.JPEG/ADB9F6E5-FF03-49AC-A143-B361EA20CC98.jpeg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "이제 세 번째 정도 주문해보는데 항상 만족스러워서 앞으로도 꽃집은 여기로 정착하려고 합니다..",
+     "snippet_highlighted_words": [
+      "꽃집"
+     ]
+    }
+   ],
+   "gps_coordinates": {
+    "latitude": 37.5386752,
+    "longitude": 127.0561735
+   }
+  },
+  {
+   "title": "바인딩가든",
+   "place_id": "1830040613",
+   "link": "https://map.naver.com/p/entry/place/1830040613",
+   "type": "꽃집,꽃배달",
+   "reviews": 64,
+   "address": "서울 성동구 성수동1가",
+   "road_address": "성수일로3길 2 2층",
+   "lot_address": "성수동1가 656-58",
+   "distance": "6.8km",
+   "open_state": "영업 중",
+   "hours": "19:00에 영업 종료",
+   "thumbnail": "https://naverbooking-phinf.pstatic.net/20260826_247/1787736407682lazHl_JPEG/image.jpg",
+   "image_count": 45,
+   "images": [
+    "https://naverbooking-phinf.pstatic.net/20260826_247/1787736407682lazHl_JPEG/image.jpg",
+    "https://ldb-phinf.pstatic.net/20250715_284/1752565804695IJ9cQ_JPEG/KakaoTalk_Photo_2025-07-15-16-48-57_008.jpeg",
+    "https://naverbooking-phinf.pstatic.net/20251002_101/1759416130743PIGys_JPEG/image.jpg",
+    "https://ldb-phinf.pstatic.net/20231107_209/169933577317087gsV_JPEG/KakaoTalk_Photo_2023-11-07-13-34-40.jpeg",
+    "https://ldb-phinf.pstatic.net/20231107_110/16993357694006cGe3_JPEG/KakaoTalk_Photo_2023-11-07-14-28-18.jpeg",
+    "https://ldb-phinf.pstatic.net/20250715_88/1752565766176ec0US_JPEG/KakaoTalk_Photo_2025-07-15-16-48-56_005.jpeg",
+    "https://ldb-phinf.pstatic.net/20231107_181/1699335772974adUg4_JPEG/KakaoTalk_Photo_2023-11-07-13-38-58.jpeg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjExMTdfODgg/MDAxNzk0ODY3ODczMzk1.HtOuodi_DIWfX5ZDHMzgNprLXHJ-ktqFj24-umiuYF4g.PwOuePoZKXrdhUM7SyrKbYiRDuLx5JKTqJSx2nnJhgEg.JPEG/8429EC90-EBC4-4F10-97F1-78722A1C1A79.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTEyMjZfMTEz/MDAxNzY2NzUyODc1Mzc4.jgcp4ePjG7TFERRkS-DuuEuY_0TSY0EiA2rHwEbjP28g.mKubeYbOhZy46nOuKFE0jeoHaK_TNtEKQ_04UDNxuwUg.JPEG/CD75FC77-B3E1-4E40-A368-3A3F5E62F462.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTA2MDNfMjc4/MDAxNzQ4OTU2MDUyNzQ0.eSocGqMlRcZ4ErnIOmOf-1rbonL5YGK2g78a3y9ZSGsg.WCNqFxaxv7ANwIjDaZSFlu4HvubityYIERLkdbM7oKcg.JPEG/320220C4-B9CD-441D-8E7D-3DC6398548BD.jpeg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "많이 도와주신 덕분에 너무 예쁜 선물을 해드릴 수 있었고 받으신 분이 엄청 좋아해주셔서 처음으로 선물용 꽃다발을 만들면서 좋은 추억을 만들 수 있었습니당"
+    },
+    {
+     "snippet": "흔한 겨울컨셉이 아니라서, 싱그럽고 사랑스러운 느낌의 꽃다발이 받으시는 분만아니라 선물주는 제 마음에도 기쁨이 한가득이더라구요."
+    },
+    {
+     "snippet": "예쁘고 감각적인 꽃다발 감사합니다"
+    }
+   ],
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/6/bizes/963021",
+   "gps_coordinates": {
+    "latitude": 37.5421091,
+    "longitude": 127.0485509
+   }
+  },
+  {
+   "title": "호랭이꽃집 뚝섬역점",
+   "place_id": "1026319296",
+   "link": "https://map.naver.com/p/entry/place/1026319296",
+   "type": "꽃집,꽃배달",
+   "reviews": 361,
+   "address": "서울 성동구 성수동1가",
+   "road_address": "아차산로 18 뚝섬역",
+   "lot_address": "성수동1가 656-745",
+   "distance": "6.5km",
+   "phone": "0507-1406-4944",
+   "open_state": "영업 중",
+   "hours": "20:00에 영업 종료",
+   "thumbnail": "https://ldb-phinf.pstatic.net/20230716_88/1689517433551hVOWC_JPEG/1-1.jpg",
+   "image_count": 25,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20230716_88/1689517433551hVOWC_JPEG/1-1.jpg",
+    "https://ldb-phinf.pstatic.net/20230716_28/1689517642785jJ8EY_JPEG/KakaoTalk_20230613_190741185.jpg",
+    "https://ldb-phinf.pstatic.net/20230716_8/168951764271516hU4_JPEG/KakaoTalk_20230613_190741185_01.jpg",
+    "https://ldb-phinf.pstatic.net/20230716_280/1689517642817l3PiE_JPEG/KakaoTalk_20230613_190741185_02.jpg",
+    "https://ldb-phinf.pstatic.net/20230716_225/16895176427721HnPS_JPEG/KakaoTalk_20230613_190741185_03.jpg",
+    "https://ldb-phinf.pstatic.net/20230716_38/1689517642739GvKY7_JPEG/KakaoTalk_20230613_190816632.jpg",
+    "https://ldb-phinf.pstatic.net/20230716_300/1689517642795ePTlh_JPEG/KakaoTalk_20230613_190816632_01.jpg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNDExMjZfMjUx/MDAxNzMyNjA5MjE0ODIy.XdufKxS9DcsvpPW7t5CH-cWmSZWCYYu2dDtMffCcrdog.Sh2rPJnfB_AfKQhpyHKrXWgkFqI5P8uknTJUqibF-98g.JPEG/1000044408.jpg.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTA1MDNfMzEg/MDAxNzQ2MjUzOTk0MTYz.9U98aMj5BTF3ScARe60IHa_zWmgjdfL-_G7TCGXl9CAg.1g0OfZh0OMizahHEgWVcvfpD64vFcF8X3P6K8E_B_W0g.JPEG/20250503_134623.jpg.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA4MjhfMTgg/MDAxNzg3OTA0NTU5NzQ1.CMqv4l3BqsAr_W9roUIcfgTslzEYZD2wE7DjO2fDLHQg.WHFgn6WSSn-6nhVzvWSTZeTodieZT1tU5gWjxFkKRkog.JPEG/20260828_170706.jpg.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjEwMTdfMTg5/MDAxNzkyMjEyNjMxOTAx.ZSiEKOhgRbQZGu6J1KuPsa5GedZkUnEluSGG8aGCleMg.x8CcDSlDXvWE--lNEqrNt4Fyi0bdRjOEq44CeDNxwVQg.JPEG/ADEAA7EE-CE43-4CF7-8036-F96954BFACE7.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjEwMTBfMjAx/MDAxNzkxNjAzOTI1MTkw.DiCL3iG3-ay8AyFLYS391VrU6Jup5grGqFigynpvAm0g.vP9IW1r2Iss2VHy27C_Pd8KX_a8kfzEbpx4paJrG-dsg.JPEG/9116.jpg.jpg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "사장님이 센스있으셔서 제가 말하니 무대의상까지물어보시면서 주인공이꽃을들고 사진잘나오는 색상까지 와우겁나 딕테일하십니다 담에기회됨또올께요"
+    },
+    {
+     "snippet": "이상하게 조합해놓고서는 꽃다발이니까 비싼값 받는 가게들보단 훨씬 합리적이고 괜찮아요"
+    },
+    {
+     "snippet": "작은 꽃 선물하려 약속장소 근처에서 찾다가 찾아온 꽃집 입니다!",
+     "snippet_highlighted_words": [
+      "꽃집"
+     ]
+    }
+   ],
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/6/bizes/980768",
+   "gps_coordinates": {
+    "latitude": 37.54695,
+    "longitude": 127.0481162
+   }
+  },
+  {
+   "title": "비브레플라워",
+   "place_id": "1420444389",
+   "link": "https://map.naver.com/p/entry/place/1420444389",
+   "type": "꽃집,꽃배달",
+   "reviews": 41,
+   "address": "서울 성동구 성수동2가",
+   "road_address": "성수이로7길 27 1층 코스모스상점",
+   "lot_address": "성수동2가 333-140",
+   "distance": "7.2km",
+   "phone": "0507-1330-4576",
+   "open_state": "영업 중",
+   "hours": "20:00에 영업 종료",
+   "thumbnail": "https://ldb-phinf.pstatic.net/20220606_45/1654504258164SBLvY_JPEG/3D513680-92AA-4574-B0C9-1D42BC4F72BC.jpeg",
+   "image_count": 34,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20220606_45/1654504258164SBLvY_JPEG/3D513680-92AA-4574-B0C9-1D42BC4F72BC.jpeg",
+    "https://ldb-phinf.pstatic.net/20200401_7/1585725124753nUrSf_JPEG/O28Xkok-EVy8L9Yh6i8lTqCK.jpeg.jpg",
+    "https://ldb-phinf.pstatic.net/20200404_101/15859969485260F559_JPEG/Rg0KS3KBUknEaXDxlaoErymw.jpeg.jpg",
+    "https://ldb-phinf.pstatic.net/20200404_161/1585996968941zcF2c_JPEG/C7MhHv21zrJOWoBFJeOJV092.jpeg.jpg",
+    "https://ldb-phinf.pstatic.net/20200404_242/1585996989119AhKgk_JPEG/EqUcPsN6VPr8hEJDukSUUCfT.jpeg.jpg",
+    "https://ldb-phinf.pstatic.net/20200404_17/1585997008858Rx1cm_JPEG/QDkLWCfIdJXWCZToLcGq5J8f.jpeg.jpg",
+    "https://ldb-phinf.pstatic.net/20200404_238/1585997023177Cvzui_JPEG/oM0jJ6whe2D0VXAMVM9EkANc.jpeg.jpg"
+   ],
+   "user_reviews": [
+    {
+     "snippet": "꽃이 너무 이쁘고 고양이가 맛있구 분위기 맛집이고 커피도 맛집 너무 좋아요!!!"
+    }
+   ],
+   "gps_coordinates": {
+    "latitude": 37.5415748,
+    "longitude": 127.0534199
+   }
+  },
+  {
+   "title": "에이치스튜디오",
+   "place_id": "1619066819",
+   "link": "https://map.naver.com/p/entry/place/1619066819",
+   "type": "꽃집,꽃배달",
+   "rating": 4.94,
+   "reviews": 322,
+   "coupon": "알림받기 하면 꾸밈 꽃 1대 무료 쿠폰",
+   "address": "서울 성동구 성수동1가",
+   "road_address": "왕십리로4길 22-1 2층",
+   "lot_address": "성수동1가 656-676",
+   "distance": "6.4km",
+   "phone": "0507-1328-1187",
+   "open_state": "영업 중",
+   "hours": "18:30에 영업 종료",
+   "naver_pay": true,
+   "thumbnail": "https://ldb-phinf.pstatic.net/20220706_209/1657093611841mDMgu_JPEG/IMG_20220531_122635_807.jpg",
+   "image_count": 72,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20220706_209/1657093611841mDMgu_JPEG/IMG_20220531_122635_807.jpg",
+    "https://ldb-phinf.pstatic.net/20240722_203/1721636596503cWtNp_JPEG/IMG_20240226_191419_656.jpg",
+    "https://ldb-phinf.pstatic.net/20251205_195/1764945939338IdBMi_JPEG/55012.jpg",
+    "https://ldb-phinf.pstatic.net/20251205_231/1764945828071ryLQl_JPEG/57344.jpg",
+    "https://ldb-phinf.pstatic.net/20251205_289/1764945939088cAE1h_JPEG/56149.jpg",
+    "https://ldb-phinf.pstatic.net/20251205_153/1764945938844LJInx_JPEG/48195.jpg",
+    "https://ldb-phinf.pstatic.net/20240722_279/1721636534773puKPV_JPEG/IMG_20240120_144446_333.jpg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTA1MjRfNTYg/MDAxNzQ4MDY1MTM1ODA3.-bkWFtBF5JHEhvt2ZNenI4zGixDuek-BY3BEXG1ee0Qg.NN1G_g8_c7zsnEmupjdWKttjdlz3hnt5i55L034Rn_Yg.JPEG/43DBB759-244E-417C-8B75-E6B1C2B44F14.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTA1MTZfMjU4/MDAxNzQ3MzkxNzc4NTY5.Yfg7bvu37RzFEqdap0ltSMDgs5BzR0sn6dvD6XmekeMg.kJqHBQXCK0tWsO53QYvXaYpY3D87YqEJSHsrSen31jsg.JPEG/BDF3A9DD-B832-4AD0-BBB9-51A720DC086B.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjEwMTdfMjEx/MDAxNzkyMjA3NDYxOTYw.KeR6vecxxQzR-Cx0hFZ7aolLHr4tYIAA4qPBsqMHHoYg.G1XDxP4mGmi-HmITEN8s45TdHR3PWnaarZgv6EF6vEgg.JPEG/A8812F2F-93A6-499A-ABA5-15DF91CF3989.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjEwMDRfMzQg/MDAxNzkxMDg3MTYzMjEy.uVk1Th0PA8NzLN3jkorW5uqlnowVO6oNcGFTOD50xEMg.mT6KPOOmUjTbMNcZXg4tNlz8wYuoPZGrIYJx5ccmWhYg.JPEG/1000031267.jpg.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA0MDFfMTE5/MDAxNzc1MDEwMzgwMTcy.It5ta26iL2kck5zSlg8cDiLISBQQh5e_MmCeDLMeSK0g.wCkFlUdz2SDgWj8uKL8l-_fYjZHfeUg4T-vLzDBvZCQg.JPEG/1000051042.jpg.jpg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "들어가자마자 꽃 향기도 너무 좋쿠 꽃들이 다 상태도 좋고 다 이쁜 거 같아요!"
+    },
+    {
+     "snippet": "처음 방문했는데 요구사항 도 친절하게 둘어주시고 요청 사진에 밎게 꽃도 너무 잘 포장해주셨어요~"
+    },
+    {
+     "snippet": "남자친구랑 500일이라 급하게 근처 꽃집왔는데 계단부터 냄새 좋고 추천도 잘해주세요!!",
+     "snippet_highlighted_words": [
+      "꽃집"
+     ]
+    }
+   ],
+   "talktalk_link": "http://talk.naver.com/w4iuvf?frm=pnmb",
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/6/bizes/421905",
+   "gps_coordinates": {
+    "latitude": 37.5467083,
+    "longitude": 127.0464659
+   }
+  },
+  {
+   "title": "떼르드에떼",
+   "place_id": "1275729842",
+   "link": "https://map.naver.com/p/entry/place/1275729842",
+   "type": "꽃집,꽃배달",
+   "reviews": 18,
+   "address": "서울 성동구 성수동1가",
+   "road_address": "성덕정5길 1 1층",
+   "lot_address": "성수동1가 83",
+   "distance": "6.9km",
+   "phone": "0507-1447-0435",
+   "open_state": "24시간 영업",
+   "wheelchair_accessible": true,
+   "thumbnail": "https://ldb-phinf.pstatic.net/20241216_219/1734339587753QiwfV_JPEG/IMG_9912.jpeg",
+   "image_count": 78,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20241216_219/1734339587753QiwfV_JPEG/IMG_9912.jpeg",
+    "https://ldb-phinf.pstatic.net/20241216_284/1734339982232q99D0_JPEG/IMG_3973.jpeg",
+    "https://ldb-phinf.pstatic.net/20241216_57/1734339958064jjuGs_JPEG/IMG_3214.jpeg",
+    "https://ldb-phinf.pstatic.net/20241216_19/1734339636108jecaB_JPEG/IMG_9542.jpeg",
+    "https://ldb-phinf.pstatic.net/20241216_128/1734339535342NYQbP_JPEG/IMG_2085.jpeg",
+    "https://ldb-phinf.pstatic.net/20241216_269/1734339695471eNFY0_JPEG/IMG_8796.jpeg",
+    "https://ldb-phinf.pstatic.net/20241216_161/1734339545887MFRm9_JPEG/IMG_3695.jpeg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTA0MDlfMjMy/MDAxNzQ0MTc1ODIwODg1.sfU0a7s2PhQfmReEqZ0bBEyDTRGQBSD1WD9KHD5LZoUg.Uomij6Q5BNEDVOdgZIaGbRAR1cEnpY-CYHm48q-BqJQg.JPEG/1744175457991.jpg.jpg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "꽃이 일반적으로 보던 그런꽃이 아니고 엄청 고급지고 색감좋은 꽃들 쓰시더라구요!"
+    }
+   ],
+   "talktalk_link": "http://talk.naver.com/w5zo5a?frm=pnmb",
+   "gps_coordinates": {
+    "latitude": 37.5388857,
+    "longitude": 127.0483912
+   }
+  },
+  {
+   "title": "라베이유드플라워",
+   "place_id": "1723909871",
+   "link": "https://map.naver.com/p/entry/place/1723909871",
+   "type": "꽃집,꽃배달",
+   "reviews": 34,
+   "address": "서울 성동구 성수동2가",
+   "road_address": "뚝섬로17길 29-2 1층",
+   "lot_address": "성수동2가 269-156",
+   "distance": "7.8km",
+   "phone": "0507-1483-1328",
+   "open_state": "영업 중",
+   "hours": "18:00에 영업 종료",
+   "thumbnail": "https://ldb-phinf.pstatic.net/20230413_156/1681317123647N3t0q_JPEG/%C7%C1%B7%CE%C6%F7%C1%EE%B2%C9%B4%D9%B9%DF_%BC%BA%BC%F6%B5%BF%B2%C9%C1%FD.jpg",
+   "image_count": 29,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20230413_156/1681317123647N3t0q_JPEG/%C7%C1%B7%CE%C6%F7%C1%EE%B2%C9%B4%D9%B9%DF_%BC%BA%BC%F6%B5%BF%B2%C9%C1%FD.jpg",
+    "https://ldb-phinf.pstatic.net/20230413_11/1681317135384Q4UKT_JPEG/%BC%BA%BC%F6%B5%BF%B2%C9%C1%FD_%C7%C1%B7%CE%C6%F7%C1%EE%B2%C9%B4%D9%B9%DF.jpg",
+    "https://ldb-phinf.pstatic.net/20230413_43/1681317159358BO1CX_JPEG/%BC%BA%BC%F6%B5%BF%B2%C9%C1%FD_%B2%C9%B4%D9%B9%DF_%B1%E2%B3%E4%C0%CF.jpg",
+    "https://ldb-phinf.pstatic.net/20230413_132/1681317962457Ndy83_JPEG/%BC%BA%BC%F6%B5%BF%B2%C9%C1%FD_%BF%FE%B5%F9%BA%CE%C4%C9.JPG",
+    "https://ldb-phinf.pstatic.net/20230413_69/1681317962086uaukJ_JPEG/%B6%F3%BA%A3%C0%CC%C0%AF%B5%E5%C7%C3%B6%F3%BF%F6_%C7%C3%B6%F3%BF%F6%B5%F0%B7%BA%C6%C3.JPG",
+    "https://ldb-phinf.pstatic.net/20230413_138/1681317962156NMFJy_JPEG/%B9%AB%C0%CC%BD%BA%C6%A9%B5%F0%BF%C0_%C7%C3%B6%F3%BF%F6%B5%F0%B7%BA%C6%C3.JPG",
+    "https://ldb-phinf.pstatic.net/20230413_277/1681317134999DmvEm_JPEG/%BF%AC%BF%B9%C0%CE%B2%C9%B4%D9%B9%DF%2B%BC%BA%BC%F6%B5%BF%B2%C9%C1%FD_%B6%F3%BA%A3%C0%CC%C0%AF%B5%E5%C7%C3%B6%F3%BF%F6.jpg"
+   ],
+   "talktalk_link": "http://talk.naver.com/wc93gy?frm=pnmb",
+   "gps_coordinates": {
+    "latitude": 37.5403086,
+    "longitude": 127.0604575
+   }
+  },
+  {
+   "title": "SINGULIER",
+   "place_id": "2005047469",
+   "link": "https://map.naver.com/p/entry/place/2005047469",
+   "type": "꽃집,꽃배달",
+   "address": "서울 성동구 성수동1가",
+   "road_address": "왕십리로 16 103동 5층 505호",
+   "lot_address": "성수동1가 718",
+   "distance": "6.6km",
+   "phone": "0502-1939-0806",
+   "open_state": "영업 중",
+   "hours": "18:00에 영업 종료",
+   "wheelchair_accessible": true,
+   "thumbnail": "https://ldb-phinf.pstatic.net/20260226_200/1772064277128o1alU_JPEG/IMG_8878.jpeg",
+   "image_count": 109,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20260226_200/1772064277128o1alU_JPEG/IMG_8878.jpeg",
+    "https://ldb-phinf.pstatic.net/20260226_71/1772064248974r2Cbs_JPEG/IMG_2212.jpeg",
+    "https://ldb-phinf.pstatic.net/20260226_64/1772064255281UjS3Y_JPEG/IMG_1845.jpeg",
+    "https://ldb-phinf.pstatic.net/20260226_285/1772064251235RnGkm_JPEG/IMG_2001.jpeg",
+    "https://ldb-phinf.pstatic.net/20260226_198/1772064254047chWT7_JPEG/IMG_1904.jpeg",
+    "https://ldb-phinf.pstatic.net/20260226_174/1772064293000SM9lu_JPEG/IMG_6636.jpeg",
+    "https://ldb-phinf.pstatic.net/20260226_146/1772064249209qvAsO_JPEG/IMG_2030.jpeg"
+   ],
+   "gps_coordinates": {
+    "latitude": 37.5388896,
+    "longitude": 127.0449449
+   }
+  },
+  {
+   "title": "에랑",
+   "place_id": "2073230099",
+   "link": "https://map.naver.com/p/entry/place/2073230099",
+   "type": "꽃집,꽃배달",
+   "reviews": 6,
+   "address": "서울 성동구 성수동2가",
+   "road_address": "성수일로12길 42 4층",
+   "lot_address": "성수동2가 289-226",
+   "distance": "7.1km",
+   "phone": "0507-1334-7034",
+   "open_state": "영업 중",
+   "hours": "20:00에 영업 종료",
+   "thumbnail": "https://ldb-phinf.pstatic.net/20260829_48/1788012833448Iryk0_JPEG/KakaoTalk_20260829_230901335_09.jpg",
+   "image_count": 32,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20260829_48/1788012833448Iryk0_JPEG/KakaoTalk_20260829_230901335_09.jpg",
+    "https://ldb-phinf.pstatic.net/20260714_229/1784036271310olv2n_JPEG/IMG_0473.jpg",
+    "https://ldb-phinf.pstatic.net/20260714_217/1784036271729pkeFW_JPEG/IMG_0479.jpg",
+    "https://ldb-phinf.pstatic.net/20260829_57/1788012938202JWiX1_JPEG/KakaoTalk_20260829_230901335_10.jpg",
+    "https://ldb-phinf.pstatic.net/20260714_169/17840362713867aYPm_JPEG/IMG_0476.jpg",
+    "https://ldb-phinf.pstatic.net/20260714_86/1784036271363Vp782_JPEG/IMG_0475.jpg",
+    "https://ldb-phinf.pstatic.net/20260714_140/1784036271742iDHBi_JPEG/IMG_0482.jpg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjExMDRfMyAg/MDAxNzkzNzg1NDIwMzQ1.GuEOwdoKDkPz53XcpGwaBmS3XcqpWhsVtEvy2FJlR0Ag.BhijzAA_EQ_KLyobZI9qN5geu0MXBKJy70RqiwOavmMg.JPEG/67E66242-1AF2-436C-99A5-57F8F6AA9449.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjExMjBfMTk5/MDAxNzk1MTUyMTMwNjg0.gAXHG6hCsOyrb5Ta47D8VcOkBQb6cwDRZOMdW67Wum8g.2TMtDucln2M_EXiCtaMjb-qE9W8DvRdLhkbM5rGSVZEg.JPEG/948EDB96-E6C7-493C-84C1-329E691F8F96.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjExMThfNyAg/MDAxNzk0OTgxOTI3ODM0.do8rgOtDPv_IYa_5CKjhtMfUM2CSLosfI3qQEJWtWs0g.RM6dKsBD1a-rpGQKPqkkiBOdCBnp70Fc8cZwDm78xpUg.JPEG/1000007759.jpg.jpg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "원하는 꽃과 색상 등을 자세히 상담해주셨고 샴페인만 따로 사들고 픽업날 방문했는데 제가 상상했던 것보다 훨씬 풍성하고 예뻐서 놀랐습니다."
+    },
+    {
+     "snippet": "만들어주신 꽃다발 너무 마음에들고 예쁘고 친절하게 요구사항 다 맞춰주셔서 감사합니다!"
+    },
+    {
+     "snippet": "더 비싸게 했던 다른 유명한 꽃집보다 훨씬 만족해요",
+     "snippet_highlighted_words": [
+      "꽃집"
+     ]
+    }
+   ],
+   "talktalk_link": "http://talk.naver.com/wxy7iwq?frm=pnmb",
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/6/bizes/1723711",
+   "gps_coordinates": {
+    "latitude": 37.5471442,
+    "longitude": 127.0552274
+   }
+  },
+  {
+   "title": "영광꽃플라워",
+   "place_id": "1042875730",
+   "link": "https://map.naver.com/p/entry/place/1042875730",
+   "type": "꽃집,꽃배달",
+   "reviews": 13,
+   "address": "서울 성동구 성수동2가",
+   "road_address": "뚝섬로 423 1층 4호",
+   "lot_address": "성수동2가 264-3",
+   "distance": "7.7km",
+   "phone": "02-463-5178",
+   "open_state": "영업 중",
+   "hours": "20:00에 영업 종료",
+   "thumbnail": "https://ldb-phinf.pstatic.net/20210807_282/1628330618397jQqYD_JPEG/WOzucJwJGZyEEvWm0ZUdnaaf.jpeg.jpg",
+   "image_count": 5,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20210807_282/1628330618397jQqYD_JPEG/WOzucJwJGZyEEvWm0ZUdnaaf.jpeg.jpg",
+    "https://ldb-phinf.pstatic.net/20250501_80/1746067594770j2JmE_JPEG/IMG_1341.jpeg",
+    "https://ldb-phinf.pstatic.net/20250501_147/1746067594285549wx_JPEG/IMG_1781.jpeg",
+    "https://ldb-phinf.pstatic.net/20210807_70/1628346870301qYLTW_JPEG/PoHs815uI560r2v2I3TB4Xc6.jpeg.jpg",
+    "https://ldb-phinf.pstatic.net/20210807_159/1628346870809zD4Qk_JPEG/gLnVw7kcaR13lgG7cJRv28ti.jpeg.jpg"
+   ],
+   "user_reviews": [
+    {
+     "snippet": "예쁜 봄꽃 화분이 많아서 맨날 꽃집 지나가다가 들리고 싶었는데 예쁜 화분 하나 잘 구매해 가네요",
+     "snippet_highlighted_words": [
+      "꽃집"
+     ]
+    }
+   ],
+   "gps_coordinates": {
+    "latitude": 37.5383039,
+    "longitude": 127.0576399
+   }
+  },
+  {
+   "title": "윤슬화",
+   "place_id": "1455423197",
+   "link": "https://map.naver.com/p/entry/place/1455423197",
+   "type": "꽃집,꽃배달",
+   "reviews": 84,
+   "address": "서울 성동구 성수동2가",
+   "road_address": "성덕정길 127 1층 107호",
+   "lot_address": "성수동2가 573-7",
+   "distance": "7.7km",
+   "phone": "0507-1487-2362",
+   "open_state": "영업 중",
+   "hours": "19:00에 영업 종료",
+   "naver_pay": true,
+   "thumbnail": "https://ldb-phinf.pstatic.net/20251110_123/1762775132802TEdEj_JPEG/2D8218A5-1805-453B-B975-0E4872E18B3C.jpeg",
+   "image_count": 79,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20251110_123/1762775132802TEdEj_JPEG/2D8218A5-1805-453B-B975-0E4872E18B3C.jpeg",
+    "https://naverbooking-phinf.pstatic.net/20250227_203/1740660318592fHVf0_JPEG/image.jpg",
+    "https://ldb-phinf.pstatic.net/20251110_214/1762775023970ezbNh_JPEG/67EC9311-6C71-445C-A6C4-1D3BB8B75D48.jpeg",
+    "https://ldb-phinf.pstatic.net/20251110_25/1762775024542MigGC_JPEG/99289B3D-E6B2-47EF-84DF-1CA6E6C787D9.jpeg",
+    "https://ldb-phinf.pstatic.net/20251110_58/1762775132175X1q6R_JPEG/4FCEA8E2-A467-48EF-8770-D79E7020D116.jpeg",
+    "https://ldb-phinf.pstatic.net/20241016_160/1729069628420SGuWW_JPEG/R0006382.jpeg",
+    "https://ldb-phinf.pstatic.net/20251110_189/1762775133054yQ4bc_JPEG/48933061-746E-4BC4-829D-861D4B13DFB9.jpeg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTAyMTlfMzgg/MDAxNzM5OTQ1NjE1ODk5.0vmbRM3pyuGhKhdI6q0zE59xS6WPzB6z-tDp3mMIc_8g.vIXhhoh_G_1fps7Rz08JwlE9plYmaD3c8n1vY0f4wYgg.JPEG/4E9BD342-33AC-41E4-B5F5-12A1E05D2752.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTAyMThfOTQg/MDAxNzM5ODgxOTI4MzYz.fVLwAzX088tRtuKtuseYTAY3diwNqOLIcLzjDTw91w8g.8Z1LkFfUsDVlB0QTV21DkY3_vIt0w_UUPA-Tg071_iMg.JPEG/489FD59D-D4BC-413C-BA0C-5D74ABD4CAE3.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTA4MjdfOTYg/MDAxNzU2Mjc2NjE2OTk2.EZxclz-_8QebZGuQJ6Ds5YwTTcU55P4QBYG8ch8Mi3Ag.vC-q5ld0lTonpVnNOd1bi-fzqz5qc4GpMgidbJ3ZASMg.JPEG/20250819_200449.jpg.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA2MjVfMTQ5/MDAxNzgyMzk3MDM4MjIw.mQr8GyfI1WbsV2dAF4tkddGLS-hs0Pf2kMgsvUC6Xj0g.Urx9yPjS3F4vpUBvteZkD2ffO62S2ZxdznpJIERF2ZYg.JPEG/306863F6-C606-4904-A20F-7CFDF479C1C1.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA2MTVfMTEy/MDAxNzgxNTE1OTk0MDQ4.5kS4gw8C5h2Rot2fYPyP6FjXqyMmFPPCWP-7UZws9usg.RjEXziFCiCgIhdCFK4XqoRdkdG5l0bTyB5NMF-_4-G4g.JPEG/5AF2EA0F-691B-48CE-8039-5BDCF3E60AFD.jpeg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "쌤이 중간중간 디카로 사진들도 많이 담겨주셔서 정말 꽃꽂이 뿐만아니라 예쁜 기억으로 남은 날이라서 특별했습니다!!"
+    },
+    {
+     "snippet": "작년에 친구 전시 축하 꽃다발로 처음 윤슬화를 만나게 됐는데 당시 꽃다발이 저도 마음에 들고 친구도 좋아해줘서 졸업 꽃다발을 위해 재방문 했습니다!"
+    },
+    {
+     "snippet": "포장에 사진엽서 한스푼도 제스탈~ 주변에서도 어느 꽃집이냐고 다들 물었다네요..ㅎㅎ",
+     "snippet_highlighted_words": [
+      "꽃집"
+     ]
+    }
+   ],
+   "talktalk_link": "http://talk.naver.com/w4f40k?frm=pnmb",
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/6/bizes/1330532",
+   "gps_coordinates": {
+    "latitude": 37.5367795,
+    "longitude": 127.0573667
+   }
+  },
+  {
+   "title": "예아네꽃",
+   "place_id": "31395915",
+   "link": "https://map.naver.com/p/entry/place/31395915",
+   "type": "꽃집,꽃배달",
+   "reviews": 62,
+   "address": "서울 성동구 성수동2가",
+   "road_address": "뚝섬로 404 1층 예아플라워",
+   "lot_address": "성수동2가 331-200",
+   "distance": "7.5km",
+   "phone": "0507-1317-1792",
+   "open_state": "영업 중",
+   "hours": "19:00에 영업 종료",
+   "thumbnail": "https://ldb-phinf.pstatic.net/20240131_26/1706667451614dOum4_JPEG/4D65592D-F6FE-432C-8740-563CEA823FC2.jpeg",
+   "image_count": 117,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20240131_26/1706667451614dOum4_JPEG/4D65592D-F6FE-432C-8740-563CEA823FC2.jpeg",
+    "https://ldb-phinf.pstatic.net/20230729_211/1690599060209QJ79c_JPEG/KakaoTalk_20230729_111950325.jpg",
+    "https://ldb-phinf.pstatic.net/20260825_58/1787640860772VEASc_JPEG/IMG_9112.jpg",
+    "https://ldb-phinf.pstatic.net/20260825_82/1787640860797E2utH_JPEG/IMG_8901.jpg",
+    "https://ldb-phinf.pstatic.net/20260825_244/17876410044660izgI_JPEG/IMG_9593.jpg",
+    "https://ldb-phinf.pstatic.net/20260825_216/1787641004484w6LlU_JPEG/IMG_9594.jpg",
+    "https://ldb-phinf.pstatic.net/20260727_62/1785118971336c6p69_JPEG/IMG_8440.jpg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNDEyMDFfMjU0/MDAxNzMyOTg5ODk2Mzc3.ruwmcRy1uKUypTsiQzRxY3ZLrqY9a5LDYdlsWsQ_uJMg.zvOnF4_Qtr0sPZQRGlROJI5GHVTZI4cOP9qDh45SpxYg.JPEG/2E515382-9271-4413-A5BF-0B57001C7E46.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTA5MDJfOTkg/MDAxNzU2ODEzNzY2MjEx.Cm3b-zzr5Wdtwnr1DImG1pKneybe5i0vnIZngy0xlj4g.nRAWbIZmMybgS7TfIIEK1IzVrVXuY0iNGAbc-XLVTp0g.JPEG/0F62C802-600D-4258-949C-A39FFD5C7CF2.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA5MjFfMTMg/MDAxNzg5OTY0NDUwMjQ4.zAhhIRLWhaiTvasB3oYIRBKZqfV80OcIkiJneOw2LN4g.A-aWAJoTfXfs1sKfSLSaY-HjJAxoYo3ELFJ93nxFXCwg.JPEG/E10AE52B-3D88-427D-9915-F10705E52B41.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTExMjlfMzIg/MDAxNzY0MzgyOTI3ODcw.04Hlce7f8hsOBCMF9-g7Ywxp9p80OUXKi36bHEinPxUg.FAGvKlHXWEceqmWnB0MBxmB8YPYLlUXVEGb8iXq_AsAg.JPEG/1BB28386-70D7-4363-8166-C7FACD124328.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA5MDlfMTEy/MDAxNzg4OTYxNjk3NDAx.JYo0tC6tGIon47gV9MyLhfgvv029gioX1bVFcF8fn6Eg.3C0I8Z2B6e5RhHoJiOSa3hc9V3ef9mGMKucLcLnR-4Eg.JPEG/20260909_195733%281%29.jpg.jpg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "레스토랑에 놓을 꽃을 주문했어요"
+    },
+    {
+     "snippet": "엄마 생신 꽃다발로 주문했는데 제가 화려한걸 좋아하신다고 하니 너무나도 유니크하고 감각적으로 만들어 주신 사장님~!"
+    },
+    {
+     "snippet": "#성수동꽃집",
+     "snippet_highlighted_words": [
+      "꽃집"
+     ]
+    }
+   ],
+   "gps_coordinates": {
+    "latitude": 37.538575,
+    "longitude": 127.0555304
+   }
+  },
+  {
+   "title": "블룸앤코",
+   "place_id": "1617234712",
+   "link": "https://map.naver.com/p/entry/place/1617234712",
+   "type": "꽃집,꽃배달",
+   "rating": 3.85,
+   "reviews": 17,
+   "address": "서울 성동구 성수동1가",
+   "road_address": "서울숲2길 18-11",
+   "lot_address": "성수동1가 685-450",
+   "distance": "5.9km",
+   "phone": "02-499-5833",
+   "open_state": "영업 중",
+   "hours": "19:00에 영업 종료",
+   "thumbnail": "https://ldb-phinf.pstatic.net/20200117_255/1579231506228oc7nz_JPEG/jWdJZ83akWnZ2p6DlOj9AQ3D.JPG.jpg",
+   "image_count": 88,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20200117_255/1579231506228oc7nz_JPEG/jWdJZ83akWnZ2p6DlOj9AQ3D.JPG.jpg",
+    "https://ldb-phinf.pstatic.net/20200117_85/1579231506329D1iOO_JPEG/g3DCuFAeNM3Amkmnd7PoYqsg.jpeg.jpg",
+    "https://ldb-phinf.pstatic.net/20200117_188/1579231536259PEsoH_JPEG/vEHW9jkwnxPLK3hflKc8HLjv.jpg",
+    "https://ldb-phinf.pstatic.net/20200117_201/1579231536244xd5Er_JPEG/RSeuCbchnbHVKoDyNyriybYn.jpg",
+    "https://ldb-phinf.pstatic.net/20200117_224/1579231536271AFrkW_JPEG/30YTbZ5NdCDVLUGU8CQPlQyr.jpg",
+    "https://ldb-phinf.pstatic.net/20200117_145/15792315363268anuS_JPEG/ou5EwYxQZtwAKKcYh3LF64EX.jpg",
+    "https://ldb-phinf.pstatic.net/20200117_231/1579231536342UE8tH_JPEG/74yKzB2UmnYaEBy6VDPrzQ2J.jpg"
+   ],
+   "gps_coordinates": {
+    "latitude": 37.5468494,
+    "longitude": 127.0405933
+   }
+  },
+  {
+   "title": "브루니아플라워 성수점",
+   "place_id": "1817559967",
+   "link": "https://map.naver.com/p/entry/place/1817559967",
+   "type": "꽃집,꽃배달",
+   "reviews": 29,
+   "address": "서울 성동구 성수동1가",
+   "road_address": "성수일로 91 1층",
+   "lot_address": "성수동1가 13-192",
+   "distance": "6.7km",
+   "phone": "02-1666-8651",
+   "open_state": "영업 중",
+   "hours": "20:00에 영업 종료",
+   "thumbnail": "https://ldb-phinf.pstatic.net/20230416_77/1681575931646Djdyg_JPEG/IMG_0461.jpeg",
+   "image_count": 46,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20230416_77/1681575931646Djdyg_JPEG/IMG_0461.jpeg",
+    "https://ldb-phinf.pstatic.net/20210122_144/1611309577144CQ0xz_JPEG/T9KNbWTapI0LPnNYfw27hc_3.jpeg.jpg",
+    "https://ldb-phinf.pstatic.net/20230416_296/16815759317591Opqw_JPEG/IMG_0109.jpeg",
+    "https://ldb-phinf.pstatic.net/20210127_93/1611754380865oxbox_JPEG/DVa2MljXph7VvjsnRWJQNcPK.jpeg.jpg",
+    "https://ldb-phinf.pstatic.net/20230416_142/1681575932888E7WzU_JPEG/IMG_0465.jpeg",
+    "https://ldb-phinf.pstatic.net/20230416_36/1681575931264hLJ3L_JPEG/IMG_0007.jpeg",
+    "https://ldb-phinf.pstatic.net/20230416_45/1681575933118HVqH6_JPEG/IMG_0500.jpeg"
+   ],
+   "user_reviews": [
+    {
+     "snippet": "꽃집",
+     "snippet_highlighted_words": [
+      "꽃집"
+     ]
+    }
+   ],
+   "gps_coordinates": {
+    "latitude": 37.5486537,
+    "longitude": 127.0511392
+   }
+  },
+  {
+   "title": "그랜드파머",
+   "place_id": "38481678",
+   "link": "https://map.naver.com/p/entry/place/38481678",
+   "type": "꽃집,꽃배달",
+   "rating": 4.75,
+   "reviews": 42,
+   "address": "서울 성동구 성수동2가",
+   "road_address": "광나루로6길 7-1 1301호",
+   "lot_address": "성수동2가 846",
+   "distance": "7.6km",
+   "phone": "0507-1359-2842",
+   "open_state": "오늘 휴무",
+   "hours": "매주 금요일 휴무",
+   "thumbnail": "https://ldb-phinf.pstatic.net/20160822_255/14718314287263Y970_JPEG/176765474965257_0.jpeg",
+   "image_count": 19,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20160822_255/14718314287263Y970_JPEG/176765474965257_0.jpeg",
+    "https://ldb-phinf.pstatic.net/20160822_246/147183142888236ryX_JPEG/176765474965257_1.jpeg",
+    "https://ldb-phinf.pstatic.net/20160822_203/1471831429169FQonE_JPEG/176765474965257_2.jpeg",
+    "https://ldb-phinf.pstatic.net/20160822_205/1471831429332mUAiA_JPEG/176765474965257_3.jpeg",
+    "https://ldb-phinf.pstatic.net/20160822_128/1471831429419v4ezM_JPEG/176765474965257_4.jpeg",
+    "https://ldb-phinf.pstatic.net/20160822_228/1471831429553HNu7W_JPEG/176765474965257_5.jpeg",
+    "https://ldb-phinf.pstatic.net/20160822_190/1471831429686rTIkM_JPEG/176765474965257_6.jpeg"
+   ],
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/6/bizes/289115",
+   "gps_coordinates": {
+    "latitude": 37.5477817,
+    "longitude": 127.0608689
+   }
+  },
+  {
+   "title": "플로리스트윤",
+   "place_id": "1757048401",
+   "link": "https://map.naver.com/p/entry/place/1757048401",
+   "type": "꽃집,꽃배달",
+   "reviews": 214,
+   "address": "서울 성동구 성수동1가",
+   "road_address": "왕십리로16가길 10-30 5층",
+   "lot_address": "성수동1가 656-1155",
+   "distance": "6.2km",
+   "phone": "0507-1430-1528",
+   "open_state": "영업 중",
+   "hours": "19:00에 영업 종료",
+   "thumbnail": "https://ldb-phinf.pstatic.net/20240927_71/1727415178393aKOkc_JPEG/KakaoTalk_20240927_143117543.jpg",
+   "image_count": 73,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20240927_71/1727415178393aKOkc_JPEG/KakaoTalk_20240927_143117543.jpg",
+    "https://ldb-phinf.pstatic.net/20260817_8/17869436493389PQ11_JPEG/IMG_7170.jpg",
+    "https://ldb-phinf.pstatic.net/20260817_43/17869436493196GI5T_JPEG/IMG_9635.jpg",
+    "https://ldb-phinf.pstatic.net/20260817_35/1786943649504f1beO_JPEG/IMG_5878.jpg",
+    "https://ldb-phinf.pstatic.net/20260817_154/17869436495615e12Y_JPEG/IMG_5736.jpg",
+    "https://ldb-phinf.pstatic.net/20260817_158/1786943649409LtmMj_JPEG/IMG_5460.jpg",
+    "https://ldb-phinf.pstatic.net/20260817_123/1786943649566gUC1x_JPEG/IMG_3543.jpg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTA0MDhfMTQz/MDAxNzQ0MTIwOTM0NDE5.dHb7CMZlMu9-z-XVIl9lgf059PMayeF3kX8VYItqNoUg.cQDIIy3JlFIuUa3gMiF_W0io26lmFatxBroLQJefTLcg.JPEG/IMG_0234.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTAzMDhfMTEg/MDAxNzQxNDM1NDUyNjcw.PXvOZwcZXBRzJB1Gv1_VF7-FiykUv17KDshfyQdSvLMg.ySNo6deoQN-PsyG5h6an0zpcnCO5wFDHa4imOs0L_3Ug.JPEG/IMG_5939.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTAxMDVfMTI3/MDAxNzM2MDc2OTk0ODY0.cJUUpTQCo7731kUg8IDtDYMvG5NhH6Lg1E3H3J7EFXog.bX5gkeySJJBwPVoLJJWFZuhxqXLd6y1pVajJ0rQy3Yog.JPEG/C5147960-28CE-45C0-BA87-E7EDEF9BC9F7.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTAxMDhfMzQg/MDAxNzM2MzQ2MDgyMDc3.fnzPc7QJ8g3Z-7Tk0Sr-jmUpU5beOcCbgmb6_40q3tYg.jgZYEssvTND2acXW7x2iEvT45FTy7DkYAZP_masE-jog.JPEG/IMG_3640.jpeg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "😍 봄느낌 물씬나는 컬러와 꽃 조합도 예쁘고 봄에 딱 어울리는 취향저격 꽃다발입니다~"
+    },
+    {
+     "snippet": "매번 꽃다발 부탁드릴 때마다 친절하시고 꽃 조합도 예쁘고 꽃도 싱싱해서 오래가요~~"
+    },
+    {
+     "snippet": "중요한 꽃선물이었는데 사장님 덕분에 꽃 너무 예쁘다며 칭찬 받고 감사했습니다"
+    }
+   ],
+   "gps_coordinates": {
+    "latitude": 37.5506197,
+    "longitude": 127.0453382
+   }
+  },
+  {
+   "title": "뚜블루",
+   "place_id": "1173423408",
+   "link": "https://map.naver.com/p/entry/place/1173423408",
+   "type": "꽃집,꽃배달",
+   "reviews": 58,
+   "address": "서울 성동구 성수동2가",
+   "road_address": "성수일로12길 34 1층",
+   "lot_address": "성수동2가 289-211",
+   "distance": "7.0km",
+   "phone": "0507-1421-4802",
+   "open_state": "오늘 휴무",
+   "hours": "매주 금요일 휴무",
+   "thumbnail": "https://ldb-phinf.pstatic.net/20190425_98/1556173056110PofuK_PNG/wgcoS_9ou20SBvjzCZQsTqsB.png",
+   "image_count": 1,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20190425_98/1556173056110PofuK_PNG/wgcoS_9ou20SBvjzCZQsTqsB.png"
+   ],
+   "gps_coordinates": {
+    "latitude": 37.5475702,
+    "longitude": 127.0544579
+   }
+  },
+  {
+   "title": "화단",
+   "place_id": "1064920570",
+   "link": "https://map.naver.com/p/entry/place/1064920570",
+   "type": "꽃집,꽃배달",
+   "reviews": 2,
+   "address": "서울 성동구 성수동2가",
+   "road_address": "뚝섬로9길 11-1 2층 노란문",
+   "lot_address": "성수동2가 328-27",
+   "distance": "7.5km",
+   "phone": "0507-1392-4966",
+   "open_state": "영업 중",
+   "hours": "20:00에 영업 종료",
+   "thumbnail": "https://ldb-phinf.pstatic.net/20260430_136/1777508378340aouee_JPEG/R0007614.jpeg",
+   "image_count": 65,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20260430_136/1777508378340aouee_JPEG/R0007614.jpeg",
+    "https://ldb-phinf.pstatic.net/20260430_19/1777508378305Fi9AI_JPEG/R0007482_VSCO.jpeg",
+    "https://ldb-phinf.pstatic.net/20260430_141/1777508378100GDEG7_JPEG/R0007457_VSCO.jpeg",
+    "https://ldb-phinf.pstatic.net/20260307_297/17728611390099bO7b_JPEG/R0007262_VSCO.jpeg",
+    "https://ldb-phinf.pstatic.net/20260307_121/1772861138813OVCew_JPEG/R0007168_VSCO.jpeg",
+    "https://ldb-phinf.pstatic.net/20260109_222/1767941669303pJErr_JPEG/R0007016_VSCO.jpeg",
+    "https://ldb-phinf.pstatic.net/20251215_202/17657724601293icVd_JPEG/FullSizeRender_VSCO.jpeg"
+   ],
+   "talktalk_link": "http://talk.naver.com/w08nkku?frm=pnmb",
+   "gps_coordinates": {
+    "latitude": 37.5393168,
+    "longitude": 127.0565266
+   }
+  },
+  {
+   "title": "미아가든",
+   "place_id": "1608674885",
+   "link": "https://map.naver.com/p/entry/place/1608674885",
+   "type": "꽃집,꽃배달",
+   "reviews": 7,
+   "address": "서울 성동구 성수동2가",
+   "road_address": "둘레9길 20-5 20-5",
+   "lot_address": "성수동2가 351",
+   "distance": "7.2km",
+   "open_state": "영업 중",
+   "hours": "19:00에 영업 종료",
+   "thumbnail": "https://ldb-phinf.pstatic.net/20240208_257/17074029667931OAAx_JPEG/IMG_6986.jpeg",
+   "image_count": 2,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20240208_257/17074029667931OAAx_JPEG/IMG_6986.jpeg",
+    "https://ldb-phinf.pstatic.net/20231228_206/1703759350463KwnkS_PNG/IMG_1365.png"
+   ],
+   "talktalk_link": "http://talk.naver.com/w5wx9a?frm=pnmb",
+   "gps_coordinates": {
+    "latitude": 37.5376236,
+    "longitude": 127.0515014
+   }
+  },
+  {
+   "title": "피르츠플라워",
+   "place_id": "36947220",
+   "link": "https://map.naver.com/p/entry/place/36947220",
+   "type": "꽃집,꽃배달",
+   "reviews": 133,
+   "address": "서울 성동구 성수동1가",
+   "road_address": "상원6나길 10",
+   "lot_address": "성수동1가 13-307",
+   "distance": "6.6km",
+   "phone": "0507-1302-4206",
+   "open_state": "영업 중",
+   "hours": "20:00에 영업 종료",
+   "thumbnail": "https://ldb-phinf.pstatic.net/20180726_14/1532595815783sLxGV_JPEG/rLu3s_V9eOEEcgCpOPEXgFpB.jpg",
+   "image_count": 53,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20180726_14/1532595815783sLxGV_JPEG/rLu3s_V9eOEEcgCpOPEXgFpB.jpg",
+    "https://ldb-phinf.pstatic.net/20180726_78/1532594968457OWpnQ_JPEG/sc_N1h9dqBWxiq6hAYLEx87o.jpg",
+    "https://ldb-phinf.pstatic.net/20180726_27/1532594968465YwNJn_JPEG/SCsTwzBSGp-I77tcIoJE8x3y.jpg",
+    "https://ldb-phinf.pstatic.net/20180726_113/1532594968485sB7xb_JPEG/kmqZe_-4XR0GR6J8RFgIm2cr.jpg",
+    "https://ldb-phinf.pstatic.net/20180726_203/1532594968516NdhdI_JPEG/cabjRbZsudPQJmocNZ4w8sPR.jpg",
+    "https://ldb-phinf.pstatic.net/20180726_151/1532594968514bh3Sz_JPEG/pjXMsJfadZ8wsi9yliyLzgoI.jpg",
+    "https://ldb-phinf.pstatic.net/20180726_115/1532594968753Tg4S6_JPEG/7FSmwWqVslh_N1oe4V5U1AbN.jpg"
+   ],
+   "talktalk_link": "http://talk.naver.com/wc6xo0?frm=pnmb",
+   "gps_coordinates": {
+    "latitude": 37.5484227,
+    "longitude": 127.0494333
+   }
+  },
+  {
+   "title": "꽃봄",
+   "place_id": "21853905",
+   "link": "https://map.naver.com/p/entry/place/21853905",
+   "type": "꽃집,꽃배달",
+   "reviews": 4,
+   "address": "서울 성동구 성수동2가",
+   "road_address": "성수이로 147 703호",
+   "lot_address": "성수동2가 289-319",
+   "distance": "7.3km",
+   "phone": "02-6380-1004",
+   "thumbnail": "https://ldb-phinf.pstatic.net/20251104_300/1762235011747YfwIn_JPEG/KakaoTalk_20250715_112307172.jpg",
+   "image_count": 1,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20251104_300/1762235011747YfwIn_JPEG/KakaoTalk_20250715_112307172.jpg"
+   ],
+   "gps_coordinates": {
+    "latitude": 37.5480765,
+    "longitude": 127.0575805
+   }
+  },
+  {
+   "title": "산플라워",
+   "place_id": "11561489",
+   "link": "https://map.naver.com/p/entry/place/11561489",
+   "type": "꽃집,꽃배달",
+   "reviews": 4,
+   "address": "서울 성동구 성수동2가",
+   "road_address": "뚝섬로13길 6",
+   "lot_address": "성수동2가 265-4",
+   "distance": "7.7km",
+   "phone": "080-080-9745",
+   "open_state": "영업 중",
+   "hours": "18:30에 영업 종료",
+   "thumbnail": "https://ldb-phinf.pstatic.net/20150831_127/1440996323693PFuYs_GIF/11561489_0.gif",
+   "image_count": 3,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20150831_127/1440996323693PFuYs_GIF/11561489_0.gif",
+    "https://ldb-phinf.pstatic.net/20150831_15/1440996323897gK6ll_GIF/11561489_1.gif",
+    "https://ldb-phinf.pstatic.net/20150831_16/1440996324091XNSUo_JPEG/11561489_2.jpg"
+   ],
+   "gps_coordinates": {
+    "latitude": 37.5385659,
+    "longitude": 127.0584355
+   }
+  },
+  {
+   "title": "클레멘타인",
+   "place_id": "1900288880",
+   "link": "https://map.naver.com/p/entry/place/1900288880",
+   "type": "플라워카페",
+   "reviews": 1017,
+   "description": "사장님의 친절함과 플라워 라떼의 매력",
+   "address": "서울 성동구 성수동1가",
+   "road_address": "서울숲2길 5-1 1층",
+   "lot_address": "성수동1가 685-490",
+   "distance": "5.8km",
+   "phone": "0507-1367-3511",
+   "open_state": "영업 중",
+   "hours": "19:00에 영업 종료",
+   "thumbnail": "https://ldb-phinf.pstatic.net/20220609_42/1654761447957etz6Q_JPEG/864994EF-0E87-4020-A4B2-CAD16C8862AD.JPG",
+   "image_count": 9,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20220609_42/1654761447957etz6Q_JPEG/864994EF-0E87-4020-A4B2-CAD16C8862AD.JPG",
+    "https://ldb-phinf.pstatic.net/20220610_111/1654849400175F3DJs_JPEG/6DA86A8E-54EC-47FA-BB51-2DAB0AF59DA3.JPG",
+    "https://ldb-phinf.pstatic.net/20220928_37/1664339620503OGdmn_JPEG/IMG_6292.jpg",
+    "https://ldb-phinf.pstatic.net/20220610_241/16548494116684p19J_JPEG/IMG_2874.jpg",
+    "https://ldb-phinf.pstatic.net/20220610_154/16548494032000slvo_JPEG/asdfasdfsafsadf.JPG",
+    "https://ldb-phinf.pstatic.net/20220609_85/1654761452081EcU8U_JPEG/95A86402-BE30-4495-9470-EF1F3389F086.JPG",
+    "https://ldb-phinf.pstatic.net/20220609_143/1654762008118lIykw_JPEG/BEAE4393-C337-42FA-A389-75E62864D672.JPG"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA3MzFfMjc2/MDAxNzg1NDYxOTE4Mjc0._oAIJ97iHDPooTYN6WkEdWCrhzIi6MCO5sfgVcSKnBUg.f8LslC_E1xhQ5lFOGhZhs5cqUs6fPbYYqwyK7JZFH2wg.JPEG/4E6C3D62-CD78-4C2D-8E5D-80D5DABD1CE4.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjAyMDhfMTkx/MDAxNzcwNTMyNTE0MDM0.5xNB-XBtgx2dN73PKn1fT092k3r6Dts1qK-KwY66y4Yg.dy9EhpdikurJ5v56Fv1Q87qZewHddWS3Boq84Yu3ZM8g.JPEG/20260208_122145.jpg.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA0MjhfMTMz/MDAxNzc3MzgwNDQwMzc5.F4SINs_SbRcxJyxuNIySv65J-1CZJsPvPllxZGTugLUg.rcfBD_4YyjEPDnKSg_ituIpMrKoJ_CLLfOmkvPy2b8gg.JPEG/05011EC5-862F-48D6-8021-9829FF3AFFEB.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA0MTdfMjYz/MDAxNzc2NDI1ODkzNTUx.jYUo4qtLhEO_45X5Rw95TxmcCU-tgoqWVevgklCVATgg.vExxfDDMFspxrKNc1KFTT-imiXoiclkS4T8WNk2LJ48g.JPEG/8252843A-90FB-4002-9E56-CB4560062F3C.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTA0MzBfMjk3/MDAxNzQ1OTk3ODM4ODgx.IDRw0yVYwtPCxSkPSsOJ4kq0RMa_hL2FMTjteZ8HMxsg.AuKZ1rXT3bJq4CzcJ9Eyb2hinx--FFMyAX4URT_Hevog.JPEG/379EA776-06D1-41C4-A297-C1F153727A50.jpeg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "서울숲역에서 조금 걸어야 하지만..예쁜 꽃과 감성적인 공간을 즐기기에는 충분히 방문할 가치가 있는 카페였다구 생각합니댜ㅎㅎ"
+    },
+    {
+     "snippet": "꽃이 있어서 예뻐요"
+    },
+    {
+     "snippet": "☕🌸 꽃과 화분이 곳곳에 있어서 공간 자체가 정말 아름답고 봄의 기운이 가득한 분위기였습니다~~"
+    }
+   ],
+   "gps_coordinates": {
+    "latitude": 37.5475731,
+    "longitude": 127.0397439
+   }
+  },
+  {
+   "title": "오리지널플랜츠",
+   "place_id": "1064884478",
+   "link": "https://map.naver.com/p/entry/place/1064884478",
+   "type": "원예,화훼농원",
+   "rating": 4.96,
+   "reviews": 467,
+   "address": "서울 성동구 성수동1가",
+   "road_address": "성덕정길 43 1층 오리지널플랜츠",
+   "lot_address": "성수동1가 65",
+   "distance": "6.9km",
+   "phone": "0507-1494-8791",
+   "open_state": "영업 중",
+   "hours": "19:00에 영업 종료",
+   "naver_pay": true,
+   "thumbnail": "https://ldb-phinf.pstatic.net/20250510_195/1746878123672N3mFT_JPEG/IMG_4721.jpeg",
+   "image_count": 82,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20250510_195/1746878123672N3mFT_JPEG/IMG_4721.jpeg",
+    "https://ldb-phinf.pstatic.net/20250510_233/1746878125465IPQBr_JPEG/IMG_4722.jpeg",
+    "https://ldb-phinf.pstatic.net/20250510_234/1746878124189ml51a_JPEG/IMG_4723.jpeg",
+    "https://ldb-phinf.pstatic.net/20250510_36/1746878123722qDpYz_JPEG/IMG_4724.jpeg",
+    "https://ldb-phinf.pstatic.net/20250510_244/1746878124492I41Qv_JPEG/IMG_4720.jpeg",
+    "https://ldb-phinf.pstatic.net/20250510_195/1746878124098SGqgX_JPEG/IMG_4718.jpeg",
+    "https://ldb-phinf.pstatic.net/20250510_12/1746878124027JxRao_JPEG/IMG_4719.jpeg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTA4MTBfMjEg/MDAxNzU0ODAzNjY1MjI5.cTKyb-1KybEJXsvQlUVKEiAcUeZRRwTC6P6JKOIc3EQg.AI2gNrKbNLWls8A9qOnDHW9o2D6Mw10C2NdFKEanriog.JPEG/D57E5C66-5E9B-4055-9273-E8A33446C91F.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjAyMDNfMTAx/MDAxNzcwMTE2MzU1Mzgy.TjruM5S3_AnNn7BGWDMyoX4c2ObUw7-s_xpCvHwrReEg.TupLcou9SeKgWJ5Z34ShAjdn9oUx-tM1sjzqMYg8fc0g.JPEG/A97B6A6D-5B48-4A9A-AA7F-F5A7594C70F4.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA3MDRfMjQ2/MDAxNzgzMTEzNzQxMDcz.zO92TjVjlMyolrCuXeRYeyC7F_ffggEllQGw2UcnY70g.vxuCKHZRts9y-Z9bj6eIp2Ph9ZnABjfW-MCyV6VeFm8g.JPEG/18BE5E35-4423-444C-9790-C97FA73A8D78.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjAxMzBfMjAg/MDAxNzY5NzY4Mzk5NDY0.riqtrx_3ypffxYEm4til7cgwXYb4E9pnjU_fDX-_I54g.c9ZAq6iS7VqD3Rk5B22oKgEtlyS3R3wqP0cRNrEcG6Qg.JPEG/11A9DD45-FEFD-423B-88CC-2543F2FE9D28.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTExMjdfMTc2/MDAxNzY0MjM5OTU3OTk0.neug8AcaU558P2z64FrdPFy9FLBvgZUqnU2KIay8aWwg.UHPMj9dtoTDpxBFWVEYtOFIIsIWib8ovsfWxktGf1i0g.JPEG/E192D7B8-E57B-46CC-A286-136BDA303EFB.jpeg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "이쁜 식물들도 많고 사장님은 이쁜데 친절하고 식물들 이름도 넘. 잘아시고,키우는 법도 잘 알려주시고, 성격 너무 좋은 꽃동 왕자도 ^^"
+    },
+    {
+     "snippet": "사장님이 너무 친절하시고 꽃들도 너무 귀여워요~~"
+    },
+    {
+     "snippet": "그때찍었던 사진이 2번째 사진이에요) 그동안 이 나무를 어디서 구할수 있는지도 모르겠고, 식물을 키워본적도 없어서 언젠가는 꼭 키워봐야지"
+    }
+   ],
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/6/bizes/1344635",
+   "gps_coordinates": {
+    "latitude": 37.5387031,
+    "longitude": 127.0485562
+   }
+  },
+  {
+   "title": "페이퍼가든",
+   "place_id": "2062686030",
+   "link": "https://map.naver.com/p/entry/place/2062686030",
+   "type": "인테리어소품",
+   "reviews": 1105,
+   "address": "서울 성동구 성수동2가",
+   "road_address": "연무장길 37-17 3층",
+   "lot_address": "성수동2가 316-55",
+   "distance": "7.1km",
+   "phone": "0507-1310-1370",
+   "open_state": "영업 중",
+   "hours": "20:00에 영업 종료",
+   "thumbnail": "https://ldb-phinf.pstatic.net/20251111_40/17628226762707VLEH_JPEG/1762822303712.jpg",
+   "image_count": 7,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20251111_40/17628226762707VLEH_JPEG/1762822303712.jpg",
+    "https://ldb-phinf.pstatic.net/20251111_71/1762822970682Sjy5S_JPEG/1000036018.jpg",
+    "https://ldb-phinf.pstatic.net/20251111_73/1762822970646R1XrS_JPEG/1000035493.jpg",
+    "https://ldb-phinf.pstatic.net/20251111_279/1762822764747xiLAj_JPEG/1762822305159.jpg",
+    "https://ldb-phinf.pstatic.net/20251111_118/1762822706023DdM3p_JPEG/1762822304875.jpg",
+    "https://ldb-phinf.pstatic.net/20251111_165/1762822730239c2Oxq_JPEG/1762822304713.jpg",
+    "https://ldb-phinf.pstatic.net/20251111_126/1762822720798zbwjT_JPEG/1762822304797.jpg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA2MDNfMTM3/MDAxNzgwNDgxNTI4MTA4._Kwkypnc18E94vlJNwaEpKzvICLP3mFyEiQxYSgL9gIg.qmOFFT28A5WYsZbGTg9S0I-MOln0-E6ESvo7wFLSxPog.JPEG/9231E995-A29D-45A6-B430-13DA28C031E3.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA4MDhfMTMx/MDAxNzg2MTYxMzI2Mzg3.ASJxc_2-qOxQUNdwvxvZtsZRQvsL8bqKNph9Q1sxi3gg.ZZFj_ttB1WTXpPe629UCPNtUkmIMnkO7yYBaFqKRBCYg.JPEG/C093BDB6-64FD-4047-BD5B-4B93FFC2A9F8.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA4MDJfMzQg/MDAxNzg1NjQ4NTYxNjUw.CypOnmNhNOr37j6DhuJnUK7QgwrnxQjuSgdSDhwXhN0g.tZwnIU97UZZkwGGwK0y6RMrCHcUdw8wDvTzk5Rqffqgg.JPEG/20260802_142653.jpg.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA2MjdfMjA4/MDAxNzgyNTQxNzc0ODg4.bEMEKrO39heUAARN1VtlOfyrtLU1MRr9B1HQ4FCVejAg.yjPq_pw5jDVVCg7hUy0Cb8_33ww606idVwMKwnb4Ctkg.JPEG/1000050406.jpg.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjAyMTJfMjQ5/MDAxNzcwODgxNDQ3NDU4.jPjmq2bPzfEKJqf6Uen7qJEaMqCW9Tpuxi8-uax8_5gg.Xl7eW1T2ZdYtw6V6bw9fI2BY5WVqzxHKJTuwz2hlIA0g.JPEG/C2ACBF80-8789-4227-A4AE-FA17DA8F8932.jpeg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "자석 미니 화병에 미니 꽃 너무 예뻐서 구매했어요~"
+    },
+    {
+     "snippet": "너무 이쁘 화분과 꽃이 많아요!!!"
+    },
+    {
+     "snippet": "뜨개질 꽃이나 화분들도 많고, 다양한 소품도 있어서 좋았어요!"
+    }
+   ],
+   "gps_coordinates": {
+    "latitude": 37.5434189,
+    "longitude": 127.0536399
+   }
+  },
+  {
+   "title": "식집사아지트",
+   "place_id": "2092721069",
+   "link": "https://map.naver.com/p/entry/place/2092721069",
+   "type": "원예,화훼농원",
+   "address": "서울 성동구 성수동1가",
+   "road_address": "성덕정길 43 1층",
+   "lot_address": "성수동1가 65",
+   "distance": "6.9km",
+   "phone": "0507-1315-2792",
+   "open_state": "영업 중",
+   "hours": "18:00에 영업 종료",
+   "wheelchair_accessible": true,
+   "thumbnail": "https://ldb-phinf.pstatic.net/20260414_108/1776145491161ql9M0_JPEG/IMG_2026.jpeg",
+   "image_count": 1,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20260414_108/1776145491161ql9M0_JPEG/IMG_2026.jpeg"
+   ],
+   "gps_coordinates": {
+    "latitude": 37.5386619,
+    "longitude": 127.0485775
+   }
+  },
+  {
+   "title": "비밀의정원",
+   "place_id": "36668022",
+   "link": "https://map.naver.com/p/entry/place/36668022",
+   "type": "플라워카페",
+   "reviews": 20,
+   "address": "서울 성동구 성수동1가",
+   "road_address": "왕십리로14길 22-2",
+   "lot_address": "성수동1가 656-821",
+   "distance": "6.3km",
+   "phone": "02-464-8086",
+   "open_state": "영업 중",
+   "hours": "23:00에 영업 종료",
+   "naver_pay": true,
+   "thumbnail": "https://ldb-phinf.pstatic.net/20150901_177/1441091808335sYsIu_JPEG/166469623779966_0.jpeg",
+   "image_count": 23,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20150901_177/1441091808335sYsIu_JPEG/166469623779966_0.jpeg",
+    "https://ldb-phinf.pstatic.net/20150901_77/1441091808516b3ME2_JPEG/166469623779966_1.jpeg",
+    "https://ldb-phinf.pstatic.net/20150901_194/1441091808733hPRWt_JPEG/166469623779966_2.jpeg",
+    "https://ldb-phinf.pstatic.net/20150901_60/1441091808939zOIJw_JPEG/166469623779966_3.jpeg",
+    "https://ldb-phinf.pstatic.net/20150901_119/1441091810273mj7SS_JPEG/166469623779966_4.jpeg",
+    "https://ldb-phinf.pstatic.net/20150901_140/1441091810489xqXY5_JPEG/166469623779966_5.jpeg",
+    "https://ldb-phinf.pstatic.net/20150901_239/1441091810674CtbGO_JPEG/166469623779966_6.jpeg"
+   ],
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/6/bizes/269227",
+   "gps_coordinates": {
+    "latitude": 37.548453,
+    "longitude": 127.0460089
+   }
+  },
+  {
+   "title": "목로정원",
+   "place_id": "1155970418",
+   "link": "https://map.naver.com/p/entry/place/1155970418",
+   "type": "카페,디저트",
+   "reviews": 1091,
+   "description": "초록빛 휴식공간에서 즐기는 아메리카노",
+   "address": "서울 성동구 성수동1가",
+   "road_address": "서울숲2길 47 3~4층",
+   "lot_address": "성수동1가 668-39",
+   "distance": "6.2km",
+   "phone": "0507-1362-3186",
+   "open_state": "영업 중",
+   "hours": "18:30에 라스트오더",
+   "naver_pay": true,
+   "thumbnail": "https://naverbooking-phinf.pstatic.net/20240717_33/1721200181220cKBSo_JPEG/image.jpg",
+   "image_count": 33,
+   "images": [
+    "https://naverbooking-phinf.pstatic.net/20240717_33/1721200181220cKBSo_JPEG/image.jpg",
+    "https://ldb-phinf.pstatic.net/20221127_216/1669538255307u0GEj_JPEG/F37DCFDB-70D7-45F5-9B64-688FD311711F.JPG",
+    "https://naverbooking-phinf.pstatic.net/20240717_118/172120004658802cI5_JPEG/image.jpg",
+    "https://ldb-phinf.pstatic.net/20240817_53/1723864899595L26AD_JPEG/%C8%A6_%BB%E7%C1%F8%28%C0%FA%C8%AD%C1%FA%29.jpg",
+    "https://ldb-phinf.pstatic.net/20250620_145/1750402681930gFO5p_JPEG/KakaoTalk_Photo_2025-05-28-13-33-40.jpeg",
+    "https://ldb-phinf.pstatic.net/20240817_257/17238648992767i7E5_JPEG/%C3%A2%B0%A1_%B9%D9_%C0%C7%C0%DA.jpg",
+    "https://ldb-phinf.pstatic.net/20240817_290/1723864899516FjH0n_JPEG/%B8%F1%B7%CE%C1%A4%BF%F8_%BF%C1%BB%F3%C1%A4%BF%F8%28%C0%FA%C8%AD%C1%FA%29.jpg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjExMTJfMTgy/MDAxNzk0NDM0NjAxODY3.YPgJfNtj6ac4PvyBRDFj2K5OMSb1vgCC9qKyFnEmaJQg.gdpTsc63i69nQlJt0HMKHeDYB_31WFWq-GezAOAUqQwg.JPEG/24934.jpg.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjAxMjVfMjUw/MDAxNzY5MzIxOTg3MzQ0.bh_qM9evswTh44510JoR95-UPT93icgUpFSnY7wP5dgg.XnHyK4XRz_vYb2FAQjy6V2N7JDfa1WWERo5EjpAyFasg.JPEG/0CDA4D97-8EBA-4FB0-B50F-A2C2E1DD34E6.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA2MjZfODgg/MDAxNzgyNDYxMjM4OTYy.CqQmsmKqQZ35KYJath4RJbILFF2JkFedlaSJa_cE2a8g.A-JyBLjDmg7m0CBzGCRCxIJEBNU5kW7bTXHtW-QweBAg.JPEG/F56FF235-414D-4705-8315-F380AF754528.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA3MDVfMTc4/MDAxNzgzMjI0NjIwOTc2.RN9AliWzgYrcVRKTJxsBjweEjNWAk654LNjkWKiYwdYg.9YbgUyrOKiiJM32tnRCUJ9feYi9kLaXDYR12covyeFIg.JPEG/1000043937.jpg.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjAxMjZfMTQy/MDAxNzY5NDE0MjkxODUy.BBVLIAG0oDfnXcEYUBMdyLPzxFL7MRWVwzeJA1K5VM0g.3ihxAVcboBx4Ky1BNx2Zf2GNR1FE98UFhxGHZuKGhFYg.JPEG/0409B08D-1E65-4925-8F3F-5BE2242F9031.jpeg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "넓은 옥상 전체가 차를 마실수 있는 테이블로 되어있고 카페에서도 커피와 식물과 꽃을 함께 판매하는곳이라서 처음 느껴보는 곳이라서 꽃과 식물도 구경하고 커피를 마시면서 창밖의 풍경을 구경도 하고 편하게 쉬다가 나왔습니다"
+    },
+    {
+     "snippet": "매장 분위기가 너무좋고 매장에 햇빛도 들어서 분위기도 좋고 안에 꽃도 있어서 정원같아요"
+    },
+    {
+     "snippet": "리뷰쓰면 꽃도 주세영"
+    }
+   ],
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/6/bizes/349735",
+   "gps_coordinates": {
+    "latitude": 37.5463345,
+    "longitude": 127.0440042
+   }
+  },
+  {
+   "title": "코스모스상점 성수",
+   "place_id": "36905757",
+   "link": "https://map.naver.com/p/entry/place/36905757",
+   "type": "카페,디저트",
+   "reviews": 776,
+   "description": "고양이들과 함께하는 여유로운 커피타임",
+   "address": "서울 성동구 성수동2가",
+   "road_address": "성수이로7길 27 서울숲코오롱디지털타워2차 1층 106-2호",
+   "lot_address": "성수동2가 333-140",
+   "distance": "7.2km",
+   "phone": "0507-1402-7878",
+   "open_state": "영업 중",
+   "hours": "19:50에 라스트오더",
+   "naver_pay": true,
+   "thumbnail": "https://ldb-phinf.pstatic.net/20240219_248/1708339328809KxTkY_JPEG/%BC%BA%BC%F6%B5%BF%C4%AB%C6%E438.jpg",
+   "image_count": 9,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20240219_248/1708339328809KxTkY_JPEG/%BC%BA%BC%F6%B5%BF%C4%AB%C6%E438.jpg",
+    "https://ldb-phinf.pstatic.net/20241205_214/1733405411803Y8Eqw_JPEG/KakaoTalk_20241205_153847417.jpg",
+    "https://ldb-phinf.pstatic.net/20240219_82/17083390122729uL8M_JPEG/%BC%BA%BC%F6%BA%F1%B0%C7%C4%AB%C6%E42.jpg",
+    "https://ldb-phinf.pstatic.net/20240219_215/1708338903622IJVtF_JPEG/%BC%BA%BC%F6%B0%ED%BE%E7%C0%CC%C4%AB%C6%E47.jpg",
+    "https://ldb-phinf.pstatic.net/20241205_119/1733405522320Lp1lH_JPEG/KakaoTalk_20241205_153634193.jpg",
+    "https://ldb-phinf.pstatic.net/20240219_3/1708339317794KcORq_JPEG/%B5%F0%C0%FA%C6%AE_%BA%A7%C1%F6%BF%F2%BA%EA%B6%F3%BF%EC%B4%CF.JPG",
+    "https://ldb-phinf.pstatic.net/20240219_291/1708338990687bW7rj_JPEG/%BC%BA%BC%F6%B0%ED%BE%E7%C0%CC%C4%AB%C6%E48.jpg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA0MDlfMjI4/MDAxNzc1NzIyNjAzNzY1.v9kkpfXYh6C0kxm4gxXMTBs89xhOmfd_Sh1mOoffTo0g.4ZK1CqYsFk3U8mHD2Z5qq58E4pvClGWNEkP_pA3uJHIg.JPEG/362F5063-5ECE-4ABA-BA99-7A29A78172DB.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA4MDdfNTUg/MDAxNzg2MDkzMDY5NjE1.Ik0bt_wIygzXBA8FMtDG--VYgx_VqbMyaLKa-SR-kfEg.DLqJL6aRKIPOOZX7UVhP028dZ1WJa2K0gOp4-TruIR8g.JPEG/84583722-8767-4417-A620-26B8375A0A2B.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTAzMTlfMjY0/MDAxNzQyMzg0NzcwODI3.96s3lPIUM3dIjij2I-VNmAsoDu51DAQDEU5mKtwmS_Mg.H7MTBZu96UXWMKQXSDf8Mg_3FaeI9oi_1JGjEO0wmkgg.JPEG/1000078156.jpg.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTAxMTdfNjMg/MDAxNzM3MDk4MjI1NDI3.cbCWG0tiJ4NI1O3UsC_Ny84m6dEeOE4ebozbSr2MxaAg.yucHbVv0sFcWI6H3xczwbhhdv86WDn2mtU-WrQ1yJWkg.JPEG/8253835E-B85F-46EB-A149-531DFBD3688B.jpeg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "고양이 구경하며 커피한잔 ! 선물용 꽃 & 와인을 구매할수있어요 ~~"
+    },
+    {
+     "snippet": "🤍 성수 최고의 꽃집!!",
+     "snippet_highlighted_words": [
+      "꽃집"
+     ]
+    },
+    {
+     "snippet": "성수동 최고 꽃집도 있어요",
+     "snippet_highlighted_words": [
+      "꽃집"
+     ]
+    }
+   ],
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/6/bizes/761028",
+   "gps_coordinates": {
+    "latitude": 37.5414112,
+    "longitude": 127.0535101
+   }
+  },
+  {
+   "title": "스노우폭스플라워 건대입구점",
+   "place_id": "1368106934",
+   "link": "https://map.naver.com/p/entry/place/1368106934",
+   "reviews": 554,
+   "coupon": "알림받기 하면 네이버 예약시 절화 영양제 증정 쿠폰",
+   "address": "서울 광진구 화양동",
+   "road_address": "아차산로 243 건대입구역",
+   "lot_address": "화양동 7-3",
+   "distance": "8.7km",
+   "open_state": "영업 중",
+   "hours": "23:00에 영업 종료",
+   "delivery": true,
+   "thumbnail": "https://ldb-phinf.pstatic.net/20240909_259/1725860002324oq0SX_JPEG/1_%B3%AA%C0%A7%B2%C9_4.jpg",
+   "image_count": 119,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20240909_259/1725860002324oq0SX_JPEG/1_%B3%AA%C0%A7%B2%C9_4.jpg",
+    "https://ldb-phinf.pstatic.net/20240909_285/1725860002326OxblH_JPEG/1_%B3%AA%C0%A7%B2%C9_5.jpg",
+    "https://ldb-phinf.pstatic.net/20240909_290/1725860002285CEJWC_JPEG/1_%B3%AA%C0%A7%B2%C9_6.jpg",
+    "https://ldb-phinf.pstatic.net/20240909_75/1725859967384MbL8w_JPEG/%B9%DF%B7%B9%B8%AE%B3%AA_%BA%CE%C4%C9_%BA%CE%C5%E4%B4%CF%BE%EE_%BC%BC%C6%AE.jpg",
+    "https://ldb-phinf.pstatic.net/20240909_18/1725859967412f0XuL_JPEG/%BA%ED%B7%E7%BA%A7_%BA%CE%C4%C9_%BA%CE%C5%E4%B4%CF%BE%EE_%BC%BC%C6%AE.jpg",
+    "https://ldb-phinf.pstatic.net/20240909_156/1725859991897Xxl1G_JPEG/6.%B3%AA%B8%A6%C0%A7%C7%D1%B2%C9_%B7%B9%B5%E5%C0%E5%B9%CC_3.jpg",
+    "https://ldb-phinf.pstatic.net/20240909_267/17258599918441Tpo6_JPEG/6.%B3%AA%B8%A6%C0%A7%C7%D1%B2%C9_%C7%D8%B9%D9%B6%F3%B1%E2_1.jpg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjExMDZfMjAw/MDAxNzkzOTU5NTQyNzE0.ceMJ3uR3iTDAddpB1l0nMMxdsnk_e-7jqtc-38fb2swg.OEv00hAjhibpBHOO736bgIzdfD3QZgdqsfiYBLtSI7Mg.JPEG/176C2BFE-F59F-4384-B498-A41E3D76D54F.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjExMDZfMjAg/MDAxNzkzOTUwMDMzMDM1.cFoxy5OJKg9NY-ZB9mx3lcrRD3RCv1s8Byp__ZiqxoIg.P2WN1_RkWJLdYQE9JkmGeg-iaaRDpd3052mEiKEtdpcg.JPEG/0C7E2944-96D9-45A2-AD45-7B154C615416.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjExMDVfMjQ4/MDAxNzkzODcyMjUwNTQ4.Kx4j9RvsCjpI0jd3dnScmHWT1-SvK4YDdlhHJa-eJrcg.JQUPldkQA2l3XS3lqENjou7ClamlqPXHg4tpXXhSSWsg.JPEG/32222.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjEwMzBfOTIg/MDAxNzkzMzI5MTMxMjQ1.sVLbg4zEnc5XPJxnlIynQdYo-56qFaeewfz21FHSNjQg.VPsOgcN_dBQ4TRJ-NemTxau-_IwfLKQsdTalViSX0s8g.JPEG/20261030_115737.jpg.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjExMTlfMTg5/MDAxNzk1MDY5OTM4NjIw.CwtreBhMiLnWP86lniFOzcFgl8PLNVYUxvLLs9ELCzwg.SXJTpNTQRILPHoqeBQLDmOykpvkfro0K5_Z9WEiYFBYg.JPEG/E3F0C05D-9068-42B9-8435-13B31F939BEF.jpeg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "신선한 꽃집 찾으시면 추천합니다",
+     "snippet_highlighted_words": [
+      "꽃집"
+     ]
+    },
+    {
+     "snippet": "꽃이 관리가 너무 잘 돼있고 저럼해요!!"
+    },
+    {
+     "snippet": "건대에서 제일 저렴하고 신선한 꽃집! 종종 오는 곳인데 직원분이 친절하게 추천도 잘 해주셔서 좋았어요!",
+     "snippet_highlighted_words": [
+      "꽃집"
+     ]
+    }
+   ],
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/6/bizes/1046161",
+   "gps_coordinates": {
+    "latitude": 37.5398404,
+    "longitude": 127.0703535
+   }
+  },
+  {
+   "title": "라즈벨로 플라워",
+   "place_id": "1749470380",
+   "link": "https://map.naver.com/p/entry/place/1749470380",
+   "type": "꽃집,꽃배달",
+   "rating": 4.96,
+   "reviews": 382,
+   "address": "서울 광진구 화양동",
+   "road_address": "능동로 153-1 1층",
+   "lot_address": "화양동 2-22",
+   "distance": "8.7km",
+   "phone": "0507-1367-2033",
+   "open_state": "24시간 영업",
+   "thumbnail": "https://ldb-phinf.pstatic.net/20261021_299/1792552993562035kv_JPEG/IMG_2398.jpg",
+   "image_count": 79,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20261021_299/1792552993562035kv_JPEG/IMG_2398.jpg",
+    "https://ldb-phinf.pstatic.net/20211023_5/1634979868642K4RuD_JPEG/wUCTVlhXC6HGPWhyl6MgWRKP.jpeg.jpg",
+    "https://ldb-phinf.pstatic.net/20211023_236/1634979902681rSzpW_JPEG/zRimV5DKGAe-ownhFeG0xHOi.jpeg.jpg",
+    "https://ldb-phinf.pstatic.net/20261021_113/1792552993773oBfTD_JPEG/IMG_1830.jpg",
+    "https://ldb-phinf.pstatic.net/20261021_228/1792552993611HJyBb_JPEG/IMG_1446.jpg",
+    "https://ldb-phinf.pstatic.net/20261021_16/1792552992753pYzNU_JPEG/IMG_3814.jpg",
+    "https://ldb-phinf.pstatic.net/20261021_293/1792552993480GUbXI_JPEG/IMG_1018.jpg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjExMTZfMjg5/MDAxNzk0ODI2NTE1Mzc5.y04P3pJlUPlwiFFQ28kvmBsg4deDDfsL3HBkB9tXklkg.p6Y6mecDgC6roTD4PJNc73oGiv9_zrNgADlLswb4IyUg.JPEG/20261115_142136.jpg.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjExMjBfNDgg/MDAxNzk1MTU2MDkzMTMz.E5DvgIejVaM5cvlpJu9o103qGwI_HxzMw6_nBgo5OQwg.BUxJM6vk8tH8OY2k5eUqPI23xMGzyIAHWJ9-EOiUsjgg.JPEG/20261120_152643.jpg.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjExMTJfMjE2/MDAxNzk0NDY1Njc2MDQ1.KBUA4dl7BdQpcLuH2ccfAOUBTY0G2-O_iSLIggIk5Y8g.9idcKughnzeiHG5vuVBtc28w05NM3FLYacFA0AElcNcg.JPEG/140D1118-6F64-4D55-A670-2F8415B52C4C.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjExMjBfOTQg/MDAxNzk1MTQ5MDk3Njg5.DkocDKKFYYBFKSQHoF00kWJKVp71wGVvQ5jIky6KHOog.ddLJY1xLc0n38zfa2_aher3HhQMaDJbed4aOMnfamqAg.JPEG/A6713EA5-1869-473C-AA58-CE059E770D5C.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjEwMDlfMjEz/MDAxNzkxNDczMTM2ODM2.Lgjr_jZ-krEY1ns0LFXzTLZhP4Q_Nyjzp-eQ0J6gZv8g.9mY7M7vlrtful1VeCQf7pr7B24EjgJ8I9SFbBjE3sZ0g.JPEG/20261006_131459.jpg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "당일에 준비되어있는 꽃을 기대하고 두근두근 어떤꽃이 있을까 궁금해하며 갔는데 넘 만나보고싶었던 스위트피를 첨 만났어요"
+    },
+    {
+     "snippet": "간단하게 선물할 용도로 꽃다발 부탁드렸는데 딱 용도에 맞게 알차게 준비해주셨어요!!!! 3번째 방문인데 사장님이 친절하시구 색 조합들도 다 너무 예뻐서 계속 오게되네요."
+    },
+    {
+     "snippet": "꽃 조합이랑 색도 너무 마음에 들어서 다음에는 더 큰 꽃으로 예약할게요!!"
+    }
+   ],
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/6/bizes/648914",
+   "gps_coordinates": {
+    "latitude": 37.5445186,
+    "longitude": 127.0725509
+   }
+  },
+  {
+   "title": "백송이전문점",
+   "place_id": "1928376657",
+   "link": "https://map.naver.com/p/entry/place/1928376657",
+   "type": "꽃집,꽃배달",
+   "rating": 4.3,
+   "reviews": 704,
+   "address": "서울 성동구 행당동",
+   "road_address": "왕십리로 297 1층",
+   "lot_address": "행당동 270-1",
+   "distance": "5.1km",
+   "phone": "0507-1370-2824",
+   "open_state": "24시간 영업",
+   "thumbnail": "https://ldb-phinf.pstatic.net/20210106_20/1609908045045Pebg4_JPEG/c_7rlxVP4pCmcIL3ouzvKPoK.jpg",
+   "image_count": 85,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20210106_20/1609908045045Pebg4_JPEG/c_7rlxVP4pCmcIL3ouzvKPoK.jpg",
+    "https://ldb-phinf.pstatic.net/20210106_79/1609908183711QbBLA_JPEG/dWw9tCzTcHrM-r-CA__g2NM5.jpg",
+    "https://ldb-phinf.pstatic.net/20210106_212/1609909537757RAhSW_JPEG/PgQbmf4VbWPupJNHxwd248En.jpg",
+    "https://ldb-phinf.pstatic.net/20210106_176/1609909595294yLHDr_JPEG/BmEtj8NfUh6HEscHGVqkvlXR.jpg",
+    "https://ldb-phinf.pstatic.net/20210121_276/1611162826498v1nE7_JPEG/xm9Sk_iKV2VGmOn2kX1F68wi.jpg",
+    "https://ldb-phinf.pstatic.net/20210121_66/1611162941703QaAhu_JPEG/weKfCq2XHZEIYjv9Ii3BTVhG.jpg",
+    "https://ldb-phinf.pstatic.net/20210121_72/1611163119451ex66e_JPEG/1z24DUrUZRRRYppw71GZBnwR.jpg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTA3MjZfMjUw/MDAxNzUzNTE3ODMwMzU4.pS6Csz5d9a8xFdShdTa-wy7FuHarWHbHZqrV7BMi_gcg.yLJHKASmu8yM9eBPLKuqLTvx-jh7KW7Hd9VsZyqQJFYg.JPEG/1000086707.heic.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTAyMTlfOCAg/MDAxNzM5OTI5NTMwNjQw.-K3bJkftdRiaRh6XlxFwVIiRUwruom3nTwl63EegCp4g.0GYzqaGFRWqJNJ2WAh2XDuhaSqsjrWXMhcWzbVKewoAg.JPEG/1000029668.jpg.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTA4MzFfMTI3/MDAxNzU2NjI2NDk1MjI4.Z1OwKtNCTvKfWxssYPbh4Us6u13adT_i_MK04Xze2qog.vdtsIKFabWG7cYVxYLbY_3Ir-Yvh-JJtOWErLTmMKkIg.JPEG/EB863089-B695-4A86-BDD0-2AA126482529.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA2MTRfMiAg/MDAxNzgxMzYyOTAxMDIz.RHHq-ir4Z-luT_UU3pUk6i7-lWkcFvD5xFsKOduejW8g.tQp8a3KUrhgaf5iIfC8xVysq7SM5bcSjhsV6oGQ4xIMg.JPEG/BC15D20C-D8AF-427C-AF45-925A89A0D135.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA3MDdfMTA0/MDAxNzgzNDIwNDkzMzEz.OHs8OkswngKQ2sf6HhBT7_5sCbr4VfmaemaB5Kj0yIQg.4nRlN5jyNYWjb-Ptc8oAtxTgB9zRCA_Q2TvGeeNGOHcg.JPEG/mmexport1783420204868.jpg.jpg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "#가성비 꽃집 내돈내산 솔찍 후기 입니다",
+     "snippet_highlighted_words": [
+      "꽃집"
+     ]
+    },
+    {
+     "snippet": "자주 오는 곳 꽃다발 종류 가격대 다양해서 선택의 폭이 넓은게 장정 꽃도 싱싱해요"
+    },
+    {
+     "snippet": "🙈🙈🙈🙈 정말 정말 급하게 찾아서 온 꽃집이였는데 𓍢ִ໋🌷͙֒ 꽃 종류도 많아서 꽃 고르기도 넘 좋았구 𑁍ࠬܓ !!!",
+     "snippet_highlighted_words": [
+      "꽃집"
+     ]
+    }
+   ],
+   "talktalk_link": "http://talk.naver.com/w7ew57u?frm=pnmb",
+   "gps_coordinates": {
+    "latitude": 37.5606506,
+    "longitude": 127.0356363
+   }
+  },
+  {
+   "title": "아네트 플라워 안다즈",
+   "place_id": "1108888439",
+   "link": "https://map.naver.com/p/entry/place/1108888439",
+   "type": "꽃집,꽃배달",
+   "reviews": 237,
+   "coupon": "알림받기 하면 쇼핑백(3,000원)무료증정 쿠폰",
+   "address": "서울 강남구 신사동",
+   "road_address": "논현로 854 지하1층",
+   "lot_address": "신사동 603",
+   "distance": "6.4km",
+   "phone": "0507-1343-7513",
+   "open_state": "영업 중",
+   "hours": "21:00에 영업 종료",
+   "naver_pay": true,
+   "thumbnail": "https://ldb-phinf.pstatic.net/20231001_160/1696159581594vTHVf_JPEG/IMG_2609.jpeg",
+   "image_count": 45,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20231001_160/1696159581594vTHVf_JPEG/IMG_2609.jpeg",
+    "https://ldb-phinf.pstatic.net/20240903_98/1725339117151Sbo3u_JPEG/IMG_5288.jpeg",
+    "https://ldb-phinf.pstatic.net/20240820_10/1724086462867w4m8x_JPEG/IMG_3258.jpeg",
+    "https://ldb-phinf.pstatic.net/20231001_222/1696159581612ttCX9_JPEG/IMG_2605.jpeg",
+    "https://ldb-phinf.pstatic.net/20231001_109/1696159581627yWgMk_JPEG/IMG_2606.jpeg",
+    "https://ldb-phinf.pstatic.net/20230619_224/1687159325725MGm9Q_JPEG/IMG_6340.jpeg",
+    "https://ldb-phinf.pstatic.net/20240820_296/1724086260201Lalhy_JPEG/F36F7C5C-6E8B-4A74-8851-21AB31CA080D.jpeg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA3MjRfMTQ5/MDAxNzg0ODc3ODMwMDE1.oqKBjzLnAJ0ALDlZzwijJZq4LXMyGSx04MeTh9moN9sg.zwLM5AJTXJTTIcQcAE6Mpih0W7ZvZPphg-GaGOI17C4g.JPEG/347007D2-AD15-4C01-BF72-865EC8744D81.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjEwMDNfMjUx/MDAxNzkwOTk4MzkzMDEy.Jurh9g7_vdAI8LDpBFmsexMrhh3_rD3U7dH5ssOiQ9wg.eJi-Mq9vCSy8vw77QVYNCqKb9KDKtOftxz7PKKMk8nwg.JPEG/IMG_0656.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjAzMDJfMTgw/MDAxNzcyNDQxNTIyMzIx.UeFeEgp9Eh3pdWGk5uGTu-CIfon5asskzFCxtYtjlsUg.eQeKRL6NPWNboM9EMQHQYlkJCwnTtu3hJ3KyPpdkTDUg.JPEG/20260222_135325.jpg.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA3MDlfNDYg/MDAxNzgzNTYxNzY2NTYw.l76Izv3YmCc_97iONhTWTGua6orOT_NpRfHXIVHoERog.ZJgJbpdfdQkv56YvhkvTh2CdwPF-QyN2jhA7Vux_j0Qg.JPEG/7AC0C2AF-2010-4571-A17E-7F2FEC2F6836.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjAzMDlfMTU1/MDAxNzczMDUzNjgxNTU5.LMlpGM7YrSjJyJlNclB1IrcBYuievDWy38mOxJnVO5Ig.vi6iSbvz67Au3vG1mthO2-D0iJrpbBHVYbufQj0kb30g.JPEG/F3EE45D8-61F7-4C35-99BF-0AFB0F6C6B4A.jpeg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "매일 준비되는 꽃의 컬러와 구성이 달라 원하는 분위기가 있다면 미리 예약하는 것을 추천드립니다."
+    },
+    {
+     "snippet": "매우 예쁜 꽃다발이에요."
+    },
+    {
+     "snippet": "조카 학예회 꽃다발을 급하게 주문했는데 플로리스트님이 알아서 척척 예쁜 미니 다발을 준비해주셨어요~"
+    }
+   ],
+   "talktalk_link": "http://talk.naver.com/w42c5w?frm=pnmb",
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/6/bizes/942266",
+   "gps_coordinates": {
+    "latitude": 37.5253216,
+    "longitude": 127.0288651
+   }
+  },
+  {
+   "title": "엘리안 아뜰리에",
+   "place_id": "1101645890",
+   "link": "https://map.naver.com/p/entry/place/1101645890",
+   "type": "꽃집,꽃배달",
+   "rating": 4.88,
+   "reviews": 656,
+   "coupon": "네이버 예약시 생화 수명연장제 증정 쿠폰",
+   "address": "서울 광진구 군자동",
+   "road_address": "광나루로 369 1층 119호",
+   "lot_address": "군자동 503",
+   "distance": "8.4km",
+   "phone": "0507-1315-9621",
+   "open_state": "24시간 영업",
+   "hours": "연중무휴",
+   "wheelchair_accessible": true,
+   "naver_pay": true,
+   "thumbnail": "https://ldb-phinf.pstatic.net/20240911_243/1726042458204R8v69_JPEG/KakaoTalk_20240911_170616118.jpg",
+   "image_count": 120,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20240911_243/1726042458204R8v69_JPEG/KakaoTalk_20240911_170616118.jpg",
+    "https://ldb-phinf.pstatic.net/20261103_128/1793698670793tVvAx_JPEG/4B7428C2-9A5B-45EC-AD29-820668E08788.jpg",
+    "https://ldb-phinf.pstatic.net/20260825_53/17876194911503P2JL_JPEG/a1ebae10-c5c0-4f2d-9a6d-780b2688678f.jpg",
+    "https://ldb-phinf.pstatic.net/20261011_128/1791673506418pqV2x_JPEG/IMG_4844.jpg",
+    "https://ldb-phinf.pstatic.net/20261011_138/17916735064635eHhL_JPEG/IMG_4689.jpg",
+    "https://ldb-phinf.pstatic.net/20261011_228/1791673506490FRvgL_JPEG/IMG_4625.jpg",
+    "https://ldb-phinf.pstatic.net/20261011_16/1791673506467me0Bw_JPEG/IMG_4395.jpg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNDEyMDRfMTIx/MDAxNzMzMjc3NDk4NzMx.xXZWm400SEaxPEZTUiYeMUnnyEomspLYPtLMXCBYRm4g.49s5QvBkMl-_gRC1HmUplqMiJKpvjKL3F2Yj8shlnNog.JPEG/1000120833.jpg.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA4MjBfMTg3/MDAxNzg3MjAzODk3MTQ4.MW-gngCBMIyEDKHPcm3NmomyiwOOAybyVlnz2tJenIEg.c5ps9pdNVC0rerTPNpCKxhNYECZudDDwHjlqskZ5wxog.JPEG/63BEED91-9FA6-4A19-938D-BD029A7886A5.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTAzMzBfMjUx/MDAxNzQzMzA2NzgzNTM3.zrQRZGtcZLMKI4ML-79gg3D21_WfE8UeoVLoVn4CGGog.mS6MIP_nNSj06YC9tpWrBfcdAvtpnVZ5S3T5UTrPdxsg.JPEG/52539452-8A91-4223-B459-EF5D23219BA4.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjAzMTZfMTE2/MDAxNzczNjMzMDg3MDM5.f7I-kI2-c0XGuCb9cwxWOIpuFKWjN0Zz022JeFToDwgg.wojzwuN0fswhayd43Lv-XVIXv7qnoTJBkFCXBK2ybKMg.JPEG/image.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTAzMzBfMTIy/MDAxNzQzMjg5OTczNjQx.u4KBy6j8Kc4ziqpPWhZEtEGCCI7u-1F-f-i5GLRGvG0g.wihBEeOkqk18l4q3fxuj76nvYHznkJQI29nF1p0OvMYg.JPEG/2519321B-5B59-408D-B048-E1E0CAD8FACC.jpeg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "감각있는 조합으로 사진도 잘 나왔습니다 >< 앞으로도 꽃다발은 아뜰리에에서 시킬게요~~"
+    },
+    {
+     "snippet": "🩵 졸업식하는데 그 많은 꽃다발 중에서도 제일 !!! 예뻤습니다"
+    },
+    {
+     "snippet": "꽃 연구하시는 교수님이신데 꽃 조합이 참 잘되었다고 하시네요. ㅎㅎ"
+    }
+   ],
+   "talktalk_link": "http://talk.naver.com/w4q8o6?frm=pnmb",
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/6/bizes/755208",
+   "gps_coordinates": {
+    "latitude": 37.5482714,
+    "longitude": 127.0710101
+   }
+  },
+  {
+   "title": "앤티크블룸 압구정꽃집",
+   "place_id": "1896469697",
+   "link": "https://map.naver.com/p/entry/place/1896469697",
+   "type": "꽃집,꽃배달",
+   "reviews": 598,
+   "coupon": "알림받기 하면 네이버 예약시 2,000원 할인 쿠폰",
+   "address": "서울 강남구 신사동",
+   "road_address": "논현로175길 61 1층 4호",
+   "lot_address": "신사동 550-9",
+   "distance": "6.2km",
+   "phone": "0507-1333-6321",
+   "open_state": "영업 종료",
+   "hours": "09:00에 영업 시작",
+   "naver_pay": true,
+   "thumbnail": "https://ldb-phinf.pstatic.net/20261027_126/1793081270003xy2ou_JPEG/IMG_2005.jpg",
+   "image_count": 120,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20261027_126/1793081270003xy2ou_JPEG/IMG_2005.jpg",
+    "https://ldb-phinf.pstatic.net/20261027_47/1793081403455blRpd_JPEG/IMG_2086.jpg",
+    "https://ldb-phinf.pstatic.net/20261027_241/1793081395739vQ4BO_JPEG/IMG_2087.jpg",
+    "https://ldb-phinf.pstatic.net/20261027_95/17930812713912JYyv_JPEG/1D7A6527.jpg",
+    "https://ldb-phinf.pstatic.net/20261027_14/1793081270423LuDuk_JPEG/IMG_1743.jpg",
+    "https://ldb-phinf.pstatic.net/20261027_77/1793081270285hwoJd_JPEG/IMG_0678.jpg",
+    "https://ldb-phinf.pstatic.net/20261027_271/1793081269942H1Kos_JPEG/IMG_0654.jpg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjAxMDVfMTQg/MDAxNzY3NjExNjQ5NjMw.f8Pr7OIf17KODZJ0MIH0t1_CxjYI7YWdF9CnDpMU-AQg.ouPoKB7EqXoKIIAtIloTTMeLS81S8D-6HhhrNTs_vW0g.JPEG/63149864-FF34-4912-97A7-42174BA3B776.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTEwMjRfODQg/MDAxNzYxMzAyMTYxNzIy.YshH07MRWl20I7RyIcH0nVl0krk5qfKP-7A0iffQU4wg.O0mNs0EtB7SwuiAql4BbTpDizg8g1hEjbh3Aey-AB9Ag.JPEG/2A8B098C-26ED-421E-A62A-50B16ED476F8.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTA3MDdfMjE0/MDAxNzUxODI0MTg5Mjk5.zwmdB--HHjb1WhGwbFqV1RkigMWTIopAjHRgW9vqKgsg.ZZvGbhQpKs8Lw1SpkbpFOye3zrnrF613oSTR6CJizpUg.JPEG/F50AA582-21F1-4C74-81DA-814CF065EEEB.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTA3MTJfMTIy/MDAxNzUyMzIzOTk2MDQy.FKl4bEUxjJk6hDELm3MR8QYmL5ODaymKz7IBnmaEbwEg.6nNQxP-HjjJ1n1ikpaXPU8gX3OAi1_WamK2WePWHO8sg.JPEG/1F2253C4-B644-4834-A2D6-1A29E11592B6.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTA3MjJfMjYy/MDAxNzUzMTc5NjE3MTY5.-eizGTAqbSAkoru6CEzQmajoOH0M03Fx9zIbU5oZShkg.mkGdwZKf0BVOx0ukpBh6d0vJcDG38sOaM-m5T3yO8vkg.JPEG/IMG%C3%83%C2%AF%C3%82%C2%BC%C3%82%C2%BF3592.jpg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "💐 계절 꽃을 활용해 고급스럽고 세련된 구성으로 선물용이나 공간 장식에 잘 어울리고, 색감과 형태가 아름다워 만족도가 높은 편입니다."
+    },
+    {
+     "snippet": "차분하면서도 세련된 분위기, 그리고 사장님의 감각적인 손길이 느껴지는 곳 🌿 가족 생일 준비 덕분에 완전 제 스타일 꽃집을 발견했네요",
+     "snippet_highlighted_words": [
+      "꽃집"
+     ]
+    },
+    {
+     "snippet": "😍 꽃집 인테리어도 앤틱 너무 예쁘고 꽃다발 포장도 센스넘치고 꽃조합도 완벽해서 행복했어요❤️",
+     "snippet_highlighted_words": [
+      "꽃집"
+     ]
+    }
+   ],
+   "talktalk_link": "http://talk.naver.com/w47khy?frm=pnmb",
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/6/bizes/987528",
+   "gps_coordinates": {
+    "latitude": 37.5241496,
+    "longitude": 127.0240065
+   }
+  },
+  {
+   "title": "꽃,한날",
+   "place_id": "1066220499",
+   "link": "https://map.naver.com/p/entry/place/1066220499",
+   "type": "꽃집,꽃배달",
+   "reviews": 707,
+   "address": "서울 광진구 화양동",
+   "road_address": "능동로13길 60 1층",
+   "lot_address": "화양동 15-59",
+   "distance": "8.4km",
+   "phone": "0507-1367-8281",
+   "open_state": "영업 중",
+   "hours": "20:00에 영업 종료",
+   "naver_pay": true,
+   "thumbnail": "https://ldb-phinf.pstatic.net/20261031_162/1793402575456krtxH_JPEG/6A5001E8-2110-4613-9EE8-98FC96DEFB39.jpg",
+   "image_count": 115,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20261031_162/1793402575456krtxH_JPEG/6A5001E8-2110-4613-9EE8-98FC96DEFB39.jpg",
+    "https://ldb-phinf.pstatic.net/20261031_286/1793402664335JEN2R_JPEG/IMG_3707.jpg",
+    "https://ldb-phinf.pstatic.net/20261031_106/1793402709521GJ0hn_JPEG/edited-1793402709194-0.jpg",
+    "https://ldb-phinf.pstatic.net/20261031_236/1793402664524lEuLg_JPEG/IMG_3308.jpg",
+    "https://ldb-phinf.pstatic.net/20261031_131/1793402664615K17h9_JPEG/IMG_5727.jpg",
+    "https://ldb-phinf.pstatic.net/20260706_47/1783295282691lKquo_JPEG/IMG_0276.jpg",
+    "https://ldb-phinf.pstatic.net/20260706_23/1783295282508w680i_JPEG/IMG_4450.jpg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjEwMDFfOTMg/MDAxNzkwODI5NTIyODQz.KThv0r1xrQnD_CaQXIpph18fmTUAsWumaNOXmYfStyIg.CUg6B0-wwTroCFlIfk9YoWVgndcYABymmoUgKK3uMzgg.JPEG/AB31D4DC-B34A-414A-A284-020D55F36C80.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTA3MDRfMiAg/MDAxNzUxNjA4ODMyNTMw.0IbvKZUAFAEzVzttZaTuqhY9PyYf5iQ9JOiBMZGvrU0g.RWpYJRray0_deRHq3Dca2ahxzshVFgTMFjoH6Yq4jcIg.JPEG/38BC1E89-2018-4585-9E6D-2D6F2632CCAE.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjEwMTBfMjU2/MDAxNzkxNjQxNzMxNzk4.9x50l7vTcTtCU1s1M-f0aP-MObabDzUbrMC1H9ayxUEg.mgDza9Vcw-Znz2526Agw5FP4gcl1ctq79aarnxYSgAkg.JPEG/20261009_164446.jpg.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTAzMThfMjQ2/MDAxNzQyMjY5OTc4MTk0.8FjR8SJvi0qFB1SNfa8o31NiPLvKtAwWgl102kieo_Yg.gVadwv39iMj0T8Y7MDQuCRdBn-CuqEUgVWKDVZSxLAEg.JPEG/IMG_0021.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTA5MTRfMTMg/MDAxNzU3NzgxODA5MzQ3.GiRGAWM4IeDyuk0OyEg67ojXj_PgMMRdVcpk4oGlYJ0g.mruKuxv4lvjrTMAE1LGj65WR7M7Mw0giuXF0wfDZ3Tkg.JPEG/74E2507B-45C9-4745-AA74-F471C9DC509A.jpeg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "이번에도 예쁜 꽃다발 만드셨네요!!"
+    },
+    {
+     "snippet": "휴직 들어가는 직원이 있어 꽃다발을 사러 방문했습니다."
+    },
+    {
+     "snippet": "친구들에게 선물하려고 미니다발 주문했는데 생각보다 왕창 푸짐큼직한 꽃다발이었네요 ㅎㅎ"
+    }
+   ],
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/6/bizes/302608",
+   "gps_coordinates": {
+    "latitude": 37.5444847,
+    "longitude": 127.0695922
+   }
+  },
+  {
+   "title": "잇츠마이플라워 건대입구역",
+   "place_id": "1856303542",
+   "link": "https://map.naver.com/p/entry/place/1856303542",
+   "type": "꽃집,꽃배달",
+   "reviews": 550,
+   "address": "서울 광진구 화양동",
+   "road_address": "아차산로 243 건대입구역 212-003호",
+   "lot_address": "화양동 7-3",
+   "distance": "8.5km",
+   "open_state": "영업 중",
+   "hours": "01:00에 영업 종료",
+   "naver_pay": true,
+   "thumbnail": "https://ldb-phinf.pstatic.net/20230411_228/1681189474866Yex24_JPEG/14F1C496-5279-40FE-A0C9-D656E9C58757.jpeg",
+   "image_count": 86,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20230411_228/1681189474866Yex24_JPEG/14F1C496-5279-40FE-A0C9-D656E9C58757.jpeg",
+    "https://ldb-phinf.pstatic.net/20230411_72/1681189475735zMXFb_JPEG/EB5EE342-08B1-47B2-A833-B9F103AA730C.jpeg",
+    "https://ldb-phinf.pstatic.net/20230411_16/1681189474928TkQNe_JPEG/EFEC01CF-BAB0-45C7-9895-90C35A5F16F4.jpeg",
+    "https://ldb-phinf.pstatic.net/20230411_52/1681189475469ps9Si_JPEG/A1D8E8DE-5BA6-454A-B6F0-97068072C4DA.jpeg",
+    "https://ldb-phinf.pstatic.net/20230411_202/1681189475562jGjMF_JPEG/0093FF9E-5C52-4F56-8316-A0E7178E54FB.jpeg",
+    "https://ldb-phinf.pstatic.net/20230411_88/1681189475260k1jNb_JPEG/54A220B4-8231-4769-A2DB-2ABC92A3D630.jpeg",
+    "https://ldb-phinf.pstatic.net/20230411_105/1681189475296sfos9_JPEG/D23F95F9-3015-48F7-A67F-D82285D9C305.jpeg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTA5MDJfMTA4/MDAxNzU2ODA0NjA1Mjkx.9jXJT5dzpY9dpifoJ9cb8v7nsewW9tWNf1AhBbwgM8wg.7I3e-hjFwF3trMTkhdrUOB2boPPr2RbHUnyn4UASGbgg.JPEG/20250902_171707.jpg.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTA1MTVfMjIg/MDAxNzQ3MzAxODg0MzAy.uSz4mu4kHSBZVHv2kz-f2jbhJ195m1h3prVvGMc-Bz0g.cMQ7EUKvAMkM0R4xW_ppYvqRlqDcnRTy0w5a1lpr8RQg.JPEG/53FF1CEE-8306-4C9F-BCAB-FC813507C066.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTA2MDZfNzcg/MDAxNzQ5MjAzNTExOTA4.-HPLgWNQSnN6fR0OT_7KXQk8fWlUBdsrIYWKdf1hjEog.r830ndZREiJwXFhl_7AWQsbyZT6NptUe1EyDGU8to7Ug.JPEG/1000042897.jpg.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA0MDlfMTMw/MDAxNzc1NzE5ODc2OTE0.O24Ar6CbkzZwEJHz4ACXQNfQNtIwVCgqxU5OHIICc8cg.TjdhL0jxfgmPU9sEe7oTQpVC7Aj4zRibyGnglToA_Lkg.JPEG/D1412AEA-4E83-4A5B-A338-3E8FD802B85D.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTA2MDJfMTcx/MDAxNzQ4ODQ5MzcxMTc2.NEewCdoijKY_PxBIDeaZRNvCzmiIp_LfP4MPnRDpmtUg.LmzRb3YiHGaEFp_pza7wqNlxfeKU7o8whml4SpA_MaIg.JPEG/68FFB6C7-651D-4C54-B225-FD6B084ED986.jpeg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "건대 1번 출구 쪽 역사 안에 있는 아담한 꽃집입니다.",
+     "snippet_highlighted_words": [
+      "꽃집"
+     ]
+    },
+    {
+     "snippet": "🌹🌸🌻 꽃 종류도 다양하고 꽃말도 적어놔주시고 센스가 넘 조아요.."
+    },
+    {
+     "snippet": "꽃이 싱싱하고 너무 예뻐요☺️"
+    }
+   ],
+   "talktalk_link": "http://talk.naver.com/w5iqnj?frm=pnmb",
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/13/bizes/1260962",
+   "gps_coordinates": {
+    "latitude": 37.540691,
+    "longitude": 127.0687441
+   }
+  },
+  {
+   "title": "꽃,한양플라워",
+   "place_id": "13145441",
+   "link": "https://map.naver.com/p/entry/place/13145441",
+   "type": "꽃집,꽃배달",
+   "rating": 4.9,
+   "reviews": 315,
+   "address": "서울 광진구 화양동",
+   "road_address": "능동로 141 101호 꽃,한양플라워",
+   "lot_address": "화양동 3-22",
+   "distance": "8.7km",
+   "phone": "0507-1393-5194",
+   "open_state": "영업 중",
+   "hours": "20:50에 영업 종료",
+   "thumbnail": "https://ldb-phinf.pstatic.net/20241115_188/1731648345604nFRq4_JPEG/KakaoTalk_20241115_101037228.jpg",
+   "image_count": 6,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20241115_188/1731648345604nFRq4_JPEG/KakaoTalk_20241115_101037228.jpg",
+    "https://ldb-phinf.pstatic.net/20241115_203/1731648340054d7PjH_JPEG/KakaoTalk_20241115_103427654.jpg",
+    "https://ldb-phinf.pstatic.net/20241115_69/1731648337928bNRHV_JPEG/KakaoTalk_20241115_102914157.jpg",
+    "https://ldb-phinf.pstatic.net/20241115_258/17316483357354BnHu_JPEG/KakaoTalk_20241115_102837415.jpg",
+    "https://ldb-phinf.pstatic.net/20241115_196/1731648333518HW4Hr_JPEG/KakaoTalk_20241115_102708076.jpg",
+    "https://ldb-phinf.pstatic.net/20241115_85/1731648330625dtmAI_JPEG/KakaoTalk_20241115_102648825.jpg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjExMTJfMjgx/MDAxNzk0NDQ1Nzc0Mjg2.KmwX0sWzi2zK4miUDeu16kHQg_s12h0Y2sapBFbkT8Eg.fPMX1_Ls_18gVq-pQq6p2lTi7qu1Sm4UJeqhjao9G5cg.JPEG/34DC3C2F-2DF9-4098-A7C9-029ACE031E16.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA4MzFfMjQ1/MDAxNzg4MTgwNzk5NDk3.SaECBckTOXrN1H1oVbzfBddHVDyNoyPlQSuEsjnWGA8g.BD43U3w14lLmcPC0su6gwD6jnqzij9geCSSdHAknf8Ag.JPEG/11348.jpg.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA5MTJfMjI3/MDAxNzg5MTM5MDU3MjQ3.z_T5sSe2UGxVVIj1Ul1lXw0a4DDAcEM7VxGG6rjshXQg.sbhYmyLQSj4TC_1o8P1R9cEiiBYsf3h03WRppHlqHfsg.JPEG/CB7C3893-F5DA-4208-891C-F74A6C102CC0.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjExMDdfMjgw/MDAxNzk0MDQyODI2MDE0.zatIJiiPIWfaXQ9tJzrJ2GI_fyjgiGyaFr3yNocvyfMg.0VewjE9kR9L8DgIWyVoVUv5m7_u-oQWT3hJPkPfJH7wg.JPEG/83B7F923-3E04-401B-A3DA-689339EC138E.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjEwMTJfMjQx/MDAxNzkxNzc4NTQzMjQz.D2POAOyd9em-YlWRJUT2Kfy3J96BXczkGysIm1liDlog.6wjWZ1YlPMC3F35wa3S73C4ioCoWMXJGo3Ebi3WR-dwg.JPEG/20261012_113643.jpg.jpg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "친구 생일이라 제 단골 꽃집에 들렸는데 합리적인 가격에 너무 풍성하고 예쁘게 해주셨어요",
+     "snippet_highlighted_words": [
+      "꽃집"
+     ]
+    },
+    {
+     "snippet": "졸업사진 찍으러 당일에 꽃집 찾다가, 후기가 좋아서 찾아서 방문해봤는데 파란톤으로 금액 맞춰달라는 심플한 요구에도 너무 예쁘게 맞춰주셔서 사진 잘나왔어요!",
+     "snippet_highlighted_words": [
+      "꽃집"
+     ]
+    },
+    {
+     "snippet": "여자친구와 500일 기념 꽃을 사러갔는데 사장님이 너무 친절하게 응대해주셔서 너무 기분 좋게 꽃을 볼 수 있었어요~!!"
+    }
+   ],
+   "gps_coordinates": {
+    "latitude": 37.543356,
+    "longitude": 127.0720045
+   }
+  },
+  {
+   "title": "까사데이피오리 압구정",
+   "place_id": "36453769",
+   "link": "https://map.naver.com/p/entry/place/36453769",
+   "type": "꽃집,꽃배달",
+   "rating": 4.92,
+   "reviews": 1945,
+   "coupon": "알림받기 하면 네이버 예약시 2,000원 할인 쿠폰",
+   "address": "서울 강남구 신사동",
+   "road_address": "논현로 841 1층",
+   "lot_address": "신사동 583-3",
+   "distance": "6.4km",
+   "phone": "0507-1493-0057",
+   "open_state": "영업 중",
+   "hours": "20:00에 영업 종료",
+   "wheelchair_accessible": true,
+   "naver_pay": true,
+   "thumbnail": "https://ldb-phinf.pstatic.net/20240922_286/17270138064839AbxJ_JPEG/IMG_8787.jpg",
+   "image_count": 120,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20240922_286/17270138064839AbxJ_JPEG/IMG_8787.jpg",
+    "https://ldb-phinf.pstatic.net/20251125_292/1763996700821o2f1L_JPEG/IMG_0332.jpeg",
+    "https://ldb-phinf.pstatic.net/20261120_266/1795165605890nS4ht_JPEG/IMG%A3%DF3215.jpg",
+    "https://ldb-phinf.pstatic.net/20230125_227/1674612527956bklFP_JPEG/output_3726268616.jpg",
+    "https://ldb-phinf.pstatic.net/20250430_114/1746012335440kXreu_JPEG/KakaoTalk_20250430_202441376.jpg",
+    "https://ldb-phinf.pstatic.net/20230825_100/16929567879457V8SE_JPEG/KakaoTalk_20230825_184548796.jpg",
+    "https://ldb-phinf.pstatic.net/20251214_259/1765720975636GEgsQ_JPEG/KakaoTalk_20251214_230224185.jpg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjExMjRfMjE4/MDAxNzk1NTA4NjM3ODYz.9m--YYpW0Xwc5PvT1rqwLRrpdUTPaqmhT6uXG1CRxPQg.ypwhRkXJC0v5tlJRLQoyNEN2afhtLrV-jn36ZKoDL98g.JPEG/1000055155.jpg.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTAxMjNfMjMw/MDAxNzM3NjExMDkxMzA1.1u7hSrYb_HKVtZr05SjxbKmKYnsGNraNIDRPgZL6UTkg.5nYRQLH4FDfjMxKAOrPKRCBj1g-V-R4jvxv0psA9f3Qg.JPEG/A6FFD7B2-2E78-4458-BA5F-5F894F8B50AC.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTEwMDNfMSAg/MDAxNzU5NDc2OTI4OTg2.0RuWp9ZbYHBwNCccpont6aOcGkSEGv-gY_iffXx2XOwg.8uzCXfHN8D6RnHzTiU2BqzIlwpczxoVPmg4wm7CtqBkg.JPEG/BB5257AB-1032-4147-9773-452464B20873.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjAyMjNfMjI3/MDAxNzcxODI4NTkxNjUz.OyMNEUdSFMyyrBHeuCDHzrqxiZLiMgYEYq2zvlUHDLwg.OHpwtfLS-BWMow7wWFwyDNb2xo3OlZfOSAlUdEXCANog.JPEG/20260223_142016.jpg.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjExMDhfMjky/MDAxNzk0MTE5NTg1MDU2.6xMSLAROh9of4CsPm4NfanBDeAtOO-tkl5Az_3UBXdAg.ZWFJEGO8ghBJJq6Wk8GZLC6pOjbvYBrQVUlJlpPTkG4g.JPEG/AF30878F-3791-46C1-ADA2-A893F5676F47.jpeg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "부모님 결혼기념일을 축하하기 위해 꽃을 선물해 드렸는데, 예쁜 꽃을 보내주셔서 정말 감사해요"
+    },
+    {
+     "snippet": "다른 꽃집에 비해 가성비가 정말 좋고 수제느낌이 아닌 느낌좋은 꽃집✨이라 또 방문할 것 같아요..!",
+     "snippet_highlighted_words": [
+      "꽃집"
+     ]
+    },
+    {
+     "snippet": "압구정 꽃집중에 최고같아요",
+     "snippet_highlighted_words": [
+      "꽃집"
+     ]
+    }
+   ],
+   "talktalk_link": "http://talk.naver.com/w4u364?frm=pnmb",
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/6/bizes/403609",
+   "gps_coordinates": {
+    "latitude": 37.5241738,
+    "longitude": 127.0277586
+   }
+  },
+  {
+   "title": "꽃피는아침",
+   "place_id": "19873122",
+   "link": "https://map.naver.com/p/entry/place/19873122",
+   "type": "꽃집,꽃배달",
+   "rating": 4.34,
+   "reviews": 257,
+   "address": "서울 성동구 행당동",
+   "road_address": "마조로 41",
+   "lot_address": "행당동 1-128",
+   "distance": "5.6km",
+   "phone": "02-2296-6777",
+   "open_state": "영업 중",
+   "hours": "21:00에 영업 종료",
+   "thumbnail": "https://ldb-phinf.pstatic.net/20260202_34/17700440290147tCS0_JPEG/IMG_2425.jpeg",
+   "image_count": 118,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20260202_34/17700440290147tCS0_JPEG/IMG_2425.jpeg",
+    "https://ldb-phinf.pstatic.net/20260208_17/17705426868481QlgV_JPEG/IMG_5870.jpeg",
+    "https://ldb-phinf.pstatic.net/20250415_280/1744708106579bBNDH_JPEG/IMG_9896.jpeg",
+    "https://ldb-phinf.pstatic.net/20250415_172/1744708106915B2uQi_JPEG/IMG_9857.jpeg",
+    "https://ldb-phinf.pstatic.net/20260506_142/1778025116048GHRWL_JPEG/IMG_5683.jpeg",
+    "https://ldb-phinf.pstatic.net/20250503_132/1746201097720f2O1x_JPEG/IMG_3077.jpeg",
+    "https://ldb-phinf.pstatic.net/20250503_65/17462010974663fuYv_JPEG/IMG_3364.jpeg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTA0MTRfMjU3/MDAxNzQ0NTU5NDIwNzUw.rUZipy69DZcwP13RXHTzOtO6fzRyeHlAONtpOmnO8CAg.uV-Q517Pwfijwhu_pOa8w4kj3eS5BB1yNO8QWtkdQh4g.JPEG/A737E50A-4ED9-4177-8A1B-00DE2354BD9D.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTAzMzFfMjM4/MDAxNzQzMzk4ODA3MTI5.V_QIK3KWqmtxbdl4rZPvdz-wtfKgcsRe7SlyveugZMUg.wD8B3zTWSdSxUT7DZQvPRNu5gUtEbbYwmNfepbMzg6Ag.JPEG/643E5A7F-1FAB-45C7-AECC-5BC971FF48B8.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTA2MDJfNDYg/MDAxNzQ4ODY1MzIxNDI3.hxg3bFtopyEgpS9NS40DdIaWsSsc-J7ei8ZV6JtOqzIg.uaboiPoXwzkjTN6P2ypcIe4ay1mEHLlG4VBaAz1da98g.JPEG/1EA9881C-496B-4B4E-AF13-342E2A8A56B3.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTAzMThfMTIx/MDAxNzQyMjc3MDExODYx.aFEJVR1B7vpVbuxOc1of_nrHMnA0hIC7BYHVgWAW5gQg.nUyCmBIRwMy2ilsBQ6vrxFuTHl9r7eLrbCPnpbWwtMAg.JPEG/IMG_5197.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjAyMTJfOTQg/MDAxNzcwODY4MTk0MTMx.EuqHMbyJTl_sGgdxYGtavFwyJSliONZWyN6J9fwns-Ig.GDDO40Kz7Bi7KPMm4c-IMGbeOMR06OV9OKU0ZpiKYwEg.JPEG/2ACB0705-2053-4F79-BE09-AB5F738B6168.jpeg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "남자친구가 여기꽃집에서 꽃선물해줬는데 너무 예뻤어서 방문하게 됬어요 ㅎㅎ",
+     "snippet_highlighted_words": [
+      "꽃집"
+     ]
+    },
+    {
+     "snippet": "저렴한가격에 싱싱하고 풍성하게 꽃 선물할수있어서 너무 좋아요"
+    },
+    {
+     "snippet": "미리 예약을 해서 L사이즈 꽃다발 주문했는데 더 풍성했으면 완벽했을 것 같아요 💐"
+    }
+   ],
+   "gps_coordinates": {
+    "latitude": 37.5614248,
+    "longitude": 127.0413632
+   }
+  },
+  {
+   "title": "그럼피 러버스 건대점",
+   "place_id": "1788652016",
+   "link": "https://map.naver.com/p/entry/place/1788652016",
+   "type": "꽃집,꽃배달",
+   "reviews": 244,
+   "address": "서울 광진구 자양동",
+   "road_address": "아차산로 295 1층 103호",
+   "lot_address": "자양동 226-9",
+   "distance": "9.2km",
+   "phone": "0507-1343-9177",
+   "open_state": "24시간 영업",
+   "naver_pay": true,
+   "thumbnail": "https://naverbooking-phinf.pstatic.net/20261030_126/179334582640145kLs_JPEG/image.jpg",
+   "image_count": 112,
+   "images": [
+    "https://naverbooking-phinf.pstatic.net/20261030_126/179334582640145kLs_JPEG/image.jpg",
+    "https://ldb-phinf.pstatic.net/20261030_3/1793346589195v407s_JPEG/edited-1793346588860-0.jpg",
+    "https://naverbooking-phinf.pstatic.net/20261030_138/1793346242538jmi09_JPEG/image.jpg",
+    "https://naverbooking-phinf.pstatic.net/20261030_125/1793345878596jIECc_JPEG/image.jpg",
+    "https://ldb-phinf.pstatic.net/20261030_21/1793346608670VqqFR_JPEG/edited-1793346608353-0.jpg",
+    "https://ldb-phinf.pstatic.net/20261030_197/1793346617914OHA7h_JPEG/edited-1793346617540-0.jpg",
+    "https://ldb-phinf.pstatic.net/20261030_165/1793346626318gXE0D_JPEG/edited-1793346625820-0.jpg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTA0MjRfMjAz/MDAxNzQ1NDgxMDY4MzEx.98ydWaFh-p2Qxz8D8US9cTh2z-jkyPe3orhbShH7Jdsg.wJhHoYC_fra4GWNaj0djaU45XwAg8cRzcHx8GxUqhQMg.JPEG/90A335B2-F29B-431E-A913-03396B83314A.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTA0MjdfMTg5/MDAxNzQ1Njg0NDYzNzg5.mXJFhMd6_XAl6j84uBZ7UjcaoTbJHIbF34yAzBzSwP8g.wRm0qQmftB5dTWvU_q4VU_xJwMsVsIimH_wLLMaj-3Yg.JPEG/22FAAA5E-5EC8-4F7F-999D-A06E562DB859.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTAxMjdfMTEg/MDAxNzM3OTc0ODkyNjU4.7zE3QSVlXm8HXE6zObTjy_nrE_tSIXuOtYI-Y40zcvIg.ajwuH7T6X-pGwM6CyWTnb-oub-E-9xFVyganr56Hun0g.JPEG/339E4164-28A7-45B4-8821-4A4DDB8D7A49.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTAxMThfMTUw/MDAxNzM3MTkyMzYyNDc3.cmyV-AP-T_tvtMM7QhTvN2SsQAZETMmbu4XQn5hr7DYg.CQSlh5kWuIUdEAgTotsIXWzFgCuuEyVS5RV5PO5Ok2Eg.JPEG/B40C1111-DA35-43D7-8086-2A6E0103ABAE.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTAxMDhfODMg/MDAxNzM2MzQxOTYxNDgx.xrzhkRe5sjccaVacydylkYQGdqRvYBsfXDEeWBA10kIg.FMG2QGIcsICyFvKb0Vweq5Fuv7L26e0zF0e6W5a41bQg.JPEG/IMG_7144.jpeg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "🥰 동네에 꽃집을 찾던 중 우연히 발견한 곳인데, 앞으로는 여기서만 주문할 것 같아요!",
+     "snippet_highlighted_words": [
+      "꽃집"
+     ]
+    },
+    {
+     "snippet": "꽃꽂이는 첨이었는데 잘 알려주시고 꽃 상태도 좋고 조화롭고 이 공간에서의 모든 시간이 맘에 들고 힐링이었어요!"
+    },
+    {
+     "snippet": "다른 꽃집과는 다른느낌.. 색 조합이나 꽃 조합도 굉장히 트렌디하고 🫧🫧진짜 후회없습니다",
+     "snippet_highlighted_words": [
+      "꽃집"
+     ]
+    }
+   ],
+   "talktalk_link": "http://talk.naver.com/wh38aoy?frm=pnmb",
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/6/bizes/1306102",
+   "gps_coordinates": {
+    "latitude": 37.5386327,
+    "longitude": 127.0759612
+   }
+  },
+  {
+   "title": "키라카라플라워",
+   "place_id": "1064352294",
+   "link": "https://map.naver.com/p/entry/place/1064352294",
+   "type": "꽃집,꽃배달",
+   "reviews": 713,
+   "coupon": "알림받기 하면 네이버 예약시 1,000원 할인 쿠폰",
+   "address": "서울 성동구 행당동",
+   "road_address": "고산자로 232 1층 키라카라 플라워",
+   "lot_address": "행당동 266-4",
+   "distance": "5.0km",
+   "phone": "0507-1330-0819",
+   "open_state": "영업 중",
+   "hours": "18:00에 영업 종료",
+   "naver_pay": true,
+   "thumbnail": "https://ldb-phinf.pstatic.net/20261112_89/1794409631146LpbFO_JPEG/IMG_6252.jpg",
+   "image_count": 119,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20261112_89/1794409631146LpbFO_JPEG/IMG_6252.jpg",
+    "https://ldb-phinf.pstatic.net/20231113_108/1699807079855snNVx_JPEG/DSCF2589.jpeg",
+    "https://ldb-phinf.pstatic.net/20231213_31/1702474542903pYbyt_JPEG/DSC02553.jpeg",
+    "https://ldb-phinf.pstatic.net/20231213_86/17024745489602xAk5_JPEG/IMG_3192.jpeg",
+    "https://ldb-phinf.pstatic.net/20241217_236/1734447536941pEBhi_JPEG/DSC03079.jpeg",
+    "https://ldb-phinf.pstatic.net/20231213_4/1702474544226QdtzL_JPEG/DSC02581.jpeg",
+    "https://ldb-phinf.pstatic.net/20231213_76/1702474544602Abio2_JPEG/DSC02347.jpeg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA5MTRfMjg1/MDAxNzg5MzUwODUzNTI1.BSB9TI9bbhz-ZpSY2uvgWvdJ_0bxDA1I8fK0X83uEGog.Rn1Lqbp_lx901yEYpTMFdZKtw183iRBsPQ19NpFapNAg.JPEG/FF13240E-0C8B-4E05-8665-AC2B6B521A6D.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjExMDFfMjU5/MDAxNzkzNDk3NzkyNTc5.lMzAxAD_BBFAs7odYtsyXt7V5W-YBEeVAgeymOK1uNYg.fj_fekREUfU0Ya0wx3S_L6d5j7XftjEJhLULMu_HeLYg.JPEG/1F23A135-89AA-4C1B-A1E6-F7712D8E10B7.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjExMDdfMzQg/MDAxNzk0MDM2NzU1OTQ4.5U98howOO7SjkoDZlekb4zIczU71qQlNK-YPWqkxsoAg.cq2DdOQL73hFrEJ6S93C79u9DLfY4FQX5GQgdbdkOz4g.JPEG/20261107_163059.jpg.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjAyMTJfMzAg/MDAxNzcwOTAyMjM3ODcx.bgLm07tHEo7v6YIG2V4jl7Qc6o6L4aXEgm9yHH9vmUQg.tMfTvjvvNJN_XOoovp6Xn0UHjq2K6WECMhbI3FGqquAg.JPEG/BE130541-C9B8-4541-B91A-A3F40F9730C1.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjAyMTJfMjk0/MDAxNzcwODcwNTQwNzAx.7dhV4eb_QH880UvM8UBywIv-qCRmHOY0cVTyRVDADpYg.VmYpdMsJ02UdmQJnNwMFmPZXFkds8J29nnhIxnJpHnMg.JPEG/6636B033-581A-4130-80F1-686572439EC4.jpeg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "🥰 포장도 고급스럽고 꽃다발 디자인도 너무 예쁘게 만들어주시는데 꽃도 싱싱해서 선물하는 사람도 받는 사람도 기분 좋아집니다"
+    },
+    {
+     "snippet": "꽃다발이 감각적이고 자연스럽게 잘 어우러져 있어 선물하기에도 좋을 것 같아요."
+    },
+    {
+     "snippet": "여자친구가 좋아해서 꾸준히 여기서 꽃을 구매하고 있어요."
+    }
+   ],
+   "talktalk_link": "http://talk.naver.com/w5y9zr?frm=pnmb",
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/6/bizes/984534",
+   "gps_coordinates": {
+    "latitude": 37.5603036,
+    "longitude": 127.034811
+   }
+  },
+  {
+   "title": "블레스유플라워",
+   "place_id": "19997252",
+   "link": "https://map.naver.com/p/entry/place/19997252",
+   "type": "꽃집,꽃배달",
+   "rating": 4.64,
+   "reviews": 578,
+   "coupon": "Americano Free 쿠폰",
+   "address": "서울 강남구 청담동",
+   "road_address": "압구정로72길 10 1층 블레스유플라워",
+   "lot_address": "청담동 81-11",
+   "distance": "7.4km",
+   "phone": "0507-1427-8077",
+   "open_state": "24시간 영업",
+   "hours": "연중무휴",
+   "naver_pay": true,
+   "thumbnail": "https://ldb-phinf.pstatic.net/20261103_278/1793666011072QONrM_JPEG/IMG_2557.jpg",
+   "image_count": 73,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20261103_278/1793666011072QONrM_JPEG/IMG_2557.jpg",
+    "https://ldb-phinf.pstatic.net/20250316_152/17420575568208JNgr_JPEG/72A026CC-C6C6-4C6B-A10F-99A2CEB2FE41.jpeg",
+    "https://ldb-phinf.pstatic.net/20261103_1/1793666011253YsEKk_JPEG/IMG_2548.jpg",
+    "https://ldb-phinf.pstatic.net/20231218_22/1702868910947NohKz_JPEG/IMG_1091.jpeg",
+    "https://ldb-phinf.pstatic.net/20261103_138/1793666010526N9PSe_JPEG/IMG_9640.jpg",
+    "https://ldb-phinf.pstatic.net/20220828_119/1661660836341yc3DC_JPEG/4DABF155-5635-4E57-8931-966DB6AB21A1.jpeg",
+    "https://ldb-phinf.pstatic.net/20240925_45/1727219471609Mcbgj_JPEG/IMG_4923.jpeg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTA0MDlfMTY1/MDAxNzQ0MTY0MzMxMTAx.J8pOoh6008P97Je0jPrBcIeKPRW2l9Oe6KAnC7kgpG8g.PZV3UYFE-tKatpu3vwW3xW4xs31IH1SXmqJN6flUlIwg.JPEG/BD383301-47B4-4E4C-A958-B45A205D23D3.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTA4MzFfNjkg/MDAxNzU2NjM4ODc2ODc3.A0mqUC4mTZgdYmpGIDtw0BIN8w0nfxXtEOrkvQq70JYg.s3mJNuSr6hqLUEscL7ZVj2iyJI7Rl7QXxk2NiPV-Uq0g.JPEG/Screenshot_20250831_195301_Instagram.jpg.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjEwMDFfMjU0/MDAxNzkwODQ3NTIzMjU0.SGdO7glhkbiLwReGuIYqB4507s3-T4uVzlvsafxsdl4g.91oH8dfGImwKu5bD6QWeefK1-gXmkO1gUULnRLymFfkg.JPEG/1790847410750.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNDEyMzFfMTE1/MDAxNzM1NjQ1MDUzNzk3.mebLhh_1Lmka6DSWnS22sN2kPybbKWBrVCD5O_ase3gg.Djwv7OvjxhpWKV7QmudWjbumKG0Y6gZo47etKH83vwMg.JPEG/FB6F9090-5845-48E8-B86C-1DD0B04C5320.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA1MTBfMjg4/MDAxNzc4MzkxNjk2NDc4.FtPSVqCHYSkx8O874w0mtql45UaTN8uuYvr-oiToknYg.UDjSlajeNtFLrLcK0OuOHFEDOvO_qNwX7uyVo58HaDsg.JPEG/80D47889-B447-4BF5-8B64-73B9E056715D.jpeg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "꽃을 좋아하는 저 덕분에 꽃이 좋아졌다는 친한친구의 생일을 맞아 준비했는데 당일전날 예약멘트로 꽃이름까지두 아니고 빈티지하면서 예쁜 느낌만 말해드렸는데 이렇게 풍성하고 정성스럽게 포장해두셨어서 보자마자 너가 내가 예약한 친구구나 했어요"
+    },
+    {
+     "snippet": "오전에 급하게 전화드리고 갔는데 너무맘에드는 독주회 꽃다발을 선물할수있게 해주셔서 고맙습니다"
+    },
+    {
+     "snippet": "☺️ 대전에서 미리 네이버로 원하는 꽃과 색상 요청 드렸는데 기대 이상 만족스럽게 해주셔서 감동이였습니다"
+    }
+   ],
+   "talktalk_link": "http://talk.naver.com/wc1jst?frm=pnmb",
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/6/bizes/247843",
+   "gps_coordinates": {
+    "latitude": 37.5258558,
+    "longitude": 127.0449681
+   }
+  },
+  {
+   "title": "이솝우화플라워",
+   "place_id": "1680956702",
+   "link": "https://map.naver.com/p/entry/place/1680956702",
+   "type": "꽃집,꽃배달",
+   "reviews": 115,
+   "address": "서울 동대문구 장안동",
+   "road_address": "천호대로91길 28 1층 103호",
+   "lot_address": "장안동 453-15",
+   "distance": "8.0km",
+   "phone": "0507-1386-4707",
+   "open_state": "24시간 영업",
+   "thumbnail": "https://ldb-phinf.pstatic.net/20260727_51/1785148097629UQYuX_JPEG/%B2%C9%B9%D9%B1%B8%B4%CF_%28%BB%F9%C7%C3%29.jpg",
+   "image_count": 120,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20260727_51/1785148097629UQYuX_JPEG/%B2%C9%B9%D9%B1%B8%B4%CF_%28%BB%F9%C7%C3%29.jpg",
+    "https://ldb-phinf.pstatic.net/20250728_245/1753661097607wEuEB_JPEG/7%BF%F9_5%C1%D6_%B2%C9%BB%E7_%C1%F8.jpg",
+    "https://ldb-phinf.pstatic.net/20260312_263/1773301289388tGnIT_PNG/%B2%C9%C1%FD_%B0%A3%C6%C7%B0%C7.png",
+    "https://ldb-phinf.pstatic.net/20250226_280/17404957128818BkNS_JPEG/%B7%CE%B0%ED%28%C3%A2%B9%AE%29.jpg",
+    "https://ldb-phinf.pstatic.net/20250929_272/17591050896456YXv0_JPEG/9%BF%F9_4%C1%D6_%BB%E7%C1%F8.jpg",
+    "https://ldb-phinf.pstatic.net/20250929_72/1759105089539Ej8P2_JPEG/10%BF%F9_1%C1%D6_%BB%E7%C1%F81.jpg",
+    "https://ldb-phinf.pstatic.net/20250929_57/1759105089531T01JQ_JPEG/10%BF%F9_1%C1%D6_%BB%E7%C1%F82.jpg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA5MTNfMzcg/MDAxNzg5Mjc0MDk4MDQy.5Nh7JAdJW_0M-L7t_WButCxWQ0NJFSrCzSUS286-3tMg.feycbzOYuNQ7ayaahsYgbyr2zHX4o0nw7hMi2bcqxgYg.JPEG/IMG_4125.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjAyMjZfMTEz/MDAxNzcyMDk1MjQzNTk5.Ajg07Cjt8E_k2_SYhl_gQUwWaHAhKfRrsGghUDaDpdcg.Yd4mNa7PUrVHiroFRMFp_kSPC9rNFfM25KseDhp71mQg.JPEG/IMG_7906.jpeg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "일요일 꽃집 모두 문 닫았는데 이곳은 무인이고 365일 열러 있어서 사장님 아이디어도 좋네요.",
+     "snippet_highlighted_words": [
+      "꽃집"
+     ]
+    },
+    {
+     "snippet": "꽃이 예쁘고 싱싱해요"
+    },
+    {
+     "snippet": "다른 꽃집들 보다 훨씬 싼 가격에 큼직하고 싱싱한 꽃들이 많이 있어서 ㅜㅜ",
+     "snippet_highlighted_words": [
+      "꽃집"
+     ]
+    }
+   ],
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/13/bizes/1064082",
+   "gps_coordinates": {
+    "latitude": 37.5628385,
+    "longitude": 127.069335
+   }
+  },
+  {
+   "title": "텁 도산점",
+   "place_id": "1922458696",
+   "link": "https://map.naver.com/p/entry/place/1922458696",
+   "type": "꽃집,꽃배달",
+   "reviews": 38,
+   "address": "서울 강남구 신사동",
+   "road_address": "압구정로46길 32 1층",
+   "lot_address": "신사동 644-22",
+   "distance": "6.8km",
+   "open_state": "24시간 영업",
+   "hours": "연중무휴",
+   "thumbnail": "https://ldb-phinf.pstatic.net/20251226_88/176671769901346Nak_PNG/%B6%F3%C1%F6%C5%D3%B9%E9_%C0%CE%BD%BA%C5%B8_%BE%F7%B7%CE%B5%E5_%B4%EB%C1%F6_1.png",
+   "image_count": 15,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20251226_88/176671769901346Nak_PNG/%B6%F3%C1%F6%C5%D3%B9%E9_%C0%CE%BD%BA%C5%B8_%BE%F7%B7%CE%B5%E5_%B4%EB%C1%F6_1.png",
+    "https://ldb-phinf.pstatic.net/20251226_75/1766718026068LsUu3_JPEG/KakaoTalk_20251226_115920793_03.jpg",
+    "https://ldb-phinf.pstatic.net/20251226_111/1766717842372yG09v_JPEG/KakaoTalk_20251226_115612605_01.jpg",
+    "https://ldb-phinf.pstatic.net/20251226_286/1766717860126RB1YL_PNG/%B0%A1%B9%E6_%BF%B1%BC%AD-01.png",
+    "https://ldb-phinf.pstatic.net/20251226_287/1766718015487fK8Bt_JPEG/KakaoTalk_20251226_115920793.jpg",
+    "https://ldb-phinf.pstatic.net/20251226_100/17667180155524WMCJ_JPEG/KakaoTalk_20251226_115920793_01.jpg",
+    "https://ldb-phinf.pstatic.net/20251226_68/1766717851956QEDQR_JPEG/KakaoTalk_20251226_115612605_02.jpg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTExMDVfNzgg/MDAxNzYyMzI2MTkwMjIz.4Wlg1nKQTyiFA5R8A9qTYyFDYneHAOL94M1hhcM6nOcg.54Pwui1-LI-onqIYVvxLdV5vDVDmADl37HVSFXhI9ugg.JPEG/13850.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA0MThfMTIg/MDAxNzc2NTIwMjY3NzI3.exrLyqKcd6nXmv61xUkbaMxZInhiXQYc9goYjwa7FNMg.ey2hpjR8bjoFxt_2tH0IMpuM2kHrX2iySfpbuIqvSHIg.JPEG/1000170704.jpg.jpg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNDExMjlfMTcx/MDAxNzMyODczODY2MDM4.5MImUL2BS_GgNy9rnGsebEv4rXpuchJKXLr_mloYejgg.gIkw-PExJ9ulAOKD3ayzVfCtCA8OzvWzxwfAT5XCYL8g.JPEG/24B6B1C2-2F8C-4ECC-BEBE-0A4737E6E449.jpeg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "싱싱한 꽃들 가득! 상세후기👇 https://m.blog.naver.com/nenew24/224065688912"
+    },
+    {
+     "snippet": "무인매장이라 꽃 상태가 좋을까 싶었는데 싱싱했고 편하게 꽃 고르기 좋았어요!"
+    },
+    {
+     "snippet": "꽃 종류도 다양하고 싱싱해요!"
+    }
+   ],
+   "gps_coordinates": {
+    "latitude": 37.5265317,
+    "longitude": 127.0360536
+   }
+  },
+  {
+   "title": "르플로럼",
+   "place_id": "1981425044",
+   "link": "https://map.naver.com/p/entry/place/1981425044",
+   "type": "꽃집,꽃배달",
+   "reviews": 202,
+   "coupon": "알림받기 하면 네이버 예약시 10% 할인 쿠폰",
+   "address": "서울 강남구 신사동",
+   "road_address": "언주로165길 7-4 1층 르플로럼",
+   "lot_address": "신사동 624-47",
+   "distance": "6.6km",
+   "phone": "0507-1370-8040",
+   "open_state": "영업 중",
+   "hours": "18:00에 영업 종료",
+   "naver_pay": true,
+   "thumbnail": "https://ldb-phinf.pstatic.net/20260105_62/1767576481865EWs9z_JPEG/KakaoTalk_20260105_102141195.jpg",
+   "image_count": 17,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20260105_62/1767576481865EWs9z_JPEG/KakaoTalk_20260105_102141195.jpg",
+    "https://ldb-phinf.pstatic.net/20231127_217/17010744048595Hw3t_JPEG/KakaoTalk_20231127_173924959_01.jpg",
+    "https://ldb-phinf.pstatic.net/20231127_13/1701074411357tPgoD_JPEG/KakaoTalk_20231127_173924959_02.jpg",
+    "https://naverbooking-phinf.pstatic.net/20260306_36/1772780895705YJmrB_JPEG/image.jpg",
+    "https://naverbooking-phinf.pstatic.net/20260306_101/1772780902087gHTbp_JPEG/image.jpg",
+    "https://naverbooking-phinf.pstatic.net/20260306_5/1772780922544l32f0_JPEG/image.jpg",
+    "https://naverbooking-phinf.pstatic.net/20260306_268/1772780930806MXykq_JPEG/image.jpg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjExMTRfMzEg/MDAxNzk0NjY0Mjg1NTY0.l51ncN8FOfXhdOcL3ac8S4pn2SchTI0nNhERpA49AqMg.7gxkTk7sx1Z1uQaWNJS7B3S7t4XjCSc1Wfbm5sX9oB8g.JPEG/4055BDB1-8E5C-4B45-9DE9-8B63F3C7AD4C.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjExMDJfMjg0/MDAxNzkzNjExMjcxMzIz.Hy2HV5B3gT1nuO89A-kV1XpSvn5B9kikeehcZoiuoZ8g.fGlKyCoikihTbXLyJVjPD3a890Pgv3N-qSUkpkw29vsg.JPEG/314F0FA4-46F7-4FCF-A521-A3B93C36770C.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjEwMTNfNjIg/MDAxNzkxODIyODk0MjY1.t3hA9Ly9Sio-GfTUCvreY8bnpaIq7-8FsDbB1n5shHsg.Br1WBOecCIc3WO2EpAOpUaCEVBmeOglgEkqzI3g3PTwg.JPEG/E0AC8CB8-41AA-4F14-B419-F87EE6027988.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjEwMDRfOTQg/MDAxNzkxMDk4NjA0NjMx.NvNYG_QCyCNIiK8LZ0mnc-gpCQSiQuU0Ihlk86rYNCIg.MnC3vqHoD0DuBew4_0rpaxQ_we2lIOeU5wHO0CUQb2Ig.JPEG/BC87A530-8EA0-47DF-B421-480E24C810FB.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA3MjZfMjY0/MDAxNzg1MDM4NzE3NTkz.Gv7xJuQQ4kXtdOL_rHG6FSPjrsageeFzvlFpIipy3Rog.pYrM4Y-GX_IqB2hT-ju3DY6XpIiYiXGz88F1nzhZF2Eg.JPEG/C8828D88-168C-4AAF-9158-772C10652527.jpeg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "꽃 완성하면 미리 사진도 다양하게 보내주세요!"
+    },
+    {
+     "snippet": "사장님 너무 감각적이시고 친절하셔서 쏘감동.... 소녀같으신 분인데 꽃도 소녀감성으로 골라주심💗 엄마가 예술작품같다네요 ㅎㅎㅎ"
+    },
+    {
+     "snippet": "꽃이 아주 예쁘고 여자친구도 대만족했어요!!"
+    }
+   ],
+   "talktalk_link": "http://talk.naver.com/wa4j2d7?frm=pnmb",
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/13/bizes/1571114",
+   "gps_coordinates": {
+    "latitude": 37.5255795,
+    "longitude": 127.0323078
+   }
+  },
+  {
+   "title": "어템포가든",
+   "place_id": "1447902156",
+   "link": "https://map.naver.com/p/entry/place/1447902156",
+   "type": "꽃집,꽃배달",
+   "rating": 4.95,
+   "reviews": 148,
+   "address": "서울 광진구 화양동",
+   "road_address": "능동로 160 1층",
+   "lot_address": "화양동 39-4",
+   "distance": "8.7km",
+   "phone": "0507-1449-3014",
+   "open_state": "영업 중",
+   "hours": "20:00에 영업 종료",
+   "thumbnail": "https://ldb-phinf.pstatic.net/20261108_270/17940674730618i2rb_JPEG/AE0398D5-A7E8-4E6F-99B2-6D9144C181A0.jpg",
+   "image_count": 81,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20261108_270/17940674730618i2rb_JPEG/AE0398D5-A7E8-4E6F-99B2-6D9144C181A0.jpg",
+    "https://ldb-phinf.pstatic.net/20251014_130/1760379443875PTWGp_JPEG/IMG_7245.jpeg",
+    "https://ldb-phinf.pstatic.net/20261108_294/1794067470428csPg1_JPEG/520323AE-2AE7-4AD9-8DEC-436324142389.jpg",
+    "https://ldb-phinf.pstatic.net/20261108_221/1794067475828rARzg_JPEG/9C42A03B-CF0F-4FAD-B932-FB6D02CF7E51.jpg",
+    "https://ldb-phinf.pstatic.net/20261108_300/1794067475928XRptv_JPEG/IMG_1330.jpg",
+    "https://ldb-phinf.pstatic.net/20261108_49/1794067475066B0shX_JPEG/IMG_0748.jpg",
+    "https://ldb-phinf.pstatic.net/20261108_58/17940674702164NP4f_JPEG/2ABA9B8B-FFDC-4872-B38A-AC2C24D17660.jpg"
+   ],
+   "user_photos": [
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTEwMTdfMjQ4/MDAxNzYwNjgzNjk1MTcy.gMgExerT6D4SLJ58WY2eMwQVZNA9NRrhwFRTOaq6GOsg.ByWPGuR2w44vfbtY7dxHtczhMXchB_dNkRacl2eY12Yg.JPEG/91370273-E978-4C92-869B-63248C2014A4.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA1MTBfMTc0/MDAxNzc4NDA4NTQxOTQ4.j2WwnsPVQfj1vDtm6_l2AwoesFnEq4ZG8QOv2z-Z75Eg.hkYFnGFLj5B_bNq4TOS4xGK1aqoLnnfALCayx4IB4Q4g.JPEG/567AE635-1A79-484A-AD48-26D085840D87.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTEyMjBfMjgg/MDAxNzY2MjM3MzI1MjAy.L1ycC1WLXxZ7uB4f5F3BcsgZ4Y8i3roVapGuBHZV9agg.0kqaxVdwuDmX7llNeucm0MYHS5oS9t-CBYbl5MbCjygg.JPEG/9EFA0E4C-A05B-4C6E-A498-C78C0E8F3831.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNjA1MDhfMjUw/MDAxNzc4MjM1NjQwNjY4.2KWiTGEvIvrJt5xXmi73VLqU51-i-nlGFVSbq3cmnMMg.U_pP28sA-Un9-1pczUsPOAkUVTPhp9l5WbkpLxyHSQ0g.JPEG/C972878A-98D2-4342-AFCD-42E32DCEB1CB.jpeg"
+    },
+    {
+     "thumbnail": "https://pup-review-phinf.pstatic.net/MjAyNTExMDlfMTg0/MDAxNzYyNjczMDk4MzAy.B8H1MogxkMBUxfzhg1A2qJ2SBq6607HHSusTZdrkmF4g.so28T3V4CSmSp2vD6nEZOZZQ8ohcy7ZNpwI7PCzYsoAg.JPEG/20251109_162015.jpg.jpg"
+    }
+   ],
+   "user_reviews": [
+    {
+     "snippet": "사장님이 너무너무 친절하고 독특하고 예쁜 꽃들을 합리적으로 구매할 수 있어서 너무 좋아요!!"
+    },
+    {
+     "snippet": "사진이 실물을 다 못담아서... 꽃이 필요한 날 저뿐만 아니라 남자친구, 경기도에 계신 저희 부모님까지 애용하시는 만큼 넘 감각적이고 예쁜 꽃집이에요.",
+     "snippet_highlighted_words": [
+      "꽃집"
+     ]
+    },
+    {
+     "snippet": "❤️🥰 저만 알고싶은 꽃집인데...너무 맘에 들어서 이런곳은 알려야한다는 마음에 리뷰 남깁니다~",
+     "snippet_highlighted_words": [
+      "꽃집"
+     ]
+    }
+   ],
+   "talktalk_link": "http://talk.naver.com/wr4wpff?frm=pnmb",
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/6/bizes/1080926",
+   "gps_coordinates": {
+    "latitude": 37.5449723,
+    "longitude": 127.0732794
+   }
+  }
+ ],
+ "serpapi_pagination": {
+  "current": 1,
+  "next": "https://serpapi.com/search.json?engine=naver_maps&page=2&query=%EC%84%B1%EC%88%98%EB%8F%99+%EA%BD%83%EC%A7%91",
+  "other_pages": {
+   "2": "https://serpapi.com/search.json?engine=naver_maps&page=2&query=%EC%84%B1%EC%88%98%EB%8F%99+%EA%BD%83%EC%A7%91",
+   "3": "https://serpapi.com/search.json?engine=naver_maps&page=3&query=%EC%84%B1%EC%88%98%EB%8F%99+%EA%BD%83%EC%A7%91",
+   "4": "https://serpapi.com/search.json?engine=naver_maps&page=4&query=%EC%84%B1%EC%88%98%EB%8F%99+%EA%BD%83%EC%A7%91",
+   "5": "https://serpapi.com/search.json?engine=naver_maps&page=5&query=%EC%84%B1%EC%88%98%EB%8F%99+%EA%BD%83%EC%A7%91"
+  }
+ }
+}

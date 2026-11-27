@@ -1,0 +1,46 @@
+spring:
+  application:
+    name: planner-backend
+  config:
+    # 로컬 개발: backend/.env (KEY=value, 따옴표 없이). git에는 올리지 않는다.
+    import: optional:file:.env[.properties]
+
+planner:
+  llm:
+    base-url: ${LLM_BASE_URL:}
+    api-key: ${GMS_API_KEY:}
+    model: ${LLM_MODEL:gpt-6.1-sol}
+    # 모델마다 허용값이 다르다. gpt-6.1-sol: low | medium | high | xhigh
+    reasoning-effort: ${LLM_REASONING_EFFORT:low}
+  serpapi:
+    api-key: ${SERPAPI_API_KEY:}
+    max-calls-per-run: 8
+  agent:
+    max-rounds-per-category: 5
+    max-tool-calls-per-category: 10
+    run-timeout: 90s
+
+management:
+  tracing:
+    sampling:
+      probability: 1.0
+    export:
+      otlp:
+        # Langfuse 키를 넣고 PLANNER_TRACING_ENABLED=true일 때만 내보낸다
+        enabled: ${PLANNER_TRACING_ENABLED:false}
+  opentelemetry:
+    tracing:
+      export:
+        schedule-delay: 1s
+        otlp:
+          endpoint: ${LANGFUSE_BASE_URL:http://localhost}/api/public/otel/v1/traces
+          headers:
+            Authorization: Basic ${LANGFUSE_BASIC_AUTH:}
+  otlp:
+    metrics:
+      export:
+        enabled: false
+  logging:
+    export:
+      otlp:
+        enabled: false

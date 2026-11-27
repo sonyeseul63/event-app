@@ -1,0 +1,784 @@
+{
+ "search_information": {
+  "total_results": 25,
+  "list_type": "place"
+ },
+ "local_results": [
+  {
+   "title": "강남고망고케이크",
+   "place_id": "1144566797",
+   "link": "https://map.naver.com/p/entry/place/1144566797",
+   "type": "케이크전문",
+   "reviews": 2066,
+   "description": "기념일을 더 특별하게 만드는 케이크",
+   "address": "서울 강남구 역삼동",
+   "road_address": "테헤란로4길 32 역삼동우정에쉐르1 1층 102호",
+   "lot_address": "역삼동 826-29 우정에쉐르1",
+   "distance": "9.1km",
+   "phone": "0507-1341-7841",
+   "open_state": "영업 중",
+   "hours": "23:00에 영업 종료",
+   "thumbnail": "https://ldb-phinf.pstatic.net/20250807_85/1754530345187fKhlW_JPEG/IMG_4753.jpeg",
+   "image_count": 78,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20250807_85/1754530345187fKhlW_JPEG/IMG_4753.jpeg",
+    "https://ldb-phinf.pstatic.net/20260427_8/1777216417490UlnPT_JPEG/IMG_0616.jpeg",
+    "https://ldb-phinf.pstatic.net/20260427_28/17772164175894kSa7_JPEG/IMG_0400.jpeg",
+    "https://ldb-phinf.pstatic.net/20260218_204/1771397485646ctK9u_JPEG/IMG_4150.jpeg",
+    "https://ldb-phinf.pstatic.net/20260218_2/17713803548930zXXM_JPEG/93E1BDBD-A88D-4A43-81C2-307E1FC914A3.jpeg",
+    "https://ldb-phinf.pstatic.net/20260218_76/1771397484841cSkTv_JPEG/A649C4CD-77C4-4F28-A7C5-F7A1E98DEBE8.jpeg",
+    "https://ldb-phinf.pstatic.net/20260218_151/1771380357455GrCWw_JPEG/IMG_5428.jpeg"
+   ],
+   "talktalk_link": "http://talk.naver.com/w5x1di?frm=mnmb",
+   "gps_coordinates": {
+    "latitude": 37.4964131,
+    "longitude": 127.0302395
+   }
+  },
+  {
+   "title": "크리미숑",
+   "place_id": "1496552364",
+   "link": "https://map.naver.com/p/entry/place/1496552364",
+   "type": "케이크전문",
+   "reviews": 1270,
+   "description": "당일 예약 가능한 예쁜 레터링 케이크",
+   "address": "서울 서초구 서초동",
+   "road_address": "강남대로 359 도씨에빛2 211호",
+   "lot_address": "서초동 1328-11",
+   "distance": "9.1km",
+   "phone": "0507-1330-7695",
+   "open_state": "영업 중",
+   "hours": "21:00에 영업 종료",
+   "naver_pay": true,
+   "thumbnail": "https://ldb-phinf.pstatic.net/20260323_289/1774224898412hKcPa_JPEG/F02A4FFA-F3DC-40D0-9DDF-912C2CD9C544.jpeg",
+   "image_count": 77,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20260323_289/1774224898412hKcPa_JPEG/F02A4FFA-F3DC-40D0-9DDF-912C2CD9C544.jpeg",
+    "https://ldb-phinf.pstatic.net/20260329_228/1774793781761wvW0k_JPEG/23AEDF77-C2D1-4EAC-B1BC-A0E04C546A80.jpeg",
+    "https://ldb-phinf.pstatic.net/20260329_35/1774793782299tmSh6_JPEG/8D8FFA51-9BDB-4EB4-B7CB-D2C178A312B7.jpeg",
+    "https://ldb-phinf.pstatic.net/20241216_10/1734356218121VYzhR_JPEG/C508C81B-7F02-4286-98DD-0D1EEAA7F65F.jpeg",
+    "https://ldb-phinf.pstatic.net/20230724_221/1690209116929KOQf8_JPEG/9C70658F-EF54-4784-B892-20C3D9499109.jpeg",
+    "https://ldb-phinf.pstatic.net/20260115_108/1768483884031nW8m0_JPEG/1000019237.jpg",
+    "https://ldb-phinf.pstatic.net/20250911_2/1757519638431C4foX_JPEG/1757519556252.jpg"
+   ],
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/6/bizes/753159",
+   "gps_coordinates": {
+    "latitude": 37.4948012,
+    "longitude": 127.0286234
+   }
+  },
+  {
+   "title": "레이지레이디케이크",
+   "place_id": "2058346580",
+   "link": "https://map.naver.com/p/entry/place/2058346580",
+   "type": "케이크전문",
+   "reviews": 862,
+   "description": "쫄깃한 두바이쫀득쿠키의 매력",
+   "address": "서울 강남구 역삼동",
+   "road_address": "테헤란로4길 6 128호 레이지레이디케이크",
+   "lot_address": "역삼동 825-20",
+   "distance": "8.9km",
+   "phone": "02-554-8222",
+   "open_state": "영업 중",
+   "hours": "22:00에 영업 종료",
+   "wheelchair_accessible": true,
+   "thumbnail": "https://ldb-phinf.pstatic.net/20250622_278/1750577909150Gqg9C_JPEG/20250622_162813.jpg",
+   "image_count": 16,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20250622_278/1750577909150Gqg9C_JPEG/20250622_162813.jpg",
+    "https://naverbooking-phinf.pstatic.net/20250708_285/17519706332246QERx_JPEG/20250621_202736.jpg",
+    "https://naverbooking-phinf.pstatic.net/20250708_296/1751970635240AVl5G_JPEG/20250618_143524.jpg",
+    "https://naverbooking-phinf.pstatic.net/20250708_293/1751970635980nGOAu_JPEG/1000057833.jpg",
+    "https://ldb-phinf.pstatic.net/20250622_256/1750577909846kXgD2_JPEG/20250622_163235.jpg",
+    "https://naverbooking-phinf.pstatic.net/20250708_140/1751970635511ES2FQ_JPEG/1000057839.jpg",
+    "https://ldb-phinf.pstatic.net/20250622_180/1750577909500GnPnp_JPEG/20250622_163455.jpg"
+   ],
+   "gps_coordinates": {
+    "latitude": 37.497708,
+    "longitude": 127.0289548
+   }
+  },
+  {
+   "title": "웨스턴챕터 강남점",
+   "place_id": "2087951419",
+   "link": "https://map.naver.com/p/entry/place/2087951419",
+   "type": "케이크전문",
+   "reviews": 1131,
+   "description": "입안 가득 퍼지는 치즈케이크의 풍미",
+   "address": "서울 서초구 서초동",
+   "road_address": "강남대로 455 지하1층 제비112호",
+   "lot_address": "서초동 1303-35",
+   "distance": "8.2km",
+   "phone": "070-7779-1994",
+   "open_state": "영업 중",
+   "hours": "22:00에 영업 종료",
+   "naver_pay": true,
+   "thumbnail": "https://ldb-phinf.pstatic.net/20251215_78/17657732284780s5aW_PNG/crumble_poster-18.png",
+   "image_count": 3,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20251215_78/17657732284780s5aW_PNG/crumble_poster-18.png",
+    "https://ldb-phinf.pstatic.net/20260119_72/1768813418479UtBvk_JPEG/IMG_2700.jpeg",
+    "https://ldb-phinf.pstatic.net/20260119_76/1768813291119wqlQf_JPEG/IMG_5381.jpeg"
+   ],
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/6/bizes/1576237",
+   "gps_coordinates": {
+    "latitude": 37.5029611,
+    "longitude": 127.0247846
+   }
+  },
+  {
+   "title": "케익공방",
+   "place_id": "21617372",
+   "link": "https://map.naver.com/p/entry/place/21617372",
+   "type": "케이크전문",
+   "reviews": 131,
+   "coupon": "주문제작케이크 5% 할인쿠폰",
+   "address": "서울 서초구 서초동",
+   "road_address": "서초대로73길 42 리가스퀘어 1411호",
+   "lot_address": "서초동 1308-26",
+   "distance": "8.3km",
+   "phone": "02-593-0383",
+   "open_state": "영업 중",
+   "hours": "19:00에 영업 종료",
+   "thumbnail": "https://ldb-phinf.pstatic.net/20260706_202/17833198104877mz7G_JPEG/IMG_9884.jpg",
+   "image_count": 107,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20260706_202/17833198104877mz7G_JPEG/IMG_9884.jpg",
+    "https://ldb-phinf.pstatic.net/20260706_207/1783319786939Siitg_JPEG/IMG_9888.jpg",
+    "https://ldb-phinf.pstatic.net/20260706_99/1783319786859MqjVO_JPEG/IMG_9887.jpg",
+    "https://ldb-phinf.pstatic.net/20260706_292/17833197877912sGir_JPEG/IMG_9886.jpg",
+    "https://ldb-phinf.pstatic.net/20260706_184/1783319788354IgVNr_JPEG/IMG_9883.jpg",
+    "https://ldb-phinf.pstatic.net/20260706_197/1783319787874Dilz6_JPEG/IMG_9881.jpg",
+    "https://ldb-phinf.pstatic.net/20260706_148/1783319787711JEPPF_JPEG/IMG_9882.jpg"
+   ],
+   "gps_coordinates": {
+    "latitude": 37.5011535,
+    "longitude": 127.0243481
+   }
+  },
+  {
+   "title": "케익공방 2호점",
+   "place_id": "1536475264",
+   "link": "https://map.naver.com/p/entry/place/1536475264",
+   "type": "카페,디저트",
+   "reviews": 44,
+   "address": "서울 서초구 서초동",
+   "road_address": "사임당로 158 래미안 리더스원 상가 2층226호",
+   "lot_address": "서초동 1755-1",
+   "distance": "9.4km",
+   "open_state": "영업 중",
+   "hours": "20:00에 영업 종료",
+   "thumbnail": "https://ldb-phinf.pstatic.net/20260401_223/1775013108517aAtSM_JPEG/1000041999.jpg",
+   "image_count": 17,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20260401_223/1775013108517aAtSM_JPEG/1000041999.jpg",
+    "https://ldb-phinf.pstatic.net/20260318_169/17738331962362FDRF_JPEG/1000035241.jpg",
+    "https://ldb-phinf.pstatic.net/20260318_150/1773833196373v04rB_JPEG/1000035243.jpg",
+    "https://ldb-phinf.pstatic.net/20251024_127/1761316682371laO7H_JPEG/1000030628.jpg",
+    "https://ldb-phinf.pstatic.net/20251024_263/1761316682539aIcDO_JPEG/1000030631.jpg",
+    "https://ldb-phinf.pstatic.net/20251024_82/1761316682529tf0Si_JPEG/1000030632.jpg",
+    "https://ldb-phinf.pstatic.net/20251024_20/1761316682526ObEUd_JPEG/1000030634.jpg"
+   ],
+   "gps_coordinates": {
+    "latitude": 37.4918547,
+    "longitude": 127.0270203
+   }
+  },
+  {
+   "title": "해피베어데이 강남점",
+   "place_id": "2099144158",
+   "link": "https://map.naver.com/p/entry/place/2099144158",
+   "type": "카페,디저트",
+   "reviews": 169,
+   "address": "서울 강남구 역삼동",
+   "road_address": "강남대로84길 15 2층 203-1호",
+   "lot_address": "역삼동 825-24",
+   "distance": "9.0km",
+   "open_state": "24시간 영업",
+   "hours": "연중무휴",
+   "wheelchair_accessible": true,
+   "naver_pay": true,
+   "thumbnail": "https://ldb-phinf.pstatic.net/20260421_241/1776761432998R2lMd_PNG/%B8%F0%B9%D9%C0%CF%C4%BF%B9%F6.png",
+   "image_count": 6,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20260421_241/1776761432998R2lMd_PNG/%B8%F0%B9%D9%C0%CF%C4%BF%B9%F6.png",
+    "https://ldb-phinf.pstatic.net/20260421_199/1776761433000C7jFe_JPEG/%BA%ED%B7%CE%B1%D7%B8%DE%C0%CE%C4%C6.jpeg",
+    "https://ldb-phinf.pstatic.net/20260423_101/17769271745267RIOf_JPEG/KakaoTalk_Photo_2026-04-23-15-50-23_001.jpeg",
+    "https://ldb-phinf.pstatic.net/20260421_27/1776763857992cL0FL_JPEG/KakaoTalk_Photo_2026-04-21-18-30-10.jpeg",
+    "https://ldb-phinf.pstatic.net/20260421_112/1776763857304gKjBC_JPEG/KakaoTalk_Photo_2026-04-21-18-30-38.jpeg",
+    "https://ldb-phinf.pstatic.net/20260421_214/1776763857373hL4Ci_JPEG/KakaoTalk_Photo_2026-04-21-18-30-20.jpeg"
+   ],
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/6/bizes/1641855",
+   "gps_coordinates": {
+    "latitude": 37.4970041,
+    "longitude": 127.0298544
+   }
+  },
+  {
+   "title": "마이블루투모로우 강남점",
+   "place_id": "1149315406",
+   "link": "https://map.naver.com/p/entry/place/1149315406",
+   "type": "카페,디저트",
+   "rating": 4.92,
+   "reviews": 2355,
+   "description": "당일 예약으로 완성되는 특별한 케이크",
+   "coupon": "포토리뷰 디자인초 2000원 쿠폰",
+   "address": "서울 서초구 반포동",
+   "road_address": "강남대로79길 34 1층 102호",
+   "lot_address": "반포동 739-33",
+   "distance": "7.9km",
+   "phone": "0507-1377-3279",
+   "open_state": "영업 중",
+   "hours": "23:00에 영업 종료",
+   "naver_pay": true,
+   "thumbnail": "https://ldb-phinf.pstatic.net/20260321_260/17740719777279EaQ2_PNG/424163D0-81EB-428D-B6FD-A5B31145D3FE.png",
+   "image_count": 22,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20260321_260/17740719777279EaQ2_PNG/424163D0-81EB-428D-B6FD-A5B31145D3FE.png",
+    "https://ldb-phinf.pstatic.net/20250707_243/1751816871464essb5_JPEG/IMG_2965.jpeg",
+    "https://ldb-phinf.pstatic.net/20250114_258/1736782698271X1zuo_JPEG/%B6%F3%C0%CC%C1%EE.jpg",
+    "https://ldb-phinf.pstatic.net/20250114_222/1736782698120CBgcv_JPEG/%BC%BC%BA%EC%C6%BE.jpg",
+    "https://ldb-phinf.pstatic.net/20250114_57/17367826983816j8WH_JPEG/%BF%A1%C0%CC%C7%CE%C5%A9.jpg",
+    "https://ldb-phinf.pstatic.net/20250114_248/1736782698332B839c_JPEG/%BF%A3%BE%BE%C6%BC%B5%E5%B8%B2.jpg",
+    "https://ldb-phinf.pstatic.net/20250114_125/1736782698442Nseuf_JPEG/%BF%A3%BE%BE%C6%BC%C0%A7%BD%C3.jpg"
+   ],
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/6/bizes/1067988",
+   "gps_coordinates": {
+    "latitude": 37.5046754,
+    "longitude": 127.0223335
+   }
+  },
+  {
+   "title": "쏘스윗 강남",
+   "place_id": "1190604938",
+   "link": "https://map.naver.com/p/entry/place/1190604938",
+   "type": "카페,디저트",
+   "reviews": 705,
+   "description": "맛과 디자인 모두 잡은 레터링 케이크",
+   "coupon": "알림받기 하면 바로 5분 내 완성 / 성냥 쿠폰",
+   "address": "서울 서초구 서초동",
+   "road_address": "강남대로 455 강남태영데시앙루브 지하1층 110호 쏘스윗 강남",
+   "lot_address": "서초동 1303-35",
+   "distance": "8.2km",
+   "phone": "0507-1345-8639",
+   "open_state": "영업 중",
+   "hours": "23:00에 영업 종료",
+   "naver_pay": true,
+   "naver_order": true,
+   "thumbnail": "https://naverbooking-phinf.pstatic.net/20260630_256/1782784846327Rmnah_JPEG/image.jpg",
+   "image_count": 11,
+   "images": [
+    "https://naverbooking-phinf.pstatic.net/20260630_256/1782784846327Rmnah_JPEG/image.jpg",
+    "https://ldb-phinf.pstatic.net/20240701_72/17197627258312cjT7_JPEG/KakaoTalk_20240412_004232486.jpg",
+    "https://ldb-phinf.pstatic.net/20251209_206/1765218457798OqbaY_JPEG/KakaoTalk_Photo_2025-12-09-02-59-23_15_.jpg",
+    "https://ldb-phinf.pstatic.net/20251209_262/17652185376550BnuX_JPEG/KakaoTalk_Photo_2025-12-09-02-59-30_28_.jpg",
+    "https://ldb-phinf.pstatic.net/20251209_46/1765218593413LSev1_JPEG/KakaoTalk_Photo_2025-12-09-02-59-20_11_.jpg",
+    "https://ldb-phinf.pstatic.net/20251209_15/1765218587280hEOfn_JPEG/KakaoTalk_Photo_2025-12-09-02-59-18_08_.jpg",
+    "https://ldb-phinf.pstatic.net/20240701_171/1719762748566se3rY_JPEG/KakaoTalk_20240412_004232486_01.jpg"
+   ],
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/6/bizes/1277362",
+   "gps_coordinates": {
+    "latitude": 37.5028558,
+    "longitude": 127.0245298
+   }
+  },
+  {
+   "title": "스윗써머",
+   "place_id": "1302227398",
+   "link": "https://map.naver.com/p/entry/place/1302227398",
+   "type": "케이크전문",
+   "reviews": 33,
+   "address": "서울 강남구 역삼동",
+   "road_address": "테헤란로19길 23 1층102호",
+   "lot_address": "역삼동 637-28",
+   "distance": "8.7km",
+   "open_state": "영업 중",
+   "hours": "19:00에 영업 종료",
+   "thumbnail": "https://ldb-phinf.pstatic.net/20220326_185/1648230246653fqsKb_JPEG/20220316_134105.jpg",
+   "image_count": 1,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20220326_185/1648230246653fqsKb_JPEG/20220316_134105.jpg"
+   ],
+   "gps_coordinates": {
+    "latitude": 37.5015379,
+    "longitude": 127.0330303
+   }
+  },
+  {
+   "title": "toyo.s cakery",
+   "place_id": "1774702021",
+   "link": "https://map.naver.com/p/entry/place/1774702021",
+   "type": "케이크전문",
+   "reviews": 12,
+   "address": "서울 서초구 서초동",
+   "road_address": "효령로 423 2층 204호",
+   "lot_address": "서초동 1339-2",
+   "distance": "9.7km",
+   "phone": "0507-1343-7550",
+   "open_state": "영업 중",
+   "hours": "20:00에 영업 종료",
+   "thumbnail": "https://ldb-phinf.pstatic.net/20250814_210/1755137059490mkGxf_JPEG/KakaoTalk_20250814_104430591_05.jpg",
+   "image_count": 7,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20250814_210/1755137059490mkGxf_JPEG/KakaoTalk_20250814_104430591_05.jpg",
+    "https://ldb-phinf.pstatic.net/20250814_130/1755137050455G3vnO_JPEG/KakaoTalk_20250814_104430591.jpg",
+    "https://ldb-phinf.pstatic.net/20250814_193/17551371091002rjS6_JPEG/KakaoTalk_20250814_104430591_03.jpg",
+    "https://ldb-phinf.pstatic.net/20250814_88/17551370957120ldkB_JPEG/KakaoTalk_20250814_104430591_09.jpg",
+    "https://ldb-phinf.pstatic.net/20250814_27/1755137083240AemvG_JPEG/KakaoTalk_20250814_104430591_06.jpg",
+    "https://ldb-phinf.pstatic.net/20250814_228/1755137066918oYBib_JPEG/KakaoTalk_20250814_104430591_04.jpg",
+    "https://ldb-phinf.pstatic.net/20241126_10/1732602780738I969r_JPEG/KakaoTalk_20241122_144453268.jpg"
+   ],
+   "gps_coordinates": {
+    "latitude": 37.4893105,
+    "longitude": 127.0299507
+   }
+  },
+  {
+   "title": "달꼬미 논현점",
+   "place_id": "1054536837",
+   "link": "https://map.naver.com/p/entry/place/1054536837",
+   "type": "카페",
+   "reviews": 213,
+   "address": "서울 강남구 논현동",
+   "road_address": "강남대로122길 30-10 1층 달꼬미 논현점",
+   "lot_address": "논현동 167-16",
+   "distance": "7.8km",
+   "phone": "070-4234-3118",
+   "open_state": "영업 중",
+   "hours": "19:00에 영업 종료",
+   "thumbnail": "https://ldb-phinf.pstatic.net/20250421_106/174521687602778R4B_JPEG/KakaoTalk_20250421_152604415_01.jpg",
+   "image_count": 8,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20250421_106/174521687602778R4B_JPEG/KakaoTalk_20250421_152604415_01.jpg",
+    "https://ldb-phinf.pstatic.net/20250421_61/1745216870081H56o9_JPEG/KakaoTalk_20250421_152640746.jpg",
+    "https://ldb-phinf.pstatic.net/20250421_3/1745216864735G18Y7_JPEG/KakaoTalk_20250421_152604415_02.jpg",
+    "https://ldb-phinf.pstatic.net/20230606_156/1686033113084gUIem_JPEG/KakaoTalk_20230606_153101263.jpg",
+    "https://ldb-phinf.pstatic.net/20230606_209/1686033118080PzO5c_JPEG/KakaoTalk_20230606_153101263_01.jpg",
+    "https://ldb-phinf.pstatic.net/20211117_243/1637119718697UOFVr_JPEG/KakaoTalk_20211103_154210520.jpg",
+    "https://ldb-phinf.pstatic.net/20230606_96/1686036073232nEViY_JPEG/KakaoTalk_20230606_161639973.jpg"
+   ],
+   "gps_coordinates": {
+    "latitude": 37.5078081,
+    "longitude": 127.025677
+   }
+  },
+  {
+   "title": "디플로라 케이크",
+   "place_id": "36620358",
+   "link": "https://map.naver.com/p/entry/place/36620358",
+   "type": "케이크전문",
+   "reviews": 62,
+   "description": "상담부터 제작까지 완벽한 맞춤 서비스",
+   "address": "서울 강남구 역삼동",
+   "road_address": "봉은사로26길 28 1층",
+   "lot_address": "역삼동 608-13",
+   "distance": "8.4km",
+   "phone": "0507-1490-5891",
+   "open_state": "영업 중",
+   "hours": "19:00에 영업 종료",
+   "thumbnail": "https://ldb-phinf.pstatic.net/20260612_54/1781248585948GMge0_JPEG/C2664555-1401-4BF3-86D9-6452D012B8AD.jpg",
+   "image_count": 110,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20260612_54/1781248585948GMge0_JPEG/C2664555-1401-4BF3-86D9-6452D012B8AD.jpg",
+    "https://ldb-phinf.pstatic.net/20260422_293/1776852396750lKvjv_JPEG/73330958-89E3-48BF-81EB-0237F7ED50ED.jpeg",
+    "https://ldb-phinf.pstatic.net/20260612_135/1781248332228Q9SC2_JPEG/175B1E96-AE4C-43F6-95D3-2E34239C763B.jpg",
+    "https://ldb-phinf.pstatic.net/20260612_229/1781248392989WAbdL_JPEG/2386B0F7-64F2-4CEB-9A4E-E856E261AD6B.jpg",
+    "https://ldb-phinf.pstatic.net/20260612_254/1781248344259Cr7hX_JPEG/CBA427F3-7049-45F5-8F78-3D81E7E64854.jpg",
+    "https://ldb-phinf.pstatic.net/20260422_45/1776852260277NxRbv_JPEG/663023AB-28A5-4BBB-8A24-D1B6CCA2904F.jpeg",
+    "https://ldb-phinf.pstatic.net/20260612_200/1781248586356BWQlW_JPEG/IMG_4647.jpg"
+   ],
+   "gps_coordinates": {
+    "latitude": 37.5052547,
+    "longitude": 127.0337408
+   }
+  },
+  {
+   "title": "달콤한인생",
+   "place_id": "1880270809",
+   "link": "https://map.naver.com/p/entry/place/1880270809",
+   "type": "베이커리",
+   "reviews": 361,
+   "description": "커스텀 디자인으로 나만의 추억 만들기",
+   "address": "서울 강남구 역삼동",
+   "road_address": "테헤란로14길 31 1층 달콤한인생 주황색어닝",
+   "lot_address": "역삼동 741-7",
+   "distance": "9.1km",
+   "phone": "0507-1399-8184",
+   "open_state": "영업 중",
+   "hours": "19:00에 영업 종료",
+   "thumbnail": "https://ldb-phinf.pstatic.net/20231112_209/1699800996557maMFY_JPEG/IMG_7847.jpeg",
+   "image_count": 6,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20231112_209/1699800996557maMFY_JPEG/IMG_7847.jpeg",
+    "https://ldb-phinf.pstatic.net/20231112_284/1699800929219VO558_JPEG/%C1%A6%B8%F1_%BE%F8%B4%C2_%BE%C6%C6%AE%BF%F6%C5%A9.jpeg",
+    "https://ldb-phinf.pstatic.net/20231112_61/1699800929793lt1Ob_JPEG/IMG_4012.jpeg",
+    "https://ldb-phinf.pstatic.net/20210521_44/1621582654522WXUdc_JPEG/kQCMaYSb1WbyNE5bLNGyNngR.jpeg.jpg",
+    "https://ldb-phinf.pstatic.net/20210521_253/1621582673093aScBS_JPEG/yehZiaHM0czDs_oUW9MubTfu.jpeg.jpg",
+    "https://ldb-phinf.pstatic.net/20200421_278/1587448481428tdFM5_JPEG/SwS2h3D0Q08faZVzHTFS9SoW.jpeg.jpg"
+   ],
+   "gps_coordinates": {
+    "latitude": 37.497354,
+    "longitude": 127.0339273
+   }
+  },
+  {
+   "title": "달달케이크",
+   "place_id": "2076054751",
+   "link": "https://map.naver.com/p/entry/place/2076054751",
+   "type": "케이크전문",
+   "reviews": 1,
+   "address": "서울 강남구 논현동",
+   "road_address": "봉은사로21길 34 204호",
+   "lot_address": "논현동 177-16",
+   "distance": "7.9km",
+   "phone": "0503-7154-5487",
+   "open_state": "영업 중",
+   "hours": "23:30에 라스트오더",
+   "thumbnail": "https://ldb-phinf.pstatic.net/20261028_181/1793121861014bL6eL_JPEG/KakaoTalk_20261028_022328738.jpg",
+   "image_count": 5,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20261028_181/1793121861014bL6eL_JPEG/KakaoTalk_20261028_022328738.jpg",
+    "https://ldb-phinf.pstatic.net/20261028_2/1793119192571XqIQ8_JPEG/KakaoTalk_20261028_013759341.jpg",
+    "https://ldb-phinf.pstatic.net/20261028_179/1793119099761q0Qvv_JPEG/KakaoTalk_20261028_013741962.jpg",
+    "https://ldb-phinf.pstatic.net/20261028_266/1793119192565w4nPn_JPEG/KakaoTalk_20261028_013847731.jpg",
+    "https://ldb-phinf.pstatic.net/20261028_54/1793118756235NzH7R_JPEG/KakaoTalk_20261028_013048188.jpg"
+   ],
+   "gps_coordinates": {
+    "latitude": 37.5087228,
+    "longitude": 127.0302114
+   }
+  },
+  {
+   "title": "크로하우스 강남논현점",
+   "place_id": "2074262666",
+   "link": "https://map.naver.com/p/entry/place/2074262666",
+   "type": "케이크전문",
+   "reviews": 3247,
+   "description": "당일 예약으로 완성하는 깜짝 이벤트",
+   "coupon": "알림받기 하면 선물쿠폰!!잊지마세요!쿠폰! 쿠폰",
+   "address": "서울 강남구 논현동",
+   "road_address": "강남대로120길 13 4층",
+   "lot_address": "논현동 167-28",
+   "distance": "7.8km",
+   "phone": "0507-1408-9274",
+   "open_state": "영업 중",
+   "hours": "21:00에 영업 종료",
+   "naver_pay": true,
+   "thumbnail": "https://ldb-phinf.pstatic.net/20261120_146/1795151137494r3qiy_JPEG/107.jpg",
+   "image_count": 120,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20261120_146/1795151137494r3qiy_JPEG/107.jpg",
+    "https://ldb-phinf.pstatic.net/20261120_277/1795151137194n4nuJ_JPEG/103.jpg",
+    "https://ldb-phinf.pstatic.net/20261120_230/1795151137413UbpwR_JPEG/66.jpg",
+    "https://ldb-phinf.pstatic.net/20261120_45/1795151137295KGDJI_JPEG/100.jpg",
+    "https://ldb-phinf.pstatic.net/20261120_137/1795151137324WYoqE_JPEG/101.jpg",
+    "https://ldb-phinf.pstatic.net/20261120_222/1795151137402eEmXr_JPEG/102.jpg",
+    "https://ldb-phinf.pstatic.net/20261120_200/17951511375865erzh_JPEG/104.jpg"
+   ],
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/6/bizes/1488147",
+   "gps_coordinates": {
+    "latitude": 37.5072411,
+    "longitude": 127.0245226
+   }
+  },
+  {
+   "title": "감정선프로젝트 베이킹 강남점",
+   "place_id": "1805835469",
+   "link": "https://map.naver.com/p/entry/place/1805835469",
+   "type": "공방",
+   "rating": 4.9,
+   "reviews": 3323,
+   "coupon": "네이버 예약시 카카오맵<사진리뷰>초코펜증정 쿠폰 외",
+   "address": "서울 강남구 논현동",
+   "road_address": "강남대로114길 25 지하1층 1-1호",
+   "lot_address": "논현동 184-16",
+   "distance": "7.9km",
+   "open_state": "영업 중",
+   "hours": "19:00에 영업 종료",
+   "naver_pay": true,
+   "thumbnail": "https://ldb-phinf.pstatic.net/20251117_31/17633583989741ynbD_JPEG/IMG_9032.jpeg",
+   "image_count": 112,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20251117_31/17633583989741ynbD_JPEG/IMG_9032.jpeg",
+    "https://naverbooking-phinf.pstatic.net/20251228_226/1766917445973a4nSE_JPEG/KakaoTalk_20251228_190936571.jpg",
+    "https://ldb-phinf.pstatic.net/20261117_300/1794912547728BpLnh_JPEG/IMG_5911.jpg",
+    "https://ldb-phinf.pstatic.net/20261117_83/1794912547701VcVzA_JPEG/IMG_5908.jpg",
+    "https://ldb-phinf.pstatic.net/20261117_251/17949125476335iGMP_JPEG/IMG_5906.jpg",
+    "https://ldb-phinf.pstatic.net/20251114_59/1763050029784JJtnq_JPEG/IMG_8628.jpeg",
+    "https://ldb-phinf.pstatic.net/20261117_104/1794912547147WQgFt_JPEG/IMG_5895.jpg"
+   ],
+   "talktalk_link": "http://talk.naver.com/w5vr1y?frm=mnmb",
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/6/bizes/1208506",
+   "gps_coordinates": {
+    "latitude": 37.5062745,
+    "longitude": 127.0263324
+   }
+  },
+  {
+   "title": "썬플라워베이크샵 양재점",
+   "place_id": "1485425077",
+   "link": "https://map.naver.com/p/entry/place/1485425077",
+   "type": "카페,디저트",
+   "rating": 4.83,
+   "reviews": 597,
+   "description": "특별한 날을 위한 홀케이크",
+   "coupon": "알림받기 하면 리뷰작성시 플레인스콘 증정 쿠폰",
+   "address": "서울 강남구 도곡동",
+   "road_address": "남부순환로359길 37 1층",
+   "lot_address": "도곡동 950-3",
+   "distance": "10km",
+   "phone": "0507-1383-2223",
+   "open_state": "영업 중",
+   "hours": "18:30에 영업 종료",
+   "naver_pay": true,
+   "thumbnail": "https://ldb-phinf.pstatic.net/20261120_49/1795139729890cPBoC_JPEG/68541.jpg",
+   "image_count": 64,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20261120_49/1795139729890cPBoC_JPEG/68541.jpg",
+    "https://ldb-phinf.pstatic.net/20261120_230/1795139725800NSd3x_JPEG/68551.jpg",
+    "https://ldb-phinf.pstatic.net/20261120_104/1795139730079he7Eu_JPEG/68564.jpg",
+    "https://ldb-phinf.pstatic.net/20261014_22/1791933667686F2i17_JPEG/62535.jpg",
+    "https://ldb-phinf.pstatic.net/20261014_57/1791933711806Fe5DL_JPEG/59701.jpg",
+    "https://ldb-phinf.pstatic.net/20261014_273/17919336680421YU4F_JPEG/62540.jpg",
+    "https://ldb-phinf.pstatic.net/20261014_95/1791933667300dJwww_JPEG/62541.jpg"
+   ],
+   "talktalk_link": "http://talk.naver.com/we1v52b?frm=mnmb",
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/6/bizes/1527047",
+   "gps_coordinates": {
+    "latitude": 37.4871171,
+    "longitude": 127.0353924
+   }
+  },
+  {
+   "title": "챱챱케이크 강남본점",
+   "place_id": "1322840270",
+   "link": "https://map.naver.com/p/entry/place/1322840270",
+   "type": "케이크전문",
+   "reviews": 4448,
+   "description": "신선한 과일이 가득한 산도의 매력",
+   "address": "서울 서초구 서초동",
+   "road_address": "서초중앙로 110 104호 1층",
+   "lot_address": "서초동 1656-4",
+   "distance": "8.9km",
+   "phone": "0507-1406-8646",
+   "open_state": "영업 중",
+   "hours": "20:55에 라스트오더",
+   "naver_pay": true,
+   "thumbnail": "https://ldb-phinf.pstatic.net/20260510_46/1778369757468nWNBK_JPEG/IMG_5479.jpg",
+   "image_count": 56,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20260510_46/1778369757468nWNBK_JPEG/IMG_5479.jpg",
+    "https://ldb-phinf.pstatic.net/20261118_202/1795006528810xBkiP_JPEG/IMG_0807.jpg",
+    "https://ldb-phinf.pstatic.net/20260810_176/1786323549754oRyaL_JPEG/IMG_4857.jpg",
+    "https://ldb-phinf.pstatic.net/20260810_81/1786323549504Navst_JPEG/IMG_4802.jpg",
+    "https://ldb-phinf.pstatic.net/20260417_90/1776387805552GAMP8_JPEG/copy_9D1D9486-E5EE-4573-8F8B-98E80ED1E86D.jpeg",
+    "https://naverbooking-phinf.pstatic.net/20260504_249/1777857913487foWoL_JPEG/image.jpg",
+    "https://naverbooking-phinf.pstatic.net/20260504_213/1777857913888THi3N_JPEG/image.jpg"
+   ],
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/6/bizes/814169",
+   "gps_coordinates": {
+    "latitude": 37.4915323,
+    "longitude": 127.0142896
+   }
+  },
+  {
+   "title": "원더케이크",
+   "place_id": "1245487547",
+   "link": "https://map.naver.com/p/entry/place/1245487547",
+   "type": "케이크전문",
+   "reviews": 68,
+   "description": "친절함으로 완성된 특별한 케이크",
+   "address": "서울 서초구 서초동",
+   "road_address": "효령로53길 18 석탑 오피스텔 103호",
+   "lot_address": "서초동 1588-7",
+   "distance": "9.6km",
+   "phone": "0507-1361-3452",
+   "open_state": "영업 중",
+   "hours": "20:00에 영업 종료",
+   "naver_pay": true,
+   "thumbnail": "https://naverbooking-phinf.pstatic.net/20260419_173/1776594932447hhOhk_PNG/image.png",
+   "image_count": 27,
+   "images": [
+    "https://naverbooking-phinf.pstatic.net/20260419_173/1776594932447hhOhk_PNG/image.png",
+    "https://ldb-phinf.pstatic.net/20241023_296/1729693710632YCBG1_JPEG/KakaoTalk_20241023_232712287_04.jpg",
+    "https://ldb-phinf.pstatic.net/20260225_25/1772024275687cud36_JPEG/KakaoTalk_20260225_213617876_01.jpg",
+    "https://ldb-phinf.pstatic.net/20241230_169/17354876270785GUAx_JPEG/KakaoTalk_20241230_005255019.jpg",
+    "https://ldb-phinf.pstatic.net/20241023_239/1729693672803JUKkI_JPEG/KakaoTalk_20241023_232712287_03.jpg",
+    "https://ldb-phinf.pstatic.net/20241023_25/17296936728154PIjL_JPEG/KakaoTalk_20241023_232712287.jpg",
+    "https://ldb-phinf.pstatic.net/20241024_268/17296967269709t9z8_JPEG/KakaoTalk_20241023_234020016.jpg"
+   ],
+   "talktalk_link": "http://talk.naver.com/wcdjpu7?frm=mnmb",
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/6/bizes/1047335",
+   "gps_coordinates": {
+    "latitude": 37.485514,
+    "longitude": 127.0139854
+   }
+  },
+  {
+   "title": "백록담미니픽",
+   "place_id": "2042904503",
+   "link": "https://map.naver.com/p/entry/place/2042904503",
+   "type": "베이커리",
+   "address": "서울 서초구 양재동",
+   "road_address": "강남대로 224 제지하층 제에이-18호",
+   "lot_address": "양재동 12-10",
+   "distance": "10km",
+   "phone": "0507-1322-1969",
+   "open_state": "24시간 영업",
+   "hours": "연중무휴",
+   "thumbnail": "https://ldb-phinf.pstatic.net/20261001_21/1790826682849m1cXg_JPEG/1790826664264.jpg",
+   "image_count": 1,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20261001_21/1790826682849m1cXg_JPEG/1790826664264.jpg"
+   ],
+   "gps_coordinates": {
+    "latitude": 37.4840443,
+    "longitude": 127.0351243
+   }
+  },
+  {
+   "title": "오뮤케이크",
+   "place_id": "1163934736",
+   "link": "https://map.naver.com/p/entry/place/1163934736",
+   "type": "케이크전문",
+   "reviews": 36,
+   "description": "맛과 디자인 모두 잡은 레터링 케이크",
+   "address": "서울 서초구 반포동",
+   "road_address": "신반포로 326-13 102호",
+   "lot_address": "반포동 705-7",
+   "distance": "7.3km",
+   "phone": "0507-1365-1620",
+   "open_state": "영업 중",
+   "hours": "19:00에 영업 종료",
+   "thumbnail": "https://ldb-phinf.pstatic.net/20260727_208/1785132394499sxR0h_JPEG/%C1%A6%B8%F1_%BE%F8%C0%BD-2_%BA%B9%BB%E7.jpg",
+   "image_count": 3,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20260727_208/1785132394499sxR0h_JPEG/%C1%A6%B8%F1_%BE%F8%C0%BD-2_%BA%B9%BB%E7.jpg",
+    "https://ldb-phinf.pstatic.net/20260727_26/1785132061638n51q8_JPEG/IMG_7274.jpg",
+    "https://ldb-phinf.pstatic.net/20260708_140/1783438165327PbpUV_JPEG/%BF%C0%B9%C2%C4%C9%C0%CC%C5%A9_%B8%C0%BE%C8%B3%BB.jpg"
+   ],
+   "gps_coordinates": {
+    "latitude": 37.5098809,
+    "longitude": 127.0197964
+   }
+  },
+  {
+   "title": "골딜리셔스케이크",
+   "place_id": "2061200910",
+   "link": "https://map.naver.com/p/entry/place/2061200910",
+   "type": "케이크전문",
+   "rating": 5.0,
+   "reviews": 119,
+   "description": "밸런스 좋은 맛의 조화로운 케이크",
+   "address": "서울 서초구 서초동",
+   "road_address": "사임당로18길 19 1층",
+   "lot_address": "서초동 1629-38",
+   "distance": "9.4km",
+   "phone": "0507-1317-8469",
+   "open_state": "영업 중",
+   "hours": "18:00에 영업 종료",
+   "thumbnail": "https://ldb-phinf.pstatic.net/20260323_35/1774192156781Px8CG_JPEG/74B07478.jpeg",
+   "image_count": 120,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20260323_35/1774192156781Px8CG_JPEG/74B07478.jpeg",
+    "https://ldb-phinf.pstatic.net/20261025_145/17928969362432Xydv_JPEG/FD551567-1FBC-4B83-96AF-75F50AB7F4E9-51118-000006283FB9465A.jpg",
+    "https://ldb-phinf.pstatic.net/20260714_117/1783956048235sLVL5_JPEG/6356D404-85FF-481C-A0C4-2FD5165ADB97-2984-0000007A36FDD432.jpg",
+    "https://ldb-phinf.pstatic.net/20261102_269/1793622357700gax1p_JPEG/8C523D2C-1C1F-4026-B49F-B5AEF6F96391-7812-000012FB7867F4B0.jpg",
+    "https://ldb-phinf.pstatic.net/20261102_14/1793622454790BKf9u_JPEG/38505027-BF17-4446-A71B-9C21CD8C7AEB-66473-0000101C470604A1.jpg",
+    "https://ldb-phinf.pstatic.net/20261102_219/17936224159170JmYt_JPEG/8E01E903-643E-4FC0-96D7-1774F956C31C-68326-000010413445B640.jpg",
+    "https://ldb-phinf.pstatic.net/20260930_6/17907502141540TVa3_JPEG/A3BABD74-A716-4D2F-BFBF-F5847E34027A-41967-000005FBBC9EFF54.jpg"
+   ],
+   "talktalk_link": "http://talk.naver.com/wjaqhem?frm=mnmb",
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/6/bizes/1646757",
+   "gps_coordinates": {
+    "latitude": 37.4888907,
+    "longitude": 127.0193367
+   }
+  },
+  {
+   "title": "파티풀",
+   "place_id": "37929377",
+   "link": "https://map.naver.com/p/entry/place/37929377",
+   "type": "케이크전문",
+   "rating": 4.9,
+   "reviews": 1480,
+   "description": "기념일 선물로 딱 좋은 도시락 케이크",
+   "coupon": "알림받기 하면 랜덤 모양초!(리뷰 작성시) 쿠폰",
+   "address": "서울 강남구 논현동",
+   "road_address": "언주로 620 현대인텔렉스 지하1층",
+   "lot_address": "논현동 261",
+   "distance": "8.0km",
+   "phone": "0507-1403-4304",
+   "thumbnail": "https://ldb-phinf.pstatic.net/20231220_291/1703062849206oLX84_JPEG/%B0%AD%B3%B2%BF%AC%BF%B9%C0%CE%C4%C9%C0%CC%C5%A94.jpg",
+   "image_count": 80,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20231220_291/1703062849206oLX84_JPEG/%B0%AD%B3%B2%BF%AC%BF%B9%C0%CE%C4%C9%C0%CC%C5%A94.jpg",
+    "https://ldb-phinf.pstatic.net/20220307_25/1646661463656nyHKD_PNG/%B8%F0%B9%D9%C0%CF%BE%DB.png",
+    "https://ldb-phinf.pstatic.net/20250212_29/1739354417815AV3AM_JPEG/%B0%AD%B3%B2%C7%C7%B8%AE%B0%F5%C4%C9%C0%CC%C5%A9.jpg",
+    "https://ldb-phinf.pstatic.net/20250212_62/1739354559497oKwX4_JPEG/%B0%AD%B3%B2%B5%B5%BD%C3%B6%F4%C4%C9%C0%CC%C5%A9%BC%BC%C6%AE.jpg",
+    "https://ldb-phinf.pstatic.net/20250212_263/1739354542094NkuLb_JPEG/%B0%AD%B3%B2%B9%D9%BD%BA%C5%A9%C4%A1%C1%EE%C4%C9%C0%CC%C5%A97.jpg",
+    "https://ldb-phinf.pstatic.net/20250212_185/1739354606773doz2e_JPEG/%C4%ED%C5%B0%BC%AD%C6%F7%C6%AE2.jpg",
+    "https://ldb-phinf.pstatic.net/20250212_18/1739354495078HQEhG_JPEG/%B0%AD%B3%B2%B8%B6%C0%CC%C5%A9%B7%CE%C4%C9%C0%CC%C5%A916%28%C0%CE%29.jpg"
+   ],
+   "bookable": true,
+   "booking_link": "https://m.booking.naver.com/booking/6/bizes/1117156",
+   "gps_coordinates": {
+    "latitude": 37.5116195,
+    "longitude": 127.0363347
+   }
+  },
+  {
+   "title": "21케이크 강남본점",
+   "place_id": "1769095765",
+   "link": "https://map.naver.com/p/entry/place/1769095765",
+   "type": "케이크전문",
+   "reviews": 597,
+   "description": "당일 예약으로 완성되는 특별한 케이크",
+   "coupon": "2만원대강남주문제작케이크맛집 쿠폰",
+   "address": "서울 강남구 역삼동",
+   "road_address": "논현로98길 26-7 1층 21케이크",
+   "lot_address": "역삼동 671-3",
+   "distance": "8.8km",
+   "phone": "0507-1487-0078",
+   "open_state": "영업 중",
+   "hours": "19:00에 영업 종료",
+   "place_plus": true,
+   "info_cards": [
+    {
+     "title": "1회 결제 시 평균",
+     "description": "저녁 평균 2,423원대에요"
+    }
+   ],
+   "thumbnail": "https://ldb-phinf.pstatic.net/20241226_70/1735176329951n7CWV_JPEG/%B4%D9%BF%EE%B7%CE%B5%E5.jpeg",
+   "image_count": 120,
+   "images": [
+    "https://ldb-phinf.pstatic.net/20241226_70/1735176329951n7CWV_JPEG/%B4%D9%BF%EE%B7%CE%B5%E5.jpeg",
+    "https://ldb-phinf.pstatic.net/20231010_99/1696866077859EX7BR_PNG/IMG_0502.png",
+    "https://ldb-phinf.pstatic.net/20250105_130/1736014170628wGsNV_PNG/IMG_5983.png",
+    "https://ldb-phinf.pstatic.net/20250105_223/1736014170750G7ehI_PNG/IMG_6081.png",
+    "https://ldb-phinf.pstatic.net/20250105_18/1736014170566LOrCX_PNG/IMG_5978.png",
+    "https://ldb-phinf.pstatic.net/20240806_180/1722888319196s124H_JPEG/IMG_7712.jpeg",
+    "https://ldb-phinf.pstatic.net/20250617_204/1750125003927L9GrF_JPEG/IMG_5299.jpeg"
+   ],
+   "talktalk_link": "http://talk.naver.com/w4q64v?frm=mnmb",
+   "gps_coordinates": {
+    "latitude": 37.503634,
+    "longitude": 127.0381153
+   }
+  }
+ ],
+ "serpapi_pagination": {
+  "current": 1
+ }
+}
