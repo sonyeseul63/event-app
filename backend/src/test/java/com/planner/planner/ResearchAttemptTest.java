@@ -52,13 +52,15 @@ class ResearchAttemptTest {
 
 	@Test
 	void retrySuggestsKeywordsNotUsedYet() {
-		ResearchAttempt a = ResearchAttempt.retry(Category.FLOWER, constraints(YEOKSAM), List.of("강남역 꽃집 파스텔"))
+		ResearchAttempt a = ResearchAttempt.retry(Category.RESTAURANT, constraints(SINCHON), List.of("강남역 조용한 레스토랑"))
 			.orElseThrow();
-		assertThat(a.instruction()).contains("꽃다발, 플라워샵, 꽃");
+		assertThat(a.instruction()).contains("다이닝, 맛집");
 		assertThat(ResearchAttempt.unusedKeywords(Category.CAKE, List.of("강남역 레터링 케이크")))
-			.containsExactly("레터링케이크", "주문제작케이크", "베이커리", "디저트카페");
-		assertThat(ResearchAttempt.unusedKeywords(Category.RESTAURANT, List.of("맛집 레스토랑 식당 다이닝")))
-			.containsExactly("맛집", "레스토랑", "식당", "다이닝");
+			.containsExactly("주문제작케이크", "베이커리");
+		// 꽃은 키워드를 바꿔도 결과가 같아 '꽃집'만 둔다 (재조사는 범위로 바꾼다)
+		assertThat(ResearchAttempt.unusedKeywords(Category.FLOWER, List.of("강남역 꽃집"))).containsExactly("꽃집");
+		assertThat(ResearchAttempt.retry(Category.FLOWER, constraints(YEOKSAM), List.of("강남역 꽃집")).orElseThrow().instruction())
+			.contains("'꽃집'를 그대로 쓴다");
 	}
 
 	@Test
