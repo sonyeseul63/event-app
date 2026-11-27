@@ -83,11 +83,11 @@
       <artifactId>spring-boot-starter-test</artifactId>
       <scope>test</scope>
     </dependency>
-    <!-- 테스트는 H2(MySQL 모드)로 DB 계정 없이 실행 -->
+    <!-- 테스트와 dev 프로필은 H2(MySQL 모드)로 DB 계정 없이 실행 -->
     <dependency>
       <groupId>com.h2database</groupId>
       <artifactId>h2</artifactId>
-      <scope>test</scope>
+      <scope>runtime</scope>
     </dependency>
     <dependency>
       <groupId>org.springframework.boot</groupId>

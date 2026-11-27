@@ -1,0 +1,7 @@
+# 화면 개발용: MySQL 없이 H2 파일 DB로 띄운다.  ./mvnw spring-boot:run -Dspring-boot.run.profiles=dev
+# 제출·시연은 기본 프로필(MySQL)을 쓴다. 스키마와 MyBatis 코드는 같다.
+spring:
+  datasource:
+    url: jdbc:h2:file:./data/planner-dev;MODE=MySQL;DATABASE_TO_LOWER=TRUE;AUTO_SERVER=TRUE
+    username: sa
+    password: ""

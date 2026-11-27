@@ -50,7 +50,7 @@ public class RouteTool {
 			return Map.of("error", r.error().code());
 		}
 		String ref = "route:" + placeId;
-		String label = mode == TravelMode.WALK ? "도보" : "대중교통";
+		String label = r.data().mode() == TravelMode.WALK ? "도보" : "대중교통";
 		ctx.record(new Observation(ref, Kind.ROUTE, placeId, r.data().sourceUrl() != null ? r.data().sourceUrl() : p.link(),
 				"약속 장소까지 " + label + " 약 " + r.data().minutes() + "분 (카카오 경로 추정)", null, r.checkedAt()));
 		return Map.of("placeId", placeId, "minutes", r.data().minutes(), "mode", label, "ref", ref);

@@ -1,0 +1,105 @@
+// 백엔드 domain/dto 와 같은 모양 (명세 §6.1)
+
+export type Category = 'FLOWER' | 'CAKE' | 'RESTAURANT'
+export type CandidateStatus = 'SUGGESTED' | 'SELECTED' | 'CONFIRMED' | 'NEEDS_REVIEW' | 'REJECTED'
+export type Basis = 'CONFIRMED' | 'INFERRED' | 'ESTIMATED'
+export type RunStatus = 'RUNNING' | 'SUCCEEDED' | 'PARTIAL' | 'FAILED' | 'CANCELLED'
+
+export interface Place {
+  name: string
+  link: string | null
+  address: string | null
+  lat: number | null
+  lng: number | null
+}
+
+export interface Evidence {
+  sourceUrl: string
+  checkedAt: string
+  summary: string
+}
+
+export interface Reason {
+  claim: string
+  basis: Basis
+  evidence: Evidence
+  observationRef: string
+}
+
+export interface Candidate {
+  id: string
+  category: Category
+  displayNo: number
+  place: Place
+  bookingLink: string | null
+  reasons: Reason[]
+  notes: string[]
+  openingHours: { open: string | null; close: string | null; raw: string; basis: Basis; evidence: Evidence } | null
+  status: CandidateStatus
+  scheduledTime: { value: string; source: 'SUGGESTED' | 'USER_CONFIRMED' } | null
+  evaluatedConstraintVersion: number
+  version: number
+}
+
+export interface ConstraintState {
+  version: number
+  purpose: string | null
+  appointmentAt: string | null
+  origin: Place | null
+  meetingPlace: Place | null
+  travelMode: 'WALK' | 'TRANSIT' | null
+  categories: Category[]
+  preferences: Record<string, string[]>
+  hardConstraints: Record<string, string[]>
+  excludedPlaces: Partial<Record<Category, string[]>>
+}
+
+export interface ItineraryStep {
+  kind: 'DEPART' | 'PICKUP' | 'ARRIVE'
+  category: Category | null
+  placeName: string
+  time: string | null
+  timeSource: 'COMPUTED' | 'USER_CONFIRMED' | 'APPOINTMENT'
+  basis: string[]
+  warnings: string[]
+}
+
+export interface Itinerary {
+  computedAt: string
+  constraintVersion: number
+  steps: ItineraryStep[]
+  partial: boolean
+}
+
+export interface Run {
+  runId: string
+  sessionId: string
+  messageId: string
+  status: RunStatus
+  startedAt: string
+  endedAt: string | null
+  traceId: string | null
+}
+
+export interface Message {
+  id: string
+  role: 'USER' | 'ASSISTANT'
+  text: string
+  candidateIds: string[]
+  createdAt: string
+}
+
+export interface Snapshot {
+  sessionId: string
+  constraints: ConstraintState
+  messages: Message[]
+  candidates: Candidate[]
+  itinerary: Itinerary | null
+  activeRun: Run | null
+  lastSeq: number
+}
+
+export interface ApiError {
+  code: string
+  message: string
+}

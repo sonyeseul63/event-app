@@ -43,7 +43,7 @@ class ItineraryCalculatorTest {
 
 	/** 좌표 차이의 합 × 5분 = 이동시간 (결정론적 가짜 경로). */
 	static final TravelTimeProvider FAKE = (a, b, m) -> Optional
-		.of(new TravelTimeProvider.Leg((int) (Math.abs(a.lat() - b.lat()) + Math.abs(a.lng() - b.lng())) * 5, null));
+		.of(new TravelTimeProvider.Leg((int) (Math.abs(a.lat() - b.lat()) + Math.abs(a.lng() - b.lng())) * 5, null, m));
 
 	static Candidate cand(String id, Category cat, double lat, LocalTime userTime) {
 		return new Candidate(id, cat, 1, new Place(id, "https://map.naver.com/" + id, null, lat, lat), null, List.of(),

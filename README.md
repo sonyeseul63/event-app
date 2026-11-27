@@ -4,7 +4,7 @@
 사용자가 고른 후보로 약속 시각 기준 **권장 픽업 시각**을 계산한다.
 
 - 설계 명세: [`docs/event-agent-ui-implementation.md`](docs/event-agent-ui-implementation.md)
-- 스택: Java 21 · Spring Boot 4.1 · Spring AI 2.1 (GMS Responses API, `gpt-6.1-sol`) · MyBatis · MySQL · SerpApi · 카카오 · Langfuse(OTLP) · Vue 3(예정)
+- 스택: Java 21 · Spring Boot 4.1 · Spring AI 2.1 (GMS Responses API, `gpt-6.1-sol`) · MyBatis · MySQL · SerpApi · 카카오 · Langfuse(OTLP) · Vue 3
 
 ## 프로젝트 구조 (역할 단위 패키지)
 
@@ -42,14 +42,29 @@ backend/src/main/resources/
 
 ## 실행
 
-요구 사항: **JDK 21 이상**, 로컬 **MySQL 8** (`planner` DB는 처음 접속할 때 자동 생성)
+요구 사항: **JDK 21 이상**, **Node 20 이상**, 로컬 **MySQL 8** (`planner` DB는 처음 접속할 때 자동 생성)
 
 ```bash
+# 백엔드
 cd backend
-cp .env.example .env      # 키·DB 계정 입력 (따옴표 없이)
-./mvnw test               # 단위·통합 테스트 (H2 사용, 외부 키·MySQL 불필요)
-./mvnw spring-boot:run    # http://localhost:8080/api/health
+cp .env.example .env                                   # 키·DB 계정 입력 (따옴표 없이)
+./mvnw test                                            # 테스트 (H2 사용, 외부 키·MySQL 불필요)
+./mvnw spring-boot:run                                 # MySQL로 실행 (제출·시연)
+./mvnw spring-boot:run -Dspring-boot.run.profiles=dev  # MySQL 없이 H2 파일 DB로 실행 (개발)
+
+# 화면 (Vue 3 + TS, /api 는 8080으로 프록시)
+cd frontend
+npm install
+npm run dev      # http://localhost:5173
+npm test         # 리듀서·포맷 단위 테스트
 ```
+
+| 화면 | |
+|---|---|
+| 추천 카드 (이유·근거·확인 필요) | `docs/screens/01-recommendation.png` |
+| 결정 + 시간 입력 | `docs/screens/02-confirm-dialog.png` |
+| 결정 후 준비 일정 | `docs/screens/03-confirmed-itinerary.png` |
+| 모바일 | `docs/screens/04-mobile-chat.png`, `05-mobile-side.png` |
 
 실제 API로 끝까지 확인하려면 (SerpApi 쿼터 사용):
 
@@ -81,5 +96,5 @@ PLANNER_LIVE=true ./mvnw test -Dtest=LiveSmokeIT   # 결과: target/live-smoke.j
 | P3 | Planner (해석·조사 루프·증거 검증·응답) | ✅ 실호출 검증 (케이크 1카테고리 43~51초) |
 | P4 | 일정 계산 | ✅ |
 | P5 | 메시지 API + SSE + 선택 API | ✅ |
-| P6 | Vue 화면 | ⏳ |
+| P6 | Vue 화면 (대화·카드·선택·결정·일정, SSE, 모바일 탭) | ✅ |
 | P7 | Langfuse 확인·실측·병렬 처리 비교, 고찰 문서 | ⏳ |

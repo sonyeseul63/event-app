@@ -11,7 +11,8 @@ public interface TravelTimeProvider {
 
 	Optional<Leg> travel(Place from, Place to, TravelMode mode);
 
-	record Leg(int minutes, String sourceUrl) {
+	/** @param mode 실제로 쓴 이동수단 (대중교통 경로가 없는 짧은 거리는 도보로 대체될 수 있다) */
+	record Leg(int minutes, String sourceUrl, TravelMode mode) {
 	}
 
 }

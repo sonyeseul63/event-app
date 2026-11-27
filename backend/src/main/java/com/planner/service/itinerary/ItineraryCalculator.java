@@ -105,7 +105,7 @@ public class ItineraryCalculator {
 			if (next != null && leg.isPresent()) {
 				travelTotal += leg.get().minutes();
 				time = next.minusMinutes(leg.get().minutes() + bufferMinutes);
-				basis.add("다음 장소까지 이동 " + leg.get().minutes() + "분 (" + label(mode) + " 추정)");
+				basis.add("다음 장소까지 이동 " + leg.get().minutes() + "분 (" + label(leg.get().mode()) + " 추정)");
 				basis.add("버퍼 " + bufferMinutes + "분");
 			}
 			else {
@@ -137,7 +137,7 @@ public class ItineraryCalculator {
 				travelTotal += leg.get().minutes();
 				reversed.add(new Itinerary.Step(StepKind.DEPART, null, c.origin().name(),
 						next.minusMinutes(leg.get().minutes()), StepTimeSource.COMPUTED,
-						List.of("이동 " + leg.get().minutes() + "분 (" + label(mode) + " 추정)"), List.of()));
+						List.of("이동 " + leg.get().minutes() + "분 (" + label(leg.get().mode()) + " 추정)"), List.of()));
 			}
 			else {
 				partial = true;

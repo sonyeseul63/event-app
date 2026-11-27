@@ -34,6 +34,10 @@ public class RouteService implements TravelTimeProvider {
 			return cached;
 		}
 		ToolResult<KakaoClient.Route> r = kakao.route(from.lat(), from.lng(), to.lat(), to.lng(), mode);
+		if (!r.ok() && mode == TravelMode.TRANSIT && "ROUTE_NOT_FOUND".equals(r.error().code())) {
+			// 가까운 거리는 카카오 대중교통 경로가 없다(NO_RESULTS). 도보 경로로 다시 조회한다.
+			r = kakao.route(from.lat(), from.lng(), to.lat(), to.lng(), TravelMode.WALK);
+		}
 		if (r.ok() || "ROUTE_NOT_FOUND".equals(r.error().code())) {
 			cache.put(key, r);
 		}
@@ -43,7 +47,8 @@ public class RouteService implements TravelTimeProvider {
 	@Override
 	public Optional<Leg> travel(Place from, Place to, TravelMode mode) {
 		ToolResult<KakaoClient.Route> r = route(from, to, mode);
-		return r.ok() ? Optional.of(new Leg(r.data().minutes(), r.data().sourceUrl())) : Optional.empty();
+		return r.ok() ? Optional.of(new Leg(r.data().minutes(), r.data().sourceUrl(), r.data().mode()))
+				: Optional.empty();
 	}
 
 }
