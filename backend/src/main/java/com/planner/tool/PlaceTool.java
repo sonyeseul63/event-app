@@ -41,11 +41,12 @@ public class PlaceTool {
 		this.serpLimit = serpLimit;
 	}
 
-	@Tool(description = "약속 장소 주변에서 후보 업체를 찾는다. 영업 상태, 예약 링크, 리뷰 일부와 근거 ref를 돌려준다")
+	@Tool(description = "검색 중심(기본: 약속 장소, 재조사 때는 지시된 범위) 주변에서 후보 업체를 찾는다. 영업 상태, 예약 링크, 리뷰 일부와 근거 ref를 돌려준다")
 	public Map<String, Object> findPlaces(@ToolParam(description = "짧은 검색어 (예: 강남역 레터링케이크)") String query) {
 		if (ctx.incrementSerpCalls() > serpLimit) {
 			return Map.of("error", "QUOTA_EXCEEDED", "message", "이번 실행의 외부 검색 한도에 도달했습니다. 지금까지 찾은 후보로 제출하세요.");
 		}
+		state.addQuery(query);
 		ctx.progress(state.category(), label(state.category()) + " 후보 찾는 중");
 		ToolResult<List<PlaceObservation>> r = service.search(query, center,
 				state.category() == Category.RESTAURANT ? "FD6" : null);

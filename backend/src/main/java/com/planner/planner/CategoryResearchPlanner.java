@@ -72,20 +72,28 @@ public class CategoryResearchPlanner {
 	}
 
 	public ResearchState research(RunContext ctx, Category category, Set<String> alsoExclude) {
+		return research(ctx, category, alsoExclude, ResearchAttempt.initial(ctx.constraints()));
+	}
+
+	/** @param attempt 검색 범위. 재조사면 중심 좌표와 지시문이 바뀐다 (검증 규칙은 같다) */
+	public ResearchState research(RunContext ctx, Category category, Set<String> alsoExclude, ResearchAttempt attempt) {
 		ConstraintState c = ctx.constraints();
 		Set<String> excluded = new HashSet<>(c.excludedPlaces().getOrDefault(category, List.of()));
 		excluded.addAll(alsoExclude);
 		ResearchState state = new ResearchState(category, excluded);
 		int serpLimit = properties.serpapi().maxCallsPerRun();
 		var options = ToolCallingChatOptions.builder()
-			.toolCallbacks(ToolCallbacks.from(new PlaceTool(places, ctx, state, c.meetingPlace(), serpLimit),
+			.toolCallbacks(ToolCallbacks.from(new PlaceTool(places, ctx, state, attempt.center(), serpLimit),
 					new PhotoTool(photos, ctx, state), new WebSearchTool(web, ctx, state, serpLimit),
 					new RouteTool(routes, ctx, state, c.meetingPlace(), c.travelMode()),
 					new RecommendationTool(ctx, state)))
 			.build();
-		String system = prompts.render("research", variables(c, category, excluded));
+		Map<String, Object> vars = new java.util.HashMap<>(variables(c, category, excluded));
+		vars.put("attempt", attempt.instruction());
+		String system = prompts.render("research", vars);
 		Observation.createNotStarted("planner.research", observations)
 			.lowCardinalityKeyValue("category", category.name())
+			.lowCardinalityKeyValue("attempt", attempt.strategy().name())
 			.highCardinalityKeyValue("run.id", ctx.runId())
 			.observe(() -> loop(ctx, state, new Prompt(List.of(new SystemMessage(system), new UserMessage("조사를 시작해.")),
 					options), options));

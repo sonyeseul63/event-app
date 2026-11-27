@@ -17,7 +17,7 @@
 | P6 | Vue 화면 (기존 celebrate. 디자인, 3단) | ✅ 데스크톱만 |
 | P7 | 고찰 문서·README ✅ · Langfuse 재확인·병렬 비교 ⏳ (선택) | 🔄 |
 
-테스트: 백엔드 41개, 프런트 10개 통과 (외부 호출 없음). 실호출 테스트(`LiveSmokeIT`, `LiveBookingIT`)는 `PLANNER_LIVE=true`일 때만.
+테스트: 백엔드 47개, 프런트 10개 통과 (외부 호출 없음). 실호출 테스트(`LiveSmokeIT`, `LiveBookingIT`)는 `PLANNER_LIVE=true`일 때만.
 
 ## 2026-11-28 변경
 
@@ -27,6 +27,7 @@
 - **고찰 문서**: `docs/consideration.md` (F1207~F1209).
 - **run 제한 90초 → 180초**: 카테고리 1개에 40~50초라 3개 동시 요청 시 마지막 카테고리가 잘리던 문제.
 - **README 재작성** (제출용: 명세 요약, 기본/심화 기능, 검증 결과, 고찰 요약). 실호출 E2E 1회: 케이크 51.8초 SUCCEEDED (`docs/evidence/live-smoke-20261128.json`).
+- **재계획(재조사)**: 검증 통과 0곳이면 카테고리당 1회 다시 조사 (`ResearchAttempt`: 케이크·꽃다발은 출발지 주변, 그 밖은 범위 확대 + 다른 검색어). 남은 시간 45초 미만·SerpApi 한도 소진 시 생략. 실호출 미검증.
 - **MySQL**: `ssafy` 계정으로 기본 프로필 기동·세션 저장 확인 (`backend/.env`).
 - **환경**: `backend/.env` 생성 (상위 폴더 `.env`의 키를 옮김, git 제외). `mvnw`·`node_modules/.bin` 실행 권한이 빠져 있어 복구(`chmod +x mvnw`, `npm ci`).
 

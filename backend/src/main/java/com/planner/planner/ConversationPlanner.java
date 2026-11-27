@@ -68,6 +68,9 @@ public class ConversationPlanner {
 
 	static final int RECENT_TURNS = 6;
 
+	/** 재조사는 이만큼 시간이 남았을 때만 한다 (카테고리 1회 조사 실측 40~50초) */
+	static final java.time.Duration MIN_TIME_FOR_RETRY = java.time.Duration.ofSeconds(45);
+
 	private final IntentInterpreter interpreter;
 
 	private final CategoryResearchPlanner researcher;
@@ -246,9 +249,25 @@ public class ConversationPlanner {
 				.filter(x -> x.category() == category && x.status() == CandidateStatus.REJECTED)
 				.map(x -> x.place().name())
 				.collect(Collectors.toSet()));
-			ResearchState state = researcher.research(ctx, category, rejectedNames);
+			ResearchState first = researcher.research(ctx, category, rejectedNames);
+			ResearchState state = first;
+			String retryNote = null;
+			// 재계획: 검증을 통과한 후보가 0곳이면 서버가 정한 범위로 카테고리당 1번만 다시 조사한다
+			if (first.accepted().isEmpty() && canRetry(ctx)) {
+				java.util.Optional<ResearchAttempt> retry = ResearchAttempt.retry(category, ctx.constraints(),
+						first.queries());
+				if (retry.isPresent()) {
+					ResearchAttempt attempt = retry.get();
+					ctx.progress(category, attempt.progressLabel(categoryLabel(category)));
+					state = researcher.research(ctx, category, rejectedNames, attempt);
+					retryNote = attempt.note();
+					lines.add(retryLine(category, attempt, !state.accepted().isEmpty()));
+				}
+			}
 			partial |= !state.submitted();
-			List<Candidate> saved = s.locked(() -> save(s, category, state, constraintDriven.contains(category)));
+			ResearchState used = state;
+			String note = retryNote;
+			List<Candidate> saved = s.locked(() -> save(s, category, used, constraintDriven.contains(category), note));
 			saved.forEach(c -> events.publish(s, "candidate.upserted", c));
 			found.put(category, saved);
 		}
@@ -273,8 +292,26 @@ public class ConversationPlanner {
 		return partial ? RunStatus.PARTIAL : RunStatus.SUCCEEDED;
 	}
 
-	/** 검증을 통과한 결과를 후보로 저장한다. 같은 장소는 기존 후보를 갱신한다. */
-	private List<Candidate> save(Session s, Category category, ResearchState state, boolean constraintDriven) {
+	private boolean canRetry(RunContext ctx) {
+		return !ctx.shouldStop() && ctx.remaining().compareTo(MIN_TIME_FOR_RETRY) >= 0
+				&& ctx.serpCalls() < properties.serpapi().maxCallsPerRun();
+	}
+
+	static String retryLine(Category category, ResearchAttempt attempt, boolean found) {
+		String label = categoryLabel(category);
+		String where = attempt.strategy() == ResearchAttempt.Strategy.ORIGIN
+				? "출발지(" + attempt.center().name() + ") 주변에서" : "범위를 넓혀";
+		return found ? label + "는 약속 장소 바로 주변에서 찾지 못해 " + where + " 다시 찾았어요."
+				: label + "는 " + where + " 다시 찾아봤지만 근거를 갖춘 후보를 찾지 못했어요. 취향이나 지역을 조금 바꿔 말씀해 주세요.";
+	}
+
+	/**
+	 * 검증을 통과한 결과를 후보로 저장한다. 같은 장소는 기존 후보를 갱신한다.
+	 *
+	 * @param retryNote 재조사로 찾은 후보에 붙일 확인 메모 (첫 조사면 null)
+	 */
+	private List<Candidate> save(Session s, Category category, ResearchState state, boolean constraintDriven,
+			String retryNote) {
 		long version = s.constraints().version();
 		LocalDate today = LocalDate.now(clock.withZone(ClockConfig.SEOUL));
 		List<Candidate> out = new ArrayList<>();
@@ -287,7 +324,11 @@ public class ConversationPlanner {
 					? new Candidate.OpeningHours(p.opening().open(), p.opening().pickupDeadline(), p.opening().raw(),
 							Basis.ESTIMATED, new Evidence(p.link(), clock.instant(), "조회 시점(오늘) 기준 영업 정보"))
 					: null;
-			List<String> notes = new ArrayList<>(a.notes());
+			List<String> notes = new ArrayList<>();
+			if (retryNote != null) {
+				notes.add(retryNote);
+			}
+			notes.addAll(a.notes());
 			if (hours == null) {
 				notes.add("영업시간 미확인 — 링크에서 확인");
 			}

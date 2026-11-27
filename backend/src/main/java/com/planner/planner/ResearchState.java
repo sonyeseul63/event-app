@@ -26,6 +26,8 @@ public class ResearchState {
 
 	private final List<Accepted> accepted = new ArrayList<>();
 
+	private final List<String> queries = new ArrayList<>();
+
 	private boolean submitted;
 
 	private int photoChecks;
@@ -58,6 +60,17 @@ public class ResearchState {
 
 	public void accept(Accepted a) {
 		accepted.add(a);
+	}
+
+	/** findPlaces에 쓴 검색어 (재조사 때 같은 검색어를 반복하지 않게 알려 준다) */
+	public void addQuery(String query) {
+		if (query != null && !query.isBlank() && !queries.contains(query.strip())) {
+			queries.add(query.strip());
+		}
+	}
+
+	public List<String> queries() {
+		return List.copyOf(queries);
 	}
 
 	public boolean submitted() {

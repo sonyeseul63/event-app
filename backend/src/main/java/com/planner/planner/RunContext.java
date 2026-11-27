@@ -104,6 +104,12 @@ public class RunContext {
 		return cancelled.get() || clock.instant().isAfter(deadline);
 	}
 
+	/** run 마감까지 남은 시간 (재조사 여부 판단용) */
+	public Duration remaining() {
+		Duration d = Duration.between(clock.instant(), deadline);
+		return d.isNegative() ? Duration.ZERO : d;
+	}
+
 	public boolean cancelled() {
 		return cancelled.get();
 	}
