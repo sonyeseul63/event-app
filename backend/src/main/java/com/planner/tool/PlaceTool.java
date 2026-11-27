@@ -5,10 +5,13 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 import org.springframework.ai.tool.annotation.Tool;
 import org.springframework.ai.tool.annotation.ToolParam;
 
 import com.planner.domain.Enums.Category;
+import com.planner.domain.Geo;
 import com.planner.domain.Place;
 import com.planner.planner.ResearchState;
 import com.planner.planner.RunContext;
@@ -21,6 +24,8 @@ import com.planner.service.external.naver.PlaceObservation;
 /** 장소 검색 Tool. 로직은 PlaceSearchService에 위임하고, 결과를 Resource로 등록한 뒤 ref와 함께 돌려준다. */
 public class PlaceTool {
 
+	private static final Logger log = LoggerFactory.getLogger(PlaceTool.class);
+
 	static final int MAX_RESULTS = 5;
 
 	private final PlaceSearchService service;
@@ -29,15 +34,30 @@ public class PlaceTool {
 
 	private final ResearchState state;
 
+	/** 결과가 이보다 적으면 검색어를 바꿔 보라고 알려 준다 */
+	static final int FEW_RESULTS = 3;
+
 	private final Place center;
+
+	private final int maxDistanceM;
+
+	private final Place meetingPlace;
 
 	private final int serpLimit;
 
-	public PlaceTool(PlaceSearchService service, RunContext ctx, ResearchState state, Place center, int serpLimit) {
+	/**
+	 * @param center 검색 중심 (첫 조사는 약속 장소, 재조사는 출발지 또는 약속 장소)
+	 * @param maxDistanceM 검색 중심에서 이보다 먼 결과는 버린다 (서버 규칙, 좌표 모르면 거르지 않음)
+	 * @param meetingPlace 거리 표시 기준 (후보 → 약속 장소)
+	 */
+	public PlaceTool(PlaceSearchService service, RunContext ctx, ResearchState state, Place center, int maxDistanceM,
+			Place meetingPlace, int serpLimit) {
 		this.service = service;
 		this.ctx = ctx;
 		this.state = state;
 		this.center = center;
+		this.maxDistanceM = maxDistanceM;
+		this.meetingPlace = meetingPlace;
 		this.serpLimit = serpLimit;
 	}
 
@@ -54,6 +74,7 @@ public class PlaceTool {
 			return Map.of("error", r.error().code());
 		}
 		List<Map<String, Object>> out = new ArrayList<>();
+		int tooFar = 0;
 		for (PlaceObservation p : r.data()) {
 			if (out.size() == MAX_RESULTS) {
 				break;
@@ -61,10 +82,26 @@ public class PlaceTool {
 			if (state.excluded(p.name())) {
 				continue;
 			}
+			Integer fromCenter = Geo.meters(center == null ? null : center.lat(), center == null ? null : center.lng(),
+					p.lat(), p.lng());
+			if (fromCenter != null && fromCenter > maxDistanceM) {
+				tooFar++;
+				continue;
+			}
 			state.addPlace(p);
 			out.add(describe(p, r.checkedAt()));
 		}
-		return Map.of("places", out);
+		log.info("findPlaces run={} category={} query=\"{}\" kept={} tooFar={}", ctx.runId(), state.category(), query,
+				out.size(), tooFar);
+		Map<String, Object> result = new LinkedHashMap<>();
+		result.put("places", out);
+		if (tooFar > 0) {
+			result.put("excludedTooFar", tooFar + "곳 (검색 중심에서 " + maxDistanceM + "m 초과)");
+		}
+		if (out.size() < FEW_RESULTS) {
+			result.put("hint", "결과가 적다. 지역명 + 업종 키워드는 남기고, 취향 단어는 빼거나 구체적인 상품·메뉴 이름으로 바꿔 다시 검색한다.");
+		}
+		return result;
 	}
 
 	private Map<String, Object> describe(PlaceObservation p, java.time.Instant at) {
@@ -73,9 +110,16 @@ public class PlaceTool {
 		m.put("name", p.name());
 		m.put("type", p.type());
 		m.put("address", p.address());
+		Integer toMeeting = Geo.meters(p.lat(), p.lng(), meetingPlace == null ? null : meetingPlace.lat(),
+				meetingPlace == null ? null : meetingPlace.lng());
+		String distance = toMeeting == null ? "" : ", 약속 장소에서 직선 약 " + (toMeeting < 1000 ? toMeeting + "m"
+				: String.format("%.1fkm", toMeeting / 1000.0));
+		if (toMeeting != null) {
+			m.put("distanceToMeetingM", toMeeting);
+		}
 		String placeRef = "place:" + p.placeId();
 		ctx.record(new Observation(placeRef, Kind.PLACE, p.placeId(), p.link(),
-				"네이버 지도 장소 정보 (" + nz(p.type()) + ", " + nz(p.address()) + ")", null, at));
+				"네이버 지도 장소 정보 (" + nz(p.type()) + ", " + nz(p.address()) + distance + ")", null, at));
 		m.put("ref", placeRef);
 		if (p.rating() != null || p.reviewCount() != null) {
 			m.put("rating", p.rating());

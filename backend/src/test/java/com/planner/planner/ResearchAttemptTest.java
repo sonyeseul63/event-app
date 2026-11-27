@@ -14,7 +14,7 @@ import com.planner.domain.Place;
 /** 재조사 범위 선택 규칙 (F1206 재계획) */
 class ResearchAttemptTest {
 
-	static final Place GANGNAM = new Place("강남역", null, null, 37.4979, 127.0276);
+	static final Place GANGNAM = new Place("강남역", null, "서울 강남구 역삼동 858", 37.4979, 127.0276);
 
 	static final Place SINCHON = new Place("신촌역", null, null, 37.5552, 126.9368);
 
@@ -32,6 +32,7 @@ class ResearchAttemptTest {
 		assertThat(a.center()).isEqualTo(SINCHON);
 		assertThat(a.instruction()).contains("신촌역").contains("강남역 레터링 케이크");
 		assertThat(a.note()).contains("출발지(신촌역)");
+		assertThat(a.maxDistanceM()).isEqualTo(ResearchAttempt.NEAR_RADIUS_M);
 	}
 
 	@Test
@@ -39,6 +40,10 @@ class ResearchAttemptTest {
 		ResearchAttempt a = ResearchAttempt.retry(Category.RESTAURANT, constraints(SINCHON), List.of()).orElseThrow();
 		assertThat(a.strategy()).isEqualTo(ResearchAttempt.Strategy.WIDER_AREA);
 		assertThat(a.center()).isEqualTo(GANGNAM);
+		// 넓힐 지역은 LLM이 짐작하지 않고 약속 장소 주소에서 뽑는다
+		assertThat(a.instruction()).contains("강남구 · 역삼동").contains("6km");
+		assertThat(a.maxDistanceM()).isEqualTo(ResearchAttempt.WIDE_RADIUS_M);
+		assertThat(a.instruction()).contains("추상 취향은 검색어에서 빼고");
 	}
 
 	@Test

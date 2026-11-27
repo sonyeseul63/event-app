@@ -152,6 +152,17 @@ flowchart TD
 
 **루프가 도는 조건 / 끝나는 조건** (④): LLM이 Tool을 부르는 동안 반복하고, `submitRecommendations` 호출 · Tool 호출 없음 · 라운드/Tool/SerpApi 한도 · run 시간 초과 · 사용자 중지 중 하나면 끝난다. 한도에 걸리면 그때까지 검증된 후보만 저장하고 `PARTIAL`로 끝낸다.
 
+### 취향과 위치 처리
+
+| 대상 | 처리 | 결정 주체 |
+|---|---|---|
+| 구체적인 취향 (레터링, 도시락케이크, 비건, 룸, 오마카세) | 검색어에 넣는다 | LLM |
+| 추상적인 취향 (감성, 고급스러운, 아기자기한, 파스텔톤) | 검색어에서 뺀다 (실측: '강남역 감성 케이크'도 70곳, 결과를 거르지 못함). 사진에서 보이는 특징으로 풀어 사진 판단 문장으로 확인하고 원래 단어를 남긴다. 예: `고급스러운 분위기(은은한 조명·격식 있는 테이블 세팅·정돈된 실내)` | LLM이 풀고, 판단 결과가 MATCH일 때만 서버가 이유로 인정 |
+| 결과가 3곳 미만 | Tool 결과에 hint를 붙여 그 루프 안에서 검색어를 바꿔 다시 찾게 한다 | 서버 hint → LLM |
+| 검색 범위 | 검색 중심(약속 장소)에서 **2.5km** 밖 결과는 버린다. 재조사 범위 확대 때는 **6km** (실측: '강남역 ○○' 90%가 1.5km 안, '강남구 ○○' 90%가 3.2km 안) | 서버 |
+| 거리 근거 | 결과마다 약속 장소까지 직선거리를 붙이고 장소 관측에 기록 → "약속 장소에서 약 177m" 같은 이유가 근거로 검증됨 | 서버 |
+| 범위를 넓힐 지역 | LLM이 짐작하지 않고, 약속 장소 주소에서 구·동 이름을 뽑아 준다 (예: 강남구 · 역삼동) | 서버 |
+
 ### LLM과 서버의 역할 경계
 
 | LLM | 서버 코드 |
@@ -206,10 +217,10 @@ npm test
 
 검증일 2026-11-28 · macOS · JDK 21(Temurin) · Node 25 · MySQL 9.6. Mock(가짜 LLM·fixture) 결과와 실제 외부 호출 결과를 구분한다.
 
-### 자동 테스트 (외부 호출 없음) — 백엔드 48개 · 프런트 10개 PASS
+### 자동 테스트 (외부 호출 없음) — 백엔드 51개 · 프런트 10개 PASS
 
 ```bash
-cd backend && ./mvnw test      # Tests run: 48, Failures: 0
+cd backend && ./mvnw test      # Tests run: 51, Failures: 0
 cd frontend && npm test        # 10 passed
 ```
 
@@ -221,6 +232,7 @@ cd frontend && npm test        # 10 passed
 | F1205 | 관측이 없는 이유·MATCH 아닌 사진 판단 이유는 버림, URL은 서버가 채움 | `EvidenceValidatorTest` | PASS |
 | F1206 | 첫 메시지만 조사, 시각만 바뀌면 재조사 없이 일정만, 바뀐 카테고리만 재조사, 결정 교체는 원문 인용이 있어야 함 | `ConstraintApplierTest` | PASS |
 | F1206 재계획 | 첫 조사 0곳 → 재조사 1회만 실행 → 재조사 후보에 메모, 재조사 범위 선택(출발지/범위 확대/재조사 없음) | `RetryResearchFlowTest` · `ResearchAttemptTest` | PASS |
+| 위치 | 검색 중심 반경 밖 결과 제외·적은 결과 hint, 약속 장소까지 거리, 주소에서 구·동 추출 (fixture 좌표) | `PlaceToolDistanceTest` | PASS |
 | F1206 | 약속 시각 역산·버퍼·순서 비교, 영업 종료 후 픽업은 앞당기고 경고, 사용자 고정 시각, 이동시간 미확인 시 추정 숫자 미사용 | `ItineraryCalculatorTest` | PASS |
 | API | 세션 생성·조회, 없는 세션 404, health에 키 값 미노출 | `SessionApiTest` | PASS |
 | 예약 조회 | 선택 후보만, 미지원 예약처는 조회 안 함, 캐시·분당 한도, 날짜 미확인 시 시간 미표시 (가짜 리더) | `BookingServiceTest` | PASS |
@@ -236,7 +248,9 @@ PLANNER_LIVE=true ./mvnw test -Dtest=LiveSmokeIT    # 결과: target/live-smoke.
 |---|---|---|---|
 | 케이크 1카테고리 E2E | "12월 5일 토요일 저녁 6시에 강남역에서 친구 생일 모임이 있어. 파스텔톤 레터링 케이크 파는 곳 찾아줘" | 51.8초, run `SUCCEEDED`. 조건 추출(약속 2026-12-05 18:00, 강남역, CAKE, 취향 "파스텔톤 레터링 케이크"). 후보 1곳, 이유 3개 모두 근거 URL(카카오채널·네이버 지도) + 근거 종류(CONFIRMED 2, INFERRED 1). 파스텔톤 여부·픽업 가능 여부·가격은 이유가 아닌 **확인 필요 메모**로 분리 | PASS |
 
-증빙: [`docs/evidence/live-smoke-20261128.json`](docs/evidence/live-smoke-20261128.json). 이전 측정(2026-11-27): 같은 시나리오 43~51초, LLM 라운드당 2.2~3.3초, 사진 판단 1회 약 7.7초.
+| 추상 취향 (식당) | "12월 5일 저녁 7시 강남역에서 부모님 결혼기념일 저녁 식사야. 고급스러운 분위기의 레스토랑 찾아줘" | 61초, `SUCCEEDED`. 검색어 `강남역 레스토랑`('고급스러운' 제외), 사진 판단 문장 `고급스러운 분위기(은은한 조명·격식 있는 테이블 세팅·정돈된 실내)`. 후보 1곳, 이유 3개(약속 장소에서 약 177m · 저녁 영업시간 · 예약 페이지). 사진으로 고급스러움을 확정하지 못해(UNKNOWN) 이유가 아닌 확인 필요 메모로 분리 | PASS |
+
+증빙: [`docs/evidence/live-smoke-20261128.json`](docs/evidence/live-smoke-20261128.json) · [`docs/evidence/live-abstract-preference-20261128.json`](docs/evidence/live-abstract-preference-20261128.json) · 키워드·거리 비교 [`docs/evidence/keyword-compare-20261128.json`](docs/evidence/keyword-compare-20261128.json). 이전 측정(2026-11-27): 같은 시나리오 43~51초, LLM 라운드당 2.2~3.3초, 사진 판단 1회 약 7.7초.
 
 | 항목 | 판정 | 메모 |
 |---|---|---|

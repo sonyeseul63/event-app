@@ -83,7 +83,8 @@ public class CategoryResearchPlanner {
 		ResearchState state = new ResearchState(category, excluded);
 		int serpLimit = properties.serpapi().maxCallsPerRun();
 		var options = ToolCallingChatOptions.builder()
-			.toolCallbacks(ToolCallbacks.from(new PlaceTool(places, ctx, state, attempt.center(), serpLimit),
+			.toolCallbacks(ToolCallbacks.from(new PlaceTool(places, ctx, state, attempt.center(), attempt.maxDistanceM(), c.meetingPlace(),
+						serpLimit),
 					new PhotoTool(photos, ctx, state), new WebSearchTool(web, ctx, state, serpLimit),
 					new RouteTool(routes, ctx, state, c.meetingPlace(), c.travelMode()),
 					new RecommendationTool(ctx, state)))
