@@ -8,6 +8,8 @@ import org.springframework.ai.openai.responses.OpenAiResponsesChatModel;
 import org.springframework.ai.openai.responses.OpenAiResponsesChatOptions;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
+import org.springframework.context.annotation.Profile;
+import tools.jackson.databind.json.JsonMapper;
 
 import com.planner.planner.ModelUnavailableException;
 
@@ -35,6 +37,16 @@ public class LlmConfig {
 			.build();
 		// observationRegistry를 넣어야 Langfuse trace가 남는다 (기본값 NOOP)
 		return OpenAiResponsesChatModel.builder().options(defaults).observationRegistry(registry).build();
+	}
+
+	/**
+	 * 프롬프트·응답 본문과 Tool 인자·결과를 Langfuse에 남긴다. 출발지·약속 장소가 프롬프트에 들어가므로 dev 프로필에서만 켠다.
+	 * Spring AI 기본 구현은 본문을 로그로만 내보내거나 Langfuse가 못 읽는 속성 이름을 쓴다 (필터 javadoc 참고).
+	 */
+	@Bean
+	@Profile("dev")
+	LangfuseContentObservationFilter langfuseContentObservationFilter(JsonMapper mapper) {
+		return new LangfuseContentObservationFilter(mapper);
 	}
 
 	/** 키가 없을 때도 앱은 뜨고, LLM 호출 시점에 CONFIG_REQUIRED로 응답한다. */

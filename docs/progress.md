@@ -38,7 +38,6 @@
 | 항목 | 메모 |
 |---|---|
 | 예약 조회 날짜 선택 | headless에서 날짜 칸 클릭이 반영되지 않음. UA를 일반 브라우저로 바꿈(미검증). 확인: `PLANNER_LIVE=true ./mvnw test -Dtest=LiveBookingIT` (페이지 1곳). 안 되면 `setHeadless(false)`로 비교 |
-| Langfuse | 최상위 `planner.run` 구간이 조회 결과에 안 보임 → 확인 (`PLANNER_TRACING_ENABLED=true`) |
 | 성능 (선택) | 카테고리 1개 40~50초 (사진 판단이 대부분) → 병렬 처리 비교. 제출 요건 아님 |
 | 추천 품질 | 검색어 구성·사진 판단 대상 선정 개선 |
 | 커밋·push | 커밋 여부와 GitLab 업로드 결정 |

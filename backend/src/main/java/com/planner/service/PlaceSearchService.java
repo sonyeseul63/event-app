@@ -41,7 +41,7 @@ public class PlaceSearchService {
 			.stream()
 			.map(p -> new PlaceObservation("kakao-" + Integer.toHexString(p.link().hashCode()), p.name(), null, p.link(),
 					p.address(), p.lat(), p.lng(), null, HoursParser.parse(null, null, null, null), null, null, null,
-					null, List.of(), List.of(), List.of(), List.of()))
+					null, List.of(), List.of(), List.of(), List.of(), null, List.of()))
 			.toList();
 		return ToolResult.success("KAKAO_LOCAL", places);
 	}

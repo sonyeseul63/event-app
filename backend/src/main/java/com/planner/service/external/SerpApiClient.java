@@ -80,7 +80,7 @@ public class SerpApiClient {
 			return ToolResult.failure(SOURCE, r.error().code(), r.error().message());
 		}
 		WebResult web = parseWeb(r.data());
-		return web.items().isEmpty() && web.bookingProducts().isEmpty()
+		return web.isEmpty()
 				? ToolResult.failure(SOURCE, "NO_RESULTS", "No web results") : ToolResult.success(SOURCE, web);
 	}
 
@@ -103,7 +103,15 @@ public class SerpApiClient {
 						NaverMapsParser.text(n, "price"), url, NaverMapsParser.text(n, "available_until")));
 			}
 		}
-		return new WebResult(items, products);
+		List<WebResult.Post> posts = new ArrayList<>();
+		for (JsonNode n : root.path("inline_images_results")) {
+			String url = NaverMapsParser.text(n, "link");
+			String title = NaverMapsParser.text(n, "title");
+			if (url != null && title != null && posts.size() < 5) {
+				posts.add(new WebResult.Post(title, url, NaverMapsParser.text(n, "date")));
+			}
+		}
+		return new WebResult(items, products, posts);
 	}
 
 	private ToolResult<JsonNode> call(Map<String, String> params) {

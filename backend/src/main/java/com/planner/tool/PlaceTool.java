@@ -61,7 +61,7 @@ public class PlaceTool {
 		this.serpLimit = serpLimit;
 	}
 
-	@Tool(description = "검색 중심(기본: 약속 장소, 재조사 때는 지시된 범위) 주변에서 후보 업체를 찾는다. 영업 상태, 예약 링크, 리뷰 일부와 근거 ref를 돌려준다")
+	@Tool(description = "검색 중심(기본: 약속 장소, 재조사 때는 지시된 범위) 주변에서 후보 업체를 찾는다. 업체 소개, 메뉴, 영업 상태, 예약 링크, 리뷰 일부와 근거 ref를 돌려준다")
 	public Map<String, Object> findPlaces(@ToolParam(description = "짧은 검색어 (예: 강남역 레터링케이크)") String query) {
 		if (ctx.incrementSerpCalls() > serpLimit) {
 			return Map.of("error", "QUOTA_EXCEEDED", "message", "이번 실행의 외부 검색 한도에 도달했습니다. 지금까지 찾은 후보로 제출하세요.");
@@ -136,6 +136,20 @@ public class PlaceTool {
 			ctx.record(new Observation(ref, Kind.BOOKING, p.placeId(), p.bookingLink(), "네이버 예약 페이지가 있음", null, at));
 			m.put("booking", Map.of("available", "예약 페이지 있음(예약 가능 여부는 미확인)", "ref", ref));
 		}
+		// 소개·메뉴는 업체가 올린 정보라 '이 상품을 파는가'를 사진 없이 확인하는 근거가 된다.
+		// 파싱만 하고 넘기지 않으면 AI는 업종 이름과 리뷰 2~3개로만 판단하게 된다.
+		if (p.description() != null) {
+			String ref = "intro:" + p.placeId();
+			ctx.record(new Observation(ref, Kind.PLACE, p.placeId(), p.link(), "업체 소개: " + cut(p.description(), 80),
+					null, at));
+			m.put("intro", Map.of("text", cut(p.description(), 120), "ref", ref));
+		}
+		String menu = menuText(p);
+		if (menu != null) {
+			String ref = "menu:" + p.placeId();
+			ctx.record(new Observation(ref, Kind.PLACE, p.placeId(), p.link(), "메뉴 정보: " + cut(menu, 100), null, at));
+			m.put("menu", Map.of("text", cut(menu, 200), "ref", ref));
+		}
 		List<Map<String, String>> reviews = new ArrayList<>();
 		for (int i = 0; i < p.reviewSnippets().size(); i++) {
 			String ref = "review:" + p.placeId() + ":" + i;
@@ -148,6 +162,19 @@ public class PlaceTool {
 		}
 		m.put("photoCount", p.userPhotos().size() + p.images().size());
 		return m;
+	}
+
+	/** 인기 메뉴(가격 포함)와 인기 메뉴 카드를 한 문장으로 합친다. 둘 다 없으면 null. */
+	static String menuText(PlaceObservation p) {
+		List<String> parts = new ArrayList<>();
+		if (!p.popularMenu().isEmpty()) {
+			parts.add("인기 메뉴: " + String.join(", ", p.popularMenu()
+				.stream()
+				.map(x -> x.price() == null ? x.title() : x.title() + " " + x.price() + "원")
+				.toList()));
+		}
+		parts.addAll(p.infoCards());
+		return parts.isEmpty() ? null : String.join(" / ", parts);
 	}
 
 	static String label(Category c) {

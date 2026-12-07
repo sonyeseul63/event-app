@@ -490,8 +490,12 @@ P0 실측에서 나온 패턴 (95곳). `hours`와 `open_state` 두 필드를 함
 - trace 속성: `session.id`, `run.id`, `category`, `step`, `cached`, `serpapi.calls`. 이 값들은 trace 속성으로만 쓰고 metric tag로는 쓰지 않는다(고유값이 너무 많음).
 - `Run.traceId`를 저장해서 run과 Langfuse trace를 연결한다.
 - 설정 (P0 검증): `spring-boot-starter-opentelemetry`, `management.tracing.sampling.probability=1.0`, `management.opentelemetry.tracing.export.otlp.endpoint=${LANGFUSE_BASE_URL}/api/public/otel/v1/traces`, `management.opentelemetry.tracing.export.otlp.headers.Authorization=Basic base64(public:secret)`. metrics·logs OTLP 내보내기는 끈다.
-- Langfuse Cloud는 v3 조회 API(`/api/public/traces/{id}`)를 2026-11-16에 없앴다. 프로그램으로 확인할 때는 `GET /api/public/v2/observations?fromStartTime=&toStartTime=`를 쓴다.
-- 프롬프트·응답 본문은 Spring AI 기본값(`spring.ai.chat.observations.log-prompt/log-completion=false`)으로는 Langfuse에 남지 않는다. 남기려면 이 설정과 Tool 쪽 `spring.ai.tools.observations.include-content`를 개발 프로필에서만 켠다. 모델을 직접 생성하는 경우 이 autoconfig 설정이 적용되는지는 P1에서 확인한다.
+- Langfuse Cloud는 v3 조회 API(`/api/public/traces/{id}`)를 2026-11-16에 없앴다. 프로그램으로 확인할 때는 `GET /api/public/v2/observations?fromStartTime=&toStartTime=`를 쓴다. 단 이 목록 응답에는 input·output·usage·metadata가 없고, 단건 조회(`/api/public/observations/{id}`)도 410이다. 본문 확인은 UI나 OTLP 수신부(§아래)로 한다.
+- 프롬프트·응답 본문은 Spring AI 기본값으로는 Langfuse에 남지 않는다. P1 확인 결과 `spring.ai.chat.observations.*` 설정으로는 해결되지 않는다.
+  - 이 프로젝트는 starter 대신 `spring-ai-openai`만 쓰므로 autoconfigure 모듈이 없고, 해당 프로퍼티를 읽어 줄 주체가 없다.
+  - 설령 등록해도 `ChatModelPromptContentObservationHandler`·`ChatModelCompletionObservationHandler`는 본문을 **logger로만** 내보낸다. ChatModel 관측에는 PROMPT/COMPLETION 키 자체가 없어 span 속성이 되지 않는다.
+  - `ToolCallingContentObservationFilter`는 span에 넣지만 이름이 `spring.ai.tool.call.*`이라 Langfuse가 input/output으로 인식하지 못한다.
+  - 그래서 `config/LangfuseContentObservationFilter`를 직접 등록한다. Langfuse가 읽는 이름(`gen_ai.prompt`·`gen_ai.completion`·`gen_ai.tool.call.arguments`·`gen_ai.tool.call.result`)으로 붙이고, 프롬프트는 `[{role, content}]` JSON으로 넘겨 대화 형태로 렌더링되게 한다. 개인정보 때문에 dev 프로필에서만 등록한다.
 - **병렬 전환 준비**: 카테고리 조사를 독립 메서드와 독립 관측 구간으로 나눈다. 나중에 `CompletableFuture`나 가상 스레드로 바꿀 때 context propagation(Micrometer `ContextSnapshot`)을 적용한다. 순차 실행과 병렬 실행의 지연 비교는 Langfuse 타임라인으로 한다.
 - **개인정보**: 출발지·약속 장소가 프롬프트에 포함된다. Langfuse에 프롬프트·응답 본문을 남길지는 설정으로 제어하고, 기본값은 켜되 개발 환경에서만 켠다. API 키, 인증 헤더, 사진·리뷰 원문은 남기지 않는다.
 

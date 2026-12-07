@@ -53,12 +53,22 @@ public final class NaverMapsParser {
 							x.hasNonNull("extracted_price") ? x.path("extracted_price").asInt() : null));
 				}
 			});
+			// 인기 메뉴 카드는 popular_menu가 없는 업체에도 붙어서 '이 업체가 그 상품을 파는가'의 근거가 된다
+			List<String> infoCards = new ArrayList<>();
+			r.path("info_cards").forEach(x -> {
+				String d = text(x, "description");
+				if (d != null) {
+					String t = text(x, "title");
+					infoCards.add(t == null ? d : t + ": " + d);
+				}
+			});
 			OpeningInfo opening = HoursParser.parse(text(r, "hours"), text(r, "open_state"), text(r, "day_off"),
 					text(r, "day_off_description"));
 			out.add(new PlaceObservation(id, name, text(r, "type"), link, address, lat, lng, text(r, "phone"), opening,
 					text(r, "booking_link"), text(r, "talktalk_link"),
 					r.hasNonNull("reviews") ? r.path("reviews").asInt() : null,
-					r.hasNonNull("rating") ? r.path("rating").asDouble() : null, images, userPhotos, snippets, menu));
+					r.hasNonNull("rating") ? r.path("rating").asDouble() : null, images, userPhotos, snippets, menu,
+					text(r, "description"), infoCards));
 		}
 		return out;
 	}

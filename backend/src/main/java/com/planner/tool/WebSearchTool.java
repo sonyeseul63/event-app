@@ -64,7 +64,16 @@ public class WebSearchTool {
 					"예약 상품: " + PlaceTool.nz(b.title()) + " " + PlaceTool.nz(b.price()), null, r.checkedAt()));
 			products.add(Map.of("title", PlaceTool.nz(b.title()), "price", PlaceTool.nz(b.price()), "ref", ref));
 		}
-		return Map.of("results", items, "bookingProducts", products);
+		// 블로그 글은 제목만 온다. 제목에 드러난 사실(웨이팅, 판매 단위 등)만 추정 근거로 쓴다.
+		List<Map<String, String>> posts = new ArrayList<>();
+		for (WebResult.Post b : r.data().posts()) {
+			String ref = "web:" + (++seq);
+			ctx.record(new Observation(ref, Kind.WEB, bound, b.url(),
+					"블로그 글 제목: " + PlaceTool.cut(b.title(), 100) + (b.date() == null ? "" : " (" + b.date() + ")"),
+					null, r.checkedAt()));
+			posts.add(Map.of("title", PlaceTool.cut(b.title(), 120), "date", PlaceTool.nz(b.date()), "ref", ref));
+		}
+		return Map.of("results", items, "bookingProducts", products, "blogPosts", posts);
 	}
 
 }
